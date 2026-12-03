@@ -331,6 +331,14 @@
       "ask": "Check that every released order goes out on the existing command bus with no private route into a caster or walker."
     },
     {
+      "id": "q-2026-12-03-combat.turn_meter",
+      "kind": "question",
+      "target": "combat.turn_meter",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-03",
+      "ask": "Check that turn_meter replaces only the initiative order, leaving turn announcement, round counting and turn ending to combat.turn_order_queue."
+    },
+    {
       "id": "wire-shop-giver-surface",
       "kind": "wiring",
       "target": "genres/action_rpg.genre.json",
