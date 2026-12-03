@@ -1,9 +1,9 @@
 name: Validate Component Library
 on:
   push:
-    paths: ["components/**/*.component.json", "compounds/**/*.compound.json", "genres/**/*.genre.json", "art/**", "roblox-adapters/**", "web-adapters/**", "platform-baseline.json", "component.schema.json", "compound.schema.json", "web-implementations.json", "examples/**/*.request.json", "examples/**/*.tree.json", "examples/**/*.quest.json", "examples/**/*.dialogue.json", "examples/**/*.elite.json", "examples/**/*.specialization.json", "examples/**/*.boss.json", "examples/**/*.forge.json", "assets/**", "tools/**", ".github/workflows/validate-component-graph.yml"]
+    paths: ["components/**/*.component.json", "compounds/**/*.compound.json", "genres/**/*.genre.json", "art/**", "roblox-adapters/**", "web-adapters/**", "platform-baseline.json", "component.schema.json", "compound.schema.json", "web-implementations.json", "examples/**/*.request.json", "examples/**/*.tree.json", "examples/**/*.quest.json", "examples/**/*.dialogue.json", "examples/**/*.elite.json", "examples/**/*.specialization.json", "examples/**/*.boss.json", "examples/**/*.forge.json", "assets/**", "tools/**", "sources/**", "graph/**", "component-backlog.json", ".github/workflows/validate-component-graph.yml"]
   pull_request:
-    paths: ["components/**/*.component.json", "compounds/**/*.compound.json", "genres/**/*.genre.json", "art/**", "roblox-adapters/**", "web-adapters/**", "platform-baseline.json", "component.schema.json", "compound.schema.json", "web-implementations.json", "examples/**/*.request.json", "examples/**/*.tree.json", "examples/**/*.quest.json", "examples/**/*.dialogue.json", "examples/**/*.elite.json", "examples/**/*.specialization.json", "examples/**/*.boss.json", "examples/**/*.forge.json", "assets/**", "tools/**", ".github/workflows/validate-component-graph.yml"]
+    paths: ["components/**/*.component.json", "compounds/**/*.compound.json", "genres/**/*.genre.json", "art/**", "roblox-adapters/**", "web-adapters/**", "platform-baseline.json", "component.schema.json", "compound.schema.json", "web-implementations.json", "examples/**/*.request.json", "examples/**/*.tree.json", "examples/**/*.quest.json", "examples/**/*.dialogue.json", "examples/**/*.elite.json", "examples/**/*.specialization.json", "examples/**/*.boss.json", "examples/**/*.forge.json", "assets/**", "tools/**", "sources/**", "graph/**", "component-backlog.json", ".github/workflows/validate-component-graph.yml"]
 permissions: {contents: read}
 jobs:
   validate:
@@ -35,6 +35,17 @@ jobs:
         run: python3 tools/validate_boss_arenas.py --report reports/boss-arenas.json
       - name: Unit tests for the content validators
         run: python3 -m unittest discover -s tools/tests -p 'test_*.py'
+      # The Gemini change reports are filed as source notes under sources/gemini.
+      # The index and link graph there are generated; this fails if a note is
+      # malformed or the committed graph is stale.
+      - name: Unit tests for the Gemini source-note builder
+        run: python3 -m unittest discover -s tools/gemini_sources -p 'test_*.py'
+      - name: Gemini source notes are well formed and their graph is current
+        run: python3 tools/gemini_sources/build_gemini_sources.py --check --strict
+      # graph/ is the component graph the scheduled build runs take work from:
+      # build tiers, dependencies, gaps and the queue from component-backlog.json.
+      - name: Component graph is current and the backlog lints clean
+        run: python3 tools/component_graph.py --check --strict
       # An asset descriptor is a claim about files in a consuming repository, so
       # this half proves only what a descriptor can contradict on its own: ids,
       # socket names, and levels that actually get cheaper. The app's

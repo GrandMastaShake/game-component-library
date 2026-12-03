@@ -1,0 +1,1830 @@
+source,target,kind,detail
+backlog:docs-readme-count,gemini/game-components/2026-11-14,raised-by,
+backlog:hold-arpg-ability-kits,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:hold-dungeon-webgl,gemini/game-components/2026-10-29,raised-by,
+backlog:hold-dungeon-webgl,world.dungeon_doors,backlog-wiring,hold
+backlog:plan-audio-spectrum-conductor,gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor,raised-by,
+backlog:plan-continuous-tracking,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-hold-notes,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-life-gauge,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-rhythm-action-bridge,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-rhythm-camera,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-scroll-velocity,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:q-2026-11-01-combat.vital_stats,combat.vital_stats,backlog-question,open
+backlog:q-2026-11-01-combat.vital_stats,gemini/game-components/2026-11-01,raised-by,
+backlog:q-2026-11-02-combat.hotbar_abilities,combat.hotbar_abilities,backlog-question,open
+backlog:q-2026-11-02-combat.hotbar_abilities,gemini/game-components/2026-11-02,raised-by,
+backlog:q-2026-11-02-presentation.low_poly_generator,gemini/game-components/2026-11-02,raised-by,
+backlog:q-2026-11-02-presentation.low_poly_generator,presentation.low_poly_generator,backlog-question,open
+backlog:q-2026-11-03-combat.turn_order_queue,combat.turn_order_queue,backlog-question,open
+backlog:q-2026-11-03-combat.turn_order_queue,gemini/game-components/2026-11-03,raised-by,
+backlog:q-2026-11-04-inventory.slotted_bag,gemini/game-components/2026-11-04,raised-by,
+backlog:q-2026-11-04-inventory.slotted_bag,inventory.slotted_bag,backlog-question,open
+backlog:q-2026-11-05-inventory.ground_items,gemini/game-components/2026-11-05,raised-by,
+backlog:q-2026-11-05-inventory.ground_items,inventory.ground_items,backlog-question,open
+backlog:q-2026-11-06-movement.pathfinding_system,gemini/game-components/2026-11-06,raised-by,
+backlog:q-2026-11-06-movement.pathfinding_system,movement.pathfinding_system,backlog-question,open
+backlog:q-2026-11-07-presentation.audio_system,gemini/game-components/2026-11-07,raised-by,
+backlog:q-2026-11-07-presentation.audio_system,presentation.audio_system,backlog-question,open
+backlog:q-2026-11-08-presentation.battle_stage,gemini/game-components/2026-11-08,raised-by,
+backlog:q-2026-11-08-presentation.battle_stage,presentation.battle_stage,backlog-question,open
+backlog:q-2026-11-09-combat.boss_encounter_script,combat.boss_encounter_script,backlog-question,open
+backlog:q-2026-11-09-combat.boss_encounter_script,gemini/game-components/2026-11-09,raised-by,
+backlog:q-2026-11-09-combat.damage_resolver,combat.damage_resolver,backlog-question,open
+backlog:q-2026-11-09-combat.damage_resolver,gemini/game-components/2026-11-09,raised-by,
+backlog:q-2026-11-11-progression.mastery,gemini/game-components/2026-11-11,raised-by,
+backlog:q-2026-11-11-progression.mastery,progression.mastery,backlog-question,open
+backlog:q-2026-11-12-progression.ability_loadout,gemini/game-components/2026-11-12,raised-by,
+backlog:q-2026-11-12-progression.ability_loadout,progression.ability_loadout,backlog-question,open
+backlog:q-2026-11-13-presentation.asset_baker,gemini/game-components/2026-11-13,raised-by,
+backlog:q-2026-11-13-presentation.asset_baker,presentation.asset_baker,backlog-question,open
+backlog:q-2026-11-14-combat.elite_telegraph_scheduler,combat.elite_telegraph_scheduler,backlog-question,open
+backlog:q-2026-11-14-combat.elite_telegraph_scheduler,gemini/game-components/2026-11-14,raised-by,
+backlog:q-2026-11-15-progression.specialization,gemini/game-components/2026-11-15,raised-by,
+backlog:q-2026-11-15-progression.specialization,progression.specialization,backlog-question,open
+backlog:q-2026-11-16-housing.den_and_cache,gemini/game-components/2026-11-16,raised-by,
+backlog:q-2026-11-16-housing.den_and_cache,housing.den_and_cache,backlog-question,open
+backlog:q-2026-11-16-progression.body_dials,gemini/game-components/2026-11-16,raised-by,
+backlog:q-2026-11-16-progression.body_dials,progression.body_dials,backlog-question,open
+backlog:q-2026-11-17-world.scent_field,gemini/game-components/2026-11-17,raised-by,
+backlog:q-2026-11-17-world.scent_field,world.scent_field,backlog-question,open
+backlog:q-2026-11-18-pets.waking_thing,gemini/game-components/2026-11-18,raised-by,
+backlog:q-2026-11-18-pets.waking_thing,pets.waking_thing,backlog-question,open
+backlog:q-2026-11-19-movement.carry_in_mouth,gemini/game-components/2026-11-19,raised-by,
+backlog:q-2026-11-19-movement.carry_in_mouth,movement.carry_in_mouth,backlog-question,open
+backlog:q-2026-11-20-combat.elite_affixes,combat.elite_affixes,backlog-question,open
+backlog:q-2026-11-20-combat.elite_affixes,gemini/game-components/2026-11-20,raised-by,
+backlog:q-2026-11-21-progression.quest_reward_coordinator,gemini/game-components/2026-11-21,raised-by,
+backlog:q-2026-11-21-progression.quest_reward_coordinator,progression.quest_reward_coordinator,backlog-question,open
+backlog:q-2026-11-22-progression.build_respec,gemini/game-components/2026-11-22,raised-by,
+backlog:q-2026-11-22-progression.build_respec,progression.build_respec,backlog-question,open
+backlog:q-2026-11-23-combat.elite_encounter_director,combat.elite_encounter_director,backlog-question,open
+backlog:q-2026-11-23-combat.elite_encounter_director,gemini/game-components/2026-11-23,raised-by,
+backlog:q-2026-11-24-ui.quest_journal,gemini/game-components/2026-11-24,raised-by,
+backlog:q-2026-11-24-ui.quest_journal,ui.quest_journal,backlog-question,open
+backlog:q-2026-11-25-presentation.asset_core,gemini/game-components/2026-11-25,raised-by,
+backlog:q-2026-11-25-presentation.asset_core,presentation.asset_core,backlog-question,open
+backlog:q-2026-11-26-combat.command_round,combat.command_round,backlog-question,open
+backlog:q-2026-11-26-combat.command_round,gemini/game-components/2026-11-26,raised-by,
+backlog:q-2026-11-27-inventory.drop_director,gemini/game-components/2026-11-27,raised-by,
+backlog:q-2026-11-27-inventory.drop_director,inventory.drop_director,backlog-question,open
+backlog:q-2026-11-28-inventory.gear_comparison,gemini/game-components/2026-11-28,raised-by,
+backlog:q-2026-11-28-inventory.gear_comparison,inventory.gear_comparison,backlog-question,open
+backlog:q-2026-11-29-inventory.salvage_system,gemini/game-components/2026-11-29,raised-by,
+backlog:q-2026-11-29-inventory.salvage_system,inventory.salvage_system,backlog-question,open
+backlog:q-2026-11-30-combat.tactical_pause,combat.tactical_pause,backlog-question,open
+backlog:q-2026-11-30-combat.tactical_pause,gemini/game-components/2026-11-30,raised-by,
+backlog:q-2026-12-01-combat.prepared_spellbook,combat.prepared_spellbook,backlog-question,open
+backlog:q-2026-12-01-combat.prepared_spellbook,gemini/game-components/2026-12-01,raised-by,
+backlog:q-2026-12-02-combat.party_command_queue,combat.party_command_queue,backlog-question,open
+backlog:q-2026-12-02-combat.party_command_queue,gemini/game-components/2026-12-02,raised-by,
+backlog:undeclared-egg-hatchery,pets.egg_hatchery,backlog-wiring,open
+backlog:wire-event-log-presets,gemini/game-components/2026-10-29,raised-by,
+backlog:wire-event-log-presets,ui.event_log,backlog-wiring,open
+backlog:wire-shop-giver-surface,gemini/game-components/2026-10-17,raised-by,
+combat.action_point_economy,combat.turn_order_queue,depends-on,
+combat.aggro_table,combat.unit_roster,depends-on,
+combat.aim_assist,presentation.camera_follow,depends-on,
+combat.ammo_economy,inventory.core_inventory,depends-on,
+combat.block_parry_system,combat.damage_resolver,depends-on,
+combat.block_parry_system,combat.hitbox_hurtbox,depends-on,
+combat.boss_encounter_script,combat.enemy_tier_scaling,depends-on,
+combat.boss_encounter_script,combat.unit_roster,depends-on,
+combat.boss_encounter_script,utility.behavior_fsm,depends-on,
+combat.boss_encounter_script,utility.timer_system,depends-on,
+combat.combo_chain,combat.hitbox_hurtbox,depends-on,
+combat.combo_chain,combat.melee_basic,depends-on,
+combat.command_round,combat.damage_resolver,depends-on,
+combat.command_round,combat.move_set,depends-on,
+combat.command_round,combat.type_chart,depends-on,
+combat.command_round,combat.unit_roster,depends-on,
+combat.command_round,pets.battle_party,depends-on,
+combat.contact_attack,combat.damage_resolver,depends-on,
+combat.contact_attack,combat.unit_roster,depends-on,
+combat.cover_bonus_grid,combat.damage_resolver,depends-on,
+combat.cover_bonus_grid,combat.unit_roster,depends-on,
+combat.cover_bonus_grid,world.tile_grid,depends-on,
+combat.cover_system,movement.character_body,depends-on,
+combat.downed_revive,combat.damage_resolver,depends-on,
+combat.downed_revive,social.party_system,depends-on,
+combat.elite_encounter_director,combat.elite_affixes,depends-on,
+combat.elite_encounter_director,combat.enemy_tier_scaling,depends-on,
+combat.elite_encounter_director,combat.unit_roster,depends-on,
+combat.elite_telegraph_scheduler,combat.aggro_table,depends-on,
+combat.elite_telegraph_scheduler,utility.timer_system,depends-on,
+combat.enemy_tier_scaling,progression.xp_leveling,depends-on,
+combat.equipment_slots,combat.melee_basic,depends-on,
+combat.equipment_slots,inventory.slotted_bag,depends-on,
+combat.fear_sanity_meter,presentation.atmosphere_system,depends-on,
+combat.fear_sanity_meter,world.vision_system,depends-on,
+combat.gear_sets,combat.equipment_slots,depends-on,
+combat.hitbox_hurtbox,combat.melee_basic,depends-on,
+combat.hitbox_hurtbox,movement.character_body,depends-on,
+combat.hotbar_abilities,combat.damage_resolver,depends-on,
+combat.hotbar_abilities,combat.status_effects,depends-on,
+combat.melee_basic,movement.basic_walk,depends-on,
+combat.party_command_queue,combat.tactical_pause,depends-on,
+combat.party_command_queue,combat.unit_roster,depends-on,
+combat.party_command_queue,social.party_system,depends-on,
+combat.party_command_queue,utility.command_bus,depends-on,
+combat.phrase_highway,combat.phrase_resolver,depends-on,
+combat.phrase_highway,utility.beat_clock,depends-on,
+combat.prepared_spellbook,combat.hotbar_abilities,depends-on,
+combat.prepared_spellbook,social.party_system,depends-on,
+combat.prepared_spellbook,world.rest_camp,depends-on,
+combat.projectile_system,combat.damage_resolver,depends-on,
+combat.projectile_system,movement.physics_core,depends-on,
+combat.ram_damage_model,combat.damage_resolver,depends-on,
+combat.ram_damage_model,movement.physics_core,depends-on,
+combat.room_encounters,combat.unit_roster,depends-on,
+combat.room_encounters,world.room_template,depends-on,
+combat.round_manager,combat.damage_resolver,depends-on,
+combat.round_manager,utility.timer_system,depends-on,
+combat.spawn_director,combat.enemy_tier_scaling,depends-on,
+combat.spawn_director,combat.unit_roster,depends-on,
+combat.super_meter,combat.hitbox_hurtbox,depends-on,
+combat.tactical_attack,combat.action_point_economy,depends-on,
+combat.tactical_attack,combat.cover_bonus_grid,depends-on,
+combat.tactical_attack,combat.damage_resolver,depends-on,
+combat.tactical_attack,combat.unit_roster,depends-on,
+combat.tactical_attack,movement.grid_movement_range,depends-on,
+combat.tactical_pause,combat.aggro_table,depends-on,
+combat.tactical_pause,social.party_system,depends-on,
+combat.throw_tech,combat.damage_resolver,depends-on,
+combat.throw_tech,combat.hitbox_hurtbox,depends-on,
+combat.turn_meter,combat.unit_roster,depends-on,
+combat.turn_order_queue,combat.status_effects,depends-on,
+combat.turn_order_queue,combat.unit_roster,depends-on,
+combat.type_chart,combat.damage_resolver,depends-on,
+combat.vehicle_damage_states,combat.damage_resolver,depends-on,
+combat.vehicle_damage_states,movement.vehicle_tuning,depends-on,
+combat.vehicle_mount_weapons,movement.vehicle_basic,depends-on,
+combat.vital_stats,combat.damage_resolver,depends-on,
+combat.vital_stats,world.weather_system,depends-on,
+combat.weapon_loadout,combat.ammo_economy,depends-on,
+combat.weapon_loadout,combat.projectile_system,depends-on,
+compound.adventure_interface_shell,persistence.save_system,compound-member,durable applied settings
+compound.adventure_interface_shell,presentation.color_palette,compound-member,shared interface and world palette
+compound.adventure_interface_shell,presentation.style_presets,compound-member,named visual theme and interface chrome
+compound.adventure_interface_shell,progression.quest_log,compound-member,quest and objective authority
+compound.adventure_interface_shell,ui.hud,compound-member,"health, currency, and world-space status projection"
+compound.adventure_interface_shell,ui.interaction_prompt,compound-member,"contextual verb, input glyph, and hold-progress presentation"
+compound.adventure_interface_shell,ui.interface_router,compound-member,screen stack and route lifecycle
+compound.adventure_interface_shell,ui.notification_toast,compound-member,queued objective and system feedback
+compound.adventure_interface_shell,ui.pause_menu,compound-member,modal pause actions and destructive-action confirmation
+compound.adventure_interface_shell,ui.quest_tracker,compound-member,compact pinned-objective projection
+compound.adventure_interface_shell,ui.quick_select_wheel,compound-member,radial slot focus and selection requests
+compound.adventure_interface_shell,ui.safe_area_layout,compound-member,responsive bounded layout regions
+compound.adventure_interface_shell,ui.settings_panel,compound-member,"draft audio, display, control, and accessibility preferences"
+compound.adventure_interface_shell,ui.title_screen,compound-member,"new game, continue, settings, and quit presentation"
+compound.adventure_interface_shell,ui.tooltip_layer,compound-member,viewport-aware detail overlay
+compound.adventure_interface_shell,world.hotspot_layer,compound-member,world interaction focus and accepted verbs
+compound.boss_arena_mastery_loop,combat.aggro_table,compound-member,current targets for elite special-attack windups
+compound.boss_arena_mastery_loop,combat.boss_encounter_script,compound-member,"scripted boss engagement, stable health/time/condition phases, adds, enrage, completion, failure, and reset"
+compound.boss_arena_mastery_loop,combat.damage_resolver,compound-member,"single final-damage pipeline for ordinary hits and opt-in nonlethal hazard contacts, plus metadata-rich defeats"
+compound.boss_arena_mastery_loop,combat.elite_affixes,compound-member,deterministic legal enemy affix sets and declared special attacks
+compound.boss_arena_mastery_loop,combat.elite_encounter_director,compound-member,"finite elite waves, stable unit ledgers, completion, failure, and reset"
+compound.boss_arena_mastery_loop,combat.elite_telegraph_scheduler,compound-member,"elite and boss cooldowns, locked-target windups, interruption, phase replacement, and ordinary hit commit"
+compound.boss_arena_mastery_loop,combat.enemy_tier_scaling,compound-member,base level scaling queried once at elite and support-unit spawn
+compound.boss_arena_mastery_loop,combat.hotbar_abilities,compound-member,loadout-bound player ability execution and ability-cast facts
+compound.boss_arena_mastery_loop,combat.status_effects,compound-member,"timed effects from player and elite hits, including interrupt sources"
+compound.boss_arena_mastery_loop,combat.unit_roster,compound-member,"board units, health, positions, and preserved elite/boss spawn and phase metadata"
+compound.boss_arena_mastery_loop,economy.currency,compound-member,synchronous respec affordability and payment
+compound.boss_arena_mastery_loop,inventory.affix_loot_generator,compound-member,"request-driven item rarity and item-affix rolls, separate from enemy affixes"
+compound.boss_arena_mastery_loop,inventory.core_inventory,compound-member,underlying carried-item ownership and completed item additions
+compound.boss_arena_mastery_loop,inventory.drop_director,compound-member,elite-aware drop eligibility and roll counts
+compound.boss_arena_mastery_loop,inventory.loot_table,compound-member,host-supplied base-item tables
+compound.boss_arena_mastery_loop,inventory.slotted_bag,compound-member,carried-item capacity and generated-item intake
+compound.boss_arena_mastery_loop,movement.character_body,compound-member,moving body and independent hazard-position policy
+compound.boss_arena_mastery_loop,movement.dash_ability,compound-member,existing power-up movement dependency
+compound.boss_arena_mastery_loop,movement.ground_sensor,compound-member,ground contact required by existing movement dependencies
+compound.boss_arena_mastery_loop,movement.jump_core,compound-member,existing power-up movement dependency
+compound.boss_arena_mastery_loop,movement.pathfinding_system,compound-member,"existing behavior navigation dependency, not boss phase logic"
+compound.boss_arena_mastery_loop,movement.physics_core,compound-member,integration required by Character Body
+compound.boss_arena_mastery_loop,movement.wall_interaction,compound-member,existing power-up movement dependency
+compound.boss_arena_mastery_loop,persistence.save_system,compound-member,"snapshots after completed build, mastery, elite, boss, arena, telegraph, and inventory changes"
+compound.boss_arena_mastery_loop,presentation.intent_marks,compound-member,"removable rendering projection for basic intent, elite/boss telegraphs, and arena hazard warnings"
+compound.boss_arena_mastery_loop,progression.ability_loadout,compound-member,"active assignment across skill, specialization, and mastery gates"
+compound.boss_arena_mastery_loop,progression.attribute_sheet,compound-member,"attributes, derived stats, checks, and attribute respec ownership"
+compound.boss_arena_mastery_loop,progression.build_respec,compound-member,confirmed skill and attribute rebuilds that preserve specialization and mastery
+compound.boss_arena_mastery_loop,progression.mastery,compound-member,"deduplicated gameplay-driven proficiency XP from casts, defeats, quests, elite completions, and boss completions"
+compound.boss_arena_mastery_loop,progression.power_up_grant,compound-member,existing ability-gate power grant dependency
+compound.boss_arena_mastery_loop,progression.skills_tree,compound-member,ranked skill purchases with optional specialization gates and respec plans
+compound.boss_arena_mastery_loop,progression.specialization,compound-member,durable gated build identity selection and named specialization modifiers
+compound.boss_arena_mastery_loop,progression.xp_leveling,compound-member,"character XP, level thresholds, and growth events"
+compound.boss_arena_mastery_loop,utility.behavior_fsm,compound-member,"existing boss entity behavior state, separate from encounter phase ownership"
+compound.boss_arena_mastery_loop,utility.command_bus,compound-member,queued commands required by the existing behavior owner
+compound.boss_arena_mastery_loop,utility.timer_system,compound-member,"shared countdown and tick source for elite windups, boss phases/enrage, and hazard warnings"
+compound.boss_arena_mastery_loop,world.ability_gate,compound-member,"existing map-gate dependency, separate from boss completion"
+compound.boss_arena_mastery_loop,world.arena_hazards,compound-member,"boss-driven arena phase selection, hazard warnings, arming, disarming, and restoration"
+compound.boss_arena_mastery_loop,world.boss_room_seal,compound-member,"room seal, retry reopening, and durable boss-clear fact"
+compound.boss_arena_mastery_loop,world.hazard_volume,compound-member,"stable per-volume contact reports and damage intent, never health writes"
+compound.boss_arena_mastery_loop,world.interconnected_map_graph,compound-member,room-entry facts used to engage bosses and seal rooms
+compound.boss_arena_mastery_loop,world.noise_lib,compound-member,seeded noise required by terrain generation
+compound.boss_arena_mastery_loop,world.terrain_generator,compound-member,terrain data required by pathfinding
+compound.boss_arena_mastery_loop,world.world_state_flags,compound-member,durable world-condition facts that can satisfy declared boss phases
+compound.companion_expedition_loop,persistence.save_system,compound-member,durable bond and expedition progress
+compound.companion_expedition_loop,pets.pet_bond,compound-member,persistent trust and tracking-range tier
+compound.companion_expedition_loop,pets.pet_companion,compound-member,equipped companion and exploration partner
+compound.companion_expedition_loop,pets.scent_tracker,compound-member,deterministic species-aware target selection
+compound.companion_expedition_loop,presentation.scent_trail_renderer,compound-member,"bounded, non-navigational target-bearing presentation"
+compound.companion_expedition_loop,progression.discovery_log,compound-member,per-profile discovery history and set completion
+compound.companion_expedition_loop,ui.notification_toast,compound-member,tracking and discovery feedback
+compound.companion_expedition_loop,world.point_of_interest_network,compound-member,authoritative POI registry and discovery state
+compound.crafting_loop,inventory.core_inventory,compound-member,authoritative ingredient and result store
+compound.crafting_loop,inventory.crafting_bench,compound-member,recipe processor
+compound.crafting_loop,inventory.slotted_bag,compound-member,player inventory presentation
+compound.crafting_loop,persistence.save_system,compound-member,durable inventory snapshot
+compound.crafting_loop,ui.notification_toast,compound-member,craft success/failure feedback
+compound.field_photography_loop,persistence.save_system,compound-member,durable collection and commission progress
+compound.field_photography_loop,presentation.photo_mode,compound-member,camera authority and capture source
+compound.field_photography_loop,progression.photo_collection,compound-member,"unique-subject records, personal bests, and photo sets"
+compound.field_photography_loop,progression.photo_contracts,compound-member,photographic commissions and guarded submission
+compound.field_photography_loop,ui.photo_review_presenter,compound-member,one deduplicated review request per capture
+compound.field_photography_loop,utility.photo_composition_scorer,compound-member,deterministic per-subject scoring
+compound.first_person_voxel_world,movement.character_body,compound-member,owns position and collision
+compound.first_person_voxel_world,movement.ground_sensor,compound-member,grounded state
+compound.first_person_voxel_world,movement.jump_core,compound-member,"jump, coyote time and buffering"
+compound.first_person_voxel_world,movement.physics_core,compound-member,gravity and integration
+compound.first_person_voxel_world,movement.run_control,compound-member,horizontal acceleration
+compound.first_person_voxel_world,presentation.atmosphere_system,compound-member,above-water fog and light
+compound.first_person_voxel_world,presentation.audio_system,compound-member,impact sink
+compound.first_person_voxel_world,presentation.first_person_camera,compound-member,eye-level view of the body
+compound.first_person_voxel_world,presentation.particle_system,compound-member,impact sink
+compound.first_person_voxel_world,presentation.submersion_view,compound-member,underwater fog and light
+compound.first_person_voxel_world,presentation.voxel_mesher,compound-member,blocks to drawable geometry
+compound.first_person_voxel_world,world.cave_system,compound-member,carves the interior
+compound.first_person_voxel_world,world.chunk_manager,compound-member,streams chunks around the player
+compound.first_person_voxel_world,world.noise_lib,compound-member,shared value-noise source
+compound.first_person_voxel_world,world.terrain_generator,compound-member,surface height per column
+compound.first_person_voxel_world,world.voxel_volume,compound-member,authoritative block store
+compound.first_person_voxel_world,world.water_system,compound-member,fills below sea level
+compound.home_showcase_loop,housing.home_system,compound-member,"home plot, furniture placement, and visitor permissions"
+compound.home_showcase_loop,inventory.core_inventory,compound-member,owned furniture/display item inventory
+compound.home_showcase_loop,persistence.save_system,compound-member,home-layout persistence
+compound.home_showcase_loop,ui.notification_toast,compound-member,placement and visitor feedback
+compound.isometric_tile_world,presentation.color_palette,compound-member,surface colours per biome
+compound.isometric_tile_world,presentation.depth_sorter,compound-member,back-to-front draw order over tiles and props
+compound.isometric_tile_world,presentation.iso_projection,compound-member,"tile space to screen space, and back"
+compound.isometric_tile_world,presentation.low_poly_generator,compound-member,prop geometry
+compound.isometric_tile_world,presentation.object_placer,compound-member,scatters props across the grid
+compound.isometric_tile_world,presentation.tile_cursor,compound-member,"the tile under the pointer, accounting for height"
+compound.isometric_tile_world,world.biome_system,compound-member,assigns a surface type per tile
+compound.isometric_tile_world,world.noise_lib,compound-member,shared value-noise source
+compound.isometric_tile_world,world.terrain_generator,compound-member,"continuous surface height, before it is stepped"
+compound.isometric_tile_world,world.tile_grid,compound-member,"authoritative tile store, one elevation per column"
+compound.loot_to_build_loop,combat.damage_resolver,compound-member,single source of eligible enemy defeat events
+compound.loot_to_build_loop,combat.enemy_tier_scaling,compound-member,enemy level and reward-tier context for drop decisions
+compound.loot_to_build_loop,combat.equipment_slots,compound-member,actual worn items and their applied named-stat bonuses
+compound.loot_to_build_loop,combat.gear_sets,compound-member,set-piece counts and threshold bonuses after equipment changes
+compound.loot_to_build_loop,inventory.affix_loot_generator,compound-member,"rarity, affix count and rolled values for each requested item"
+compound.loot_to_build_loop,inventory.core_inventory,compound-member,low-level item addition events consumed by equipment
+compound.loot_to_build_loop,inventory.drop_director,compound-member,"drop chance, roll quantity and optional dry-streak protection"
+compound.loot_to_build_loop,inventory.gear_comparison,compound-member,candidate-versus-equipped stat deltas and advisory build score
+compound.loot_to_build_loop,inventory.ground_items,compound-member,visible floor loot and non-destructive overflow when the bag is full
+compound.loot_to_build_loop,inventory.loot_table,compound-member,weighted base-item selection for the requested drop
+compound.loot_to_build_loop,inventory.salvage_system,compound-member,atomic conversion of eligible unwanted gear into materials
+compound.loot_to_build_loop,inventory.slotted_bag,compound-member,"authoritative carried-item storage, stacking and capacity pressure"
+compound.monster_battle_capture,combat.command_round,compound-member,simultaneous command collection and deterministic resolution order
+compound.monster_battle_capture,combat.damage_resolver,compound-member,the single owner of final damage and defeat events
+compound.monster_battle_capture,combat.move_set,compound-member,"known moves, move metadata and PP spending"
+compound.monster_battle_capture,combat.status_effects,compound-member,status application and the effects that alter capture odds
+compound.monster_battle_capture,combat.type_chart,compound-member,synchronous elemental effectiveness and same-type bonus lookup
+compound.monster_battle_capture,combat.unit_roster,compound-member,"encounter sides, creature stats and remaining health"
+compound.monster_battle_capture,inventory.slotted_bag,compound-member,"capture-device ownership, stacking and consumption boundary"
+compound.monster_battle_capture,pets.battle_party,compound-member,"active creature, voluntary switching and forced knockout replacement"
+compound.monster_battle_capture,pets.capture_mechanic,compound-member,"one deterministic capture decision from current health, status, rarity and device"
+compound.monster_battle_capture,pets.monster_dex,compound-member,permanent caught registration and collection milestones
+compound.monster_battle_capture,pets.team_composition,compound-member,durable party order and overflow box storage
+compound.monster_battle_capture,progression.xp_leveling,compound-member,experience awarded for a defeating blow or knockout
+compound.party_quest_sharing_loop,persistence.save_system,compound-member,durable per-player quest state
+compound.party_quest_sharing_loop,progression.quest_log,compound-member,per-player objective and completion state
+compound.party_quest_sharing_loop,social.party_credit_guard,compound-member,deduplication and safe-credit bridge
+compound.party_quest_sharing_loop,social.party_system,compound-member,party membership and shared-credit coordinator
+compound.party_rtwp_combat,combat.aggro_table,compound-member,"hostile detection, target memory and threat"
+compound.party_rtwp_combat,combat.contact_attack,compound-member,real-time enemy melee cadence after pursuit arrival
+compound.party_rtwp_combat,combat.damage_resolver,compound-member,"single owner of mitigation, final damage and defeat events"
+compound.party_rtwp_combat,combat.hotbar_abilities,compound-member,"authorized cast execution, range, cooldown, resources and hit emission"
+compound.party_rtwp_combat,combat.party_command_queue,compound-member,per-member FIFO intentions held across pause and released on resume
+compound.party_rtwp_combat,combat.prepared_spellbook,compound-member,"known and prepared spells, cast eligibility, slot spending and rest recovery"
+compound.party_rtwp_combat,combat.status_effects,compound-member,timed effects from the same hit stream
+compound.party_rtwp_combat,combat.tactical_pause,compound-member,continuous-time pause state and one-shot auto-pause policy
+compound.party_rtwp_combat,combat.unit_roster,compound-member,"live encounter sides, positions, health and defeat consequences"
+compound.party_rtwp_combat,movement.pathfinding_system,compound-member,walkable routes for dispatched move orders
+compound.party_rtwp_combat,movement.pursuit_agent,compound-member,continuous-time chase execution and movement events
+compound.party_rtwp_combat,social.party_formation,compound-member,active control handoff and march formation outside combat resolution
+compound.party_rtwp_combat,social.party_system,compound-member,durable party membership and leader identity
+compound.party_rtwp_combat,utility.behavior_fsm,compound-member,"autonomous AI intentions, never direct entity mutation"
+compound.party_rtwp_combat,utility.command_bus,compound-member,single ordered dispatch channel for released player orders and AI requests
+compound.party_rtwp_combat,world.rest_camp,compound-member,completed or interrupted rest transaction and ambush risk
+compound.pet_hatching_loop,economy.currency,compound-member,optional hatch-cost balance
+compound.pet_hatching_loop,inventory.core_inventory,compound-member,authoritative egg and pet ownership store
+compound.pet_hatching_loop,persistence.save_system,compound-member,durable ownership snapshot
+compound.pet_hatching_loop,pets.egg_hatchery,compound-member,weighted egg-to-pet outcome resolver
+compound.pet_hatching_loop,ui.notification_toast,compound-member,normalized player feedback
+compound.pet_hatching_loop,ui.pet_hatch_presenter,compound-member,hatch-result to notification bridge
+compound.pet_persistence_loop,inventory.core_inventory,compound-member,authoritative owned-pet inventory
+compound.pet_persistence_loop,persistence.datastore_safe,compound-member,retry/backoff persistence writer
+compound.pet_persistence_loop,persistence.profile_adapter,compound-member,session-locked profile owner
+compound.pet_persistence_loop,persistence.save_system,compound-member,state snapshot and autosave coordinator
+compound.pet_persistence_loop,pets.pet_companion,compound-member,equipped in-world companion
+compound.pet_persistence_loop,utility.timer_system,compound-member,general timing primitive
+compound.pet_progression_loop,movement.basic_walk,compound-member,player/pet locomotion signal source
+compound.pet_progression_loop,persistence.save_system,compound-member,durable progression snapshot
+compound.pet_progression_loop,pets.pet_companion,compound-member,active companion
+compound.pet_progression_loop,progression.skills_tree,compound-member,level-gated unlock path
+compound.pet_progression_loop,progression.xp_leveling,compound-member,experience and level state
+compound.pet_progression_loop,ui.notification_toast,compound-member,player progression feedback
+compound.polyforge_asset_pipeline,presentation.asset_baker,compound-member,"offline LOD generation, GLB export, and readback"
+compound.polyforge_asset_pipeline,presentation.asset_core,compound-member,canonical editable source and stable-ID operations
+compound.polyforge_asset_pipeline,presentation.lod_system,compound-member,runtime distance-based level selection
+compound.polyforge_asset_pipeline,presentation.low_poly_generator,compound-member,deterministic original mesh source
+compound.procedural_world_bootstrap,presentation.color_palette,compound-member,world art-direction palette
+compound.procedural_world_bootstrap,presentation.low_poly_generator,compound-member,procedural prop mesh source
+compound.procedural_world_bootstrap,presentation.object_placer,compound-member,biome-aware prop placement
+compound.procedural_world_bootstrap,presentation.style_presets,compound-member,visual theme selector
+compound.procedural_world_bootstrap,world.biome_system,compound-member,biome assignment
+compound.procedural_world_bootstrap,world.cave_system,compound-member,subterranean carving
+compound.procedural_world_bootstrap,world.day_night_cycle,compound-member,time-of-day source
+compound.procedural_world_bootstrap,world.environment_builder,compound-member,lighting/fog/sky environment coordinator
+compound.procedural_world_bootstrap,world.erosion_simulator,compound-member,terrain erosion post-process
+compound.procedural_world_bootstrap,world.noise_lib,compound-member,seeded procedural signal source
+compound.procedural_world_bootstrap,world.terrain_generator,compound-member,heightmap and terrain generator
+compound.procedural_world_bootstrap,world.water_system,compound-member,water placement
+compound.procedural_world_bootstrap,world.weather_system,compound-member,weather state source
+compound.procedural_world_bootstrap,world.world_builder,compound-member,top-level world generation orchestrator
+compound.quest_dialogue_loop,combat.damage_resolver,compound-member,eligible enemy-defeat facts for staged objectives
+compound.quest_dialogue_loop,economy.currency,compound-member,currency grant ownership and balance
+compound.quest_dialogue_loop,inventory.core_inventory,compound-member,item-reward ownership and item-added objective facts
+compound.quest_dialogue_loop,persistence.save_system,compound-member,"durable snapshots after completed quest, dialogue, flag, journal, and reward changes"
+compound.quest_dialogue_loop,progression.attribute_sheet,compound-member,synchronous deterministic attribute checks and restorable roll cursor
+compound.quest_dialogue_loop,progression.quest_log,compound-member,"sole authority for quest acceptance, staged objectives, transitions, completion, and failure"
+compound.quest_dialogue_loop,progression.quest_reward_coordinator,compound-member,"stable grant ids, restored deduplication, and one mixed-reward emission per completion"
+compound.quest_dialogue_loop,progression.xp_leveling,compound-member,XP grant ownership and level growth
+compound.quest_dialogue_loop,ui.dialogue_box,compound-member,conversation rendering and raw choice intentions
+compound.quest_dialogue_loop,ui.dialogue_tree_engine,compound-member,"conditional traversal, once-only choices, synchronous checks, and consequence requests"
+compound.quest_dialogue_loop,ui.narrative_journal,compound-member,clue and lore entries requested by dialogue consequences
+compound.quest_dialogue_loop,ui.quest_journal,compound-member,"filterable active, completed, and failed quest read model"
+compound.quest_dialogue_loop,ui.quest_tracker,compound-member,compact pinned objective HUD projection
+compound.quest_dialogue_loop,ui.safe_area_layout,compound-member,safe layout metrics for the removable tracker
+compound.quest_dialogue_loop,world.world_state_flags,compound-member,persistent world consequences and synchronous flag-condition reads
+compound.quest_reward_loop,economy.currency,compound-member,currency reward balance
+compound.quest_reward_loop,persistence.save_system,compound-member,durable quest/reward state
+compound.quest_reward_loop,progression.quest_log,compound-member,objective and completion tracker
+compound.quest_reward_loop,progression.xp_leveling,compound-member,reward progression
+compound.quest_reward_loop,ui.notification_toast,compound-member,quest completion feedback
+compound.real_time_encounter,combat.aggro_table,compound-member,"who is hunting whom -- noticing, threat, and forgetting"
+compound.real_time_encounter,combat.contact_attack,compound-member,"an arrival becomes a strike, on a cooldown"
+compound.real_time_encounter,combat.damage_resolver,compound-member,the one place a damage number is computed
+compound.real_time_encounter,combat.unit_roster,compound-member,"the board: who is here, which side, which tile, how much is left"
+compound.real_time_encounter,movement.patrol_route,compound-member,what a hostile does before it has noticed you
+compound.real_time_encounter,movement.pursuit_agent,compound-member,carries out a chase; asks the aggro table who
+compound.rpg_buildcraft_loop,combat.damage_resolver,compound-member,single final-damage pipeline for selected active abilities
+compound.rpg_buildcraft_loop,combat.hotbar_abilities,compound-member,"loadout-bound cast execution, cooldowns, resources, and hit emission"
+compound.rpg_buildcraft_loop,combat.status_effects,compound-member,timed effects emitted by the same selected-ability hit stream
+compound.rpg_buildcraft_loop,economy.currency,compound-member,synchronous respec affordability check and payment
+compound.rpg_buildcraft_loop,persistence.save_system,compound-member,snapshots after completed build changes
+compound.rpg_buildcraft_loop,progression.ability_loadout,compound-member,"unlocked-active assignment, named presets, and stale-slot pruning"
+compound.rpg_buildcraft_loop,progression.attribute_sheet,compound-member,"attribute allocation, derived stats, checks, and attribute respec plans"
+compound.rpg_buildcraft_loop,progression.build_respec,compound-member,"confirmed pricing, dependency-safe transaction orchestration, and exactly-once completion"
+compound.rpg_buildcraft_loop,progression.skills_tree,compound-member,"ranked skill purchases, prerequisites, exclusive branches, passive bonuses, and skill respec plans"
+compound.rpg_buildcraft_loop,progression.xp_leveling,compound-member,"experience, thresholds, and level-up growth events"
+compound.server_authoritative_trade_flow,economy.currency,compound-member,authoritative currency balance
+compound.server_authoritative_trade_flow,inventory.core_inventory,compound-member,authoritative item ownership store
+compound.server_authoritative_trade_flow,social.trade_coordinator,compound-member,server authority and transaction coordinator
+compound.server_authoritative_trade_flow,social.trade_remote_handler,compound-member,rate-limited client/server transport
+compound.server_authoritative_trade_flow,social.trade_window,compound-member,player trade interface
+compound.specialization_elite_loop,combat.aggro_table,compound-member,current targets for elite special-attack windups
+compound.specialization_elite_loop,combat.damage_resolver,compound-member,single final-damage pipeline and metadata-rich completed defeats
+compound.specialization_elite_loop,combat.elite_affixes,compound-member,deterministic legal enemy affix sets and declared special attacks
+compound.specialization_elite_loop,combat.elite_encounter_director,compound-member,"finite elite waves, stable unit ledgers, completion, failure, and reset"
+compound.specialization_elite_loop,combat.elite_telegraph_scheduler,compound-member,"elite special cooldowns, locked-target windups, interruption, and ordinary hit commit"
+compound.specialization_elite_loop,combat.enemy_tier_scaling,compound-member,base level scaling queried once at elite and support-unit spawn
+compound.specialization_elite_loop,combat.hotbar_abilities,compound-member,loadout-bound player ability execution and ability-cast facts
+compound.specialization_elite_loop,combat.status_effects,compound-member,"timed effects from player and elite hits, including interrupt sources"
+compound.specialization_elite_loop,combat.unit_roster,compound-member,"board units, health, positions, and preserved spawn metadata"
+compound.specialization_elite_loop,economy.currency,compound-member,synchronous respec affordability and payment
+compound.specialization_elite_loop,inventory.affix_loot_generator,compound-member,"request-driven item rarity and item-affix rolls, separate from enemy affixes"
+compound.specialization_elite_loop,inventory.core_inventory,compound-member,underlying carried-item ownership and completed item additions
+compound.specialization_elite_loop,inventory.drop_director,compound-member,elite-aware drop eligibility and roll counts
+compound.specialization_elite_loop,inventory.loot_table,compound-member,host-supplied base-item tables
+compound.specialization_elite_loop,inventory.slotted_bag,compound-member,carried-item capacity and generated-item intake
+compound.specialization_elite_loop,persistence.save_system,compound-member,"snapshots after completed build, mastery, assignment, encounter, telegraph, and inventory changes"
+compound.specialization_elite_loop,presentation.intent_marks,compound-member,removable rendering projection for basic intent and elite telegraphs
+compound.specialization_elite_loop,progression.ability_loadout,compound-member,"active assignment across skill, specialization, and mastery gates"
+compound.specialization_elite_loop,progression.attribute_sheet,compound-member,"attributes, derived stats, checks, and attribute respec ownership"
+compound.specialization_elite_loop,progression.build_respec,compound-member,confirmed skill and attribute rebuilds that preserve specialization and mastery
+compound.specialization_elite_loop,progression.mastery,compound-member,"deduplicated gameplay-driven proficiency XP, derived ranks, and mastery modifiers"
+compound.specialization_elite_loop,progression.skills_tree,compound-member,ranked skill purchases with optional specialization gates and respec plans
+compound.specialization_elite_loop,progression.specialization,compound-member,durable gated build identity selection and named specialization modifiers
+compound.specialization_elite_loop,progression.xp_leveling,compound-member,"character XP, level thresholds, and growth events"
+compound.specialization_elite_loop,utility.timer_system,compound-member,shared countdown source for elite cooldowns and windups
+compound.stepped_grid_movement,movement.grid_agent,compound-member,"occupies tiles, steps between them"
+compound.stepped_grid_movement,movement.grid_pathfinder,compound-member,routes that honour the agent's climb limits
+compound.stepped_grid_movement,presentation.depth_sorter,compound-member,"back-to-front draw order, agents included"
+compound.stepped_grid_movement,presentation.iso_projection,compound-member,"tile space to screen space, and back"
+compound.stepped_grid_movement,presentation.tile_cursor,compound-member,names the destination tile
+compound.stepped_grid_movement,world.noise_lib,compound-member,shared value-noise source
+compound.stepped_grid_movement,world.terrain_generator,compound-member,"continuous surface height, before it is stepped"
+compound.stepped_grid_movement,world.tile_grid,compound-member,"authoritative tile store, one elevation per column"
+economy.auto_producer,economy.currency,depends-on,
+economy.auto_producer,utility.timer_system,depends-on,
+economy.combo_multiplier,economy.currency,depends-on,
+economy.combo_multiplier,utility.judgement_window,depends-on,
+economy.duplicate_converter,economy.currency,depends-on,
+economy.duplicate_converter,inventory.core_inventory,depends-on,
+economy.gacha_banner,economy.currency,depends-on,
+economy.gacha_banner,utility.probability_core,depends-on,
+economy.gig_economy,economy.currency,depends-on,
+economy.gig_economy,progression.quest_log,depends-on,
+economy.offline_earnings,economy.currency,depends-on,
+economy.offline_earnings,persistence.save_system,depends-on,
+economy.pity_system,economy.gacha_banner,depends-on,
+economy.shop,economy.currency,depends-on,
+economy.shop,inventory.core_inventory,depends-on,
+economy.wager_races,economy.currency,depends-on,
+economy.wager_races,world.track_circuit,depends-on,
+gemini/game-components-design/2026-10-09-master-document,combat.aggro_table,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,combat.block_parry_system,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,combat.combo_chain,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,combat.status_effects,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,economy.combo_multiplier,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,inventory.affix_loot_generator,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,persistence.chart_loader,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,progression.skills_tree,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,ui.note_highway,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,utility.beat_clock,covers,EXTRACTED
+gemini/game-components-design/2026-10-09-master-document,utility.judgement_window,covers,EXTRACTED
+gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor,ui.note_highway,covers,EXTRACTED
+gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor,utility.beat_clock,covers,EXTRACTED
+gemini/game-components/2026-10-13,combat.block_parry_system,covers,EXTRACTED
+gemini/game-components/2026-10-13,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-13,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components/2026-10-13,economy.gacha_banner,covers,EXTRACTED
+gemini/game-components/2026-10-13,economy.pity_system,covers,EXTRACTED
+gemini/game-components/2026-10-13,movement.character_body,covers,EXTRACTED
+gemini/game-components/2026-10-14,combat.block_parry_system,covers,EXTRACTED
+gemini/game-components/2026-10-14,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-14,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components/2026-10-14,economy.gacha_banner,covers,EXTRACTED
+gemini/game-components/2026-10-14,economy.pity_system,covers,EXTRACTED
+gemini/game-components/2026-10-14,movement.character_body,covers,EXTRACTED
+gemini/game-components/2026-10-16,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-16,combat.unit_roster,covers,EXTRACTED
+gemini/game-components/2026-10-16,economy.currency,covers,EXTRACTED
+gemini/game-components/2026-10-16,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-16,presentation.object_placer,covers,EXTRACTED
+gemini/game-components/2026-10-16,progression.quest_log,covers,EXTRACTED
+gemini/game-components/2026-10-16,progression.xp_leveling,covers,EXTRACTED
+gemini/game-components/2026-10-16,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-16,ui.dialogue_box,covers,EXTRACTED
+gemini/game-components/2026-10-16,ui.event_log,covers,EXTRACTED
+gemini/game-components/2026-10-16,world.biome_system,covers,EXTRACTED
+gemini/game-components/2026-10-16,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-17,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-17,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-17,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components/2026-10-17,combat.unit_roster,covers,EXTRACTED
+gemini/game-components/2026-10-17,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-17,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-17,progression.quest_log,covers,EXTRACTED
+gemini/game-components/2026-10-17,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-17,ui.dialogue_box,covers,EXTRACTED
+gemini/game-components/2026-10-17,ui.event_log,covers,EXTRACTED
+gemini/game-components/2026-10-17,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-18,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-18,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-18,combat.unit_roster,covers,EXTRACTED
+gemini/game-components/2026-10-18,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-18,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-18,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-18,ui.event_log,covers,EXTRACTED
+gemini/game-components/2026-10-18,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-19,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-19,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-19,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-19,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-19,persistence.schema_migrator,covers,EXTRACTED
+gemini/game-components/2026-10-19,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-19,ui.interface_router,covers,EXTRACTED
+gemini/game-components/2026-10-19,world.cave_system,covers,EXTRACTED
+gemini/game-components/2026-10-19,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-19,world.water_system,covers,EXTRACTED
+gemini/game-components/2026-10-20,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-20,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-20,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-20,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-20,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-20,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-21,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-21,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-21,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-21,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-21,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-21,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-22,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-22,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-22,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-22,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-22,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-22,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-23,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-23,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-23,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-23,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-23,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-23,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-24,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-24,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-24,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-24,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-24,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-24,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-25,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-25,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-25,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-25,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-25,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-25,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-26,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-26,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-26,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-26,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-26,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-26,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-27,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-27,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-27,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-27,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-27,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-27,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-28,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-28,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-10-28,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-10-28,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-28,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-28,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-29,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-29,combat.boss_encounter_script,covers,EXTRACTED
+gemini/game-components/2026-10-29,combat.room_encounters,covers,EXTRACTED
+gemini/game-components/2026-10-29,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-29,inventory.ground_items,covers,EXTRACTED
+gemini/game-components/2026-10-29,progression.quest_log,covers,EXTRACTED
+gemini/game-components/2026-10-29,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-29,ui.event_log,covers,EXTRACTED
+gemini/game-components/2026-10-29,world.day_night_cycle,covers,EXTRACTED
+gemini/game-components/2026-10-29,world.dungeon_doors,covers,EXTRACTED
+gemini/game-components/2026-10-29,world.floor_descent,covers,EXTRACTED
+gemini/game-components/2026-10-29,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-30,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-30,combat.boss_encounter_script,covers,EXTRACTED
+gemini/game-components/2026-10-30,combat.room_encounters,covers,EXTRACTED
+gemini/game-components/2026-10-30,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-30,inventory.ground_items,covers,EXTRACTED
+gemini/game-components/2026-10-30,progression.quest_log,covers,EXTRACTED
+gemini/game-components/2026-10-30,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-30,ui.event_log,covers,EXTRACTED
+gemini/game-components/2026-10-30,world.day_night_cycle,covers,EXTRACTED
+gemini/game-components/2026-10-30,world.dungeon_doors,covers,EXTRACTED
+gemini/game-components/2026-10-30,world.floor_descent,covers,EXTRACTED
+gemini/game-components/2026-10-30,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-10-31,combat.aim_assist,covers,EXTRACTED
+gemini/game-components/2026-10-31,combat.boss_encounter_script,covers,EXTRACTED
+gemini/game-components/2026-10-31,combat.room_encounters,covers,EXTRACTED
+gemini/game-components/2026-10-31,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-10-31,inventory.ground_items,covers,EXTRACTED
+gemini/game-components/2026-10-31,progression.quest_log,covers,EXTRACTED
+gemini/game-components/2026-10-31,social.giver,covers,EXTRACTED
+gemini/game-components/2026-10-31,ui.event_log,covers,EXTRACTED
+gemini/game-components/2026-10-31,world.day_night_cycle,covers,EXTRACTED
+gemini/game-components/2026-10-31,world.dungeon_doors,covers,EXTRACTED
+gemini/game-components/2026-10-31,world.floor_descent,covers,EXTRACTED
+gemini/game-components/2026-10-31,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-11-01,combat.vital_stats,covers,EXTRACTED
+gemini/game-components/2026-11-02,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components/2026-11-02,combat.prepared_spellbook,covers,EXTRACTED
+gemini/game-components/2026-11-02,combat.turn_meter,covers,EXTRACTED
+gemini/game-components/2026-11-02,combat.turn_order_queue,covers,EXTRACTED
+gemini/game-components/2026-11-02,inventory.affix_loot_generator,covers,EXTRACTED
+gemini/game-components/2026-11-02,inventory.drop_director,covers,EXTRACTED
+gemini/game-components/2026-11-02,inventory.ground_items,covers,EXTRACTED
+gemini/game-components/2026-11-02,inventory.slotted_bag,covers,EXTRACTED
+gemini/game-components/2026-11-02,movement.pathfinding_system,covers,EXTRACTED
+gemini/game-components/2026-11-02,presentation.audio_system,covers,EXTRACTED
+gemini/game-components/2026-11-02,presentation.battle_stage,covers,EXTRACTED
+gemini/game-components/2026-11-02,presentation.low_poly_generator,covers,EXTRACTED
+gemini/game-components/2026-11-03,combat.turn_meter,covers,EXTRACTED
+gemini/game-components/2026-11-03,combat.turn_order_queue,covers,EXTRACTED
+gemini/game-components/2026-11-04,inventory.salvage_system,covers,EXTRACTED
+gemini/game-components/2026-11-04,inventory.slotted_bag,covers,EXTRACTED
+gemini/game-components/2026-11-05,inventory.ground_items,covers,EXTRACTED
+gemini/game-components/2026-11-06,movement.pathfinding_system,covers,EXTRACTED
+gemini/game-components/2026-11-06,utility.command_bus,covers,EXTRACTED
+gemini/game-components/2026-11-07,presentation.audio_system,covers,EXTRACTED
+gemini/game-components/2026-11-07,utility.beat_clock,covers,EXTRACTED
+gemini/game-components/2026-11-08,presentation.battle_stage,covers,EXTRACTED
+gemini/game-components/2026-11-09,combat.boss_encounter_script,covers,EXTRACTED
+gemini/game-components/2026-11-09,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-11-09,combat.elite_telegraph_scheduler,covers,EXTRACTED
+gemini/game-components/2026-11-09,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components/2026-11-09,combat.unit_roster,covers,EXTRACTED
+gemini/game-components/2026-11-09,persistence.save_system,covers,EXTRACTED
+gemini/game-components/2026-11-09,presentation.asset_core,covers,EXTRACTED
+gemini/game-components/2026-11-09,progression.ability_loadout,covers,EXTRACTED
+gemini/game-components/2026-11-09,progression.quest_log,covers,EXTRACTED
+gemini/game-components/2026-11-09,social.party_system,covers,EXTRACTED
+gemini/game-components/2026-11-09,ui.narrative_journal,covers,EXTRACTED
+gemini/game-components/2026-11-09,world.boss_room_seal,covers,EXTRACTED
+gemini/game-components/2026-11-11,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-11-11,progression.mastery,covers,EXTRACTED
+gemini/game-components/2026-11-12,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components/2026-11-12,progression.ability_loadout,covers,EXTRACTED
+gemini/game-components/2026-11-13,presentation.asset_baker,covers,EXTRACTED
+gemini/game-components/2026-11-14,combat.elite_telegraph_scheduler,covers,EXTRACTED
+gemini/game-components/2026-11-15,progression.build_respec,covers,EXTRACTED
+gemini/game-components/2026-11-15,progression.specialization,covers,EXTRACTED
+gemini/game-components/2026-11-16,combat.combo_chain,covers,EXTRACTED
+gemini/game-components/2026-11-16,combat.throw_tech,covers,EXTRACTED
+gemini/game-components/2026-11-16,economy.shop,covers,EXTRACTED
+gemini/game-components/2026-11-16,housing.den_and_cache,covers,EXTRACTED
+gemini/game-components/2026-11-16,movement.carry_in_mouth,covers,EXTRACTED
+gemini/game-components/2026-11-16,pets.waking_thing,covers,EXTRACTED
+gemini/game-components/2026-11-16,presentation.hit_feedback,covers,EXTRACTED
+gemini/game-components/2026-11-16,progression.body_dials,covers,EXTRACTED
+gemini/game-components/2026-11-16,social.giver,covers,EXTRACTED
+gemini/game-components/2026-11-16,utility.judgement_window,covers,EXTRACTED
+gemini/game-components/2026-11-16,world.scent_field,covers,EXTRACTED
+gemini/game-components/2026-11-16,world.surface_approach,covers,EXTRACTED
+gemini/game-components/2026-11-17,world.scent_field,covers,EXTRACTED
+gemini/game-components/2026-11-18,pets.waking_thing,covers,EXTRACTED
+gemini/game-components/2026-11-19,movement.carry_in_mouth,covers,EXTRACTED
+gemini/game-components/2026-11-20,combat.elite_affixes,covers,EXTRACTED
+gemini/game-components/2026-11-21,progression.quest_log,covers,EXTRACTED
+gemini/game-components/2026-11-21,progression.quest_reward_coordinator,covers,EXTRACTED
+gemini/game-components/2026-11-22,progression.build_respec,covers,EXTRACTED
+gemini/game-components/2026-11-23,combat.elite_encounter_director,covers,EXTRACTED
+gemini/game-components/2026-11-23,combat.unit_roster,covers,EXTRACTED
+gemini/game-components/2026-11-24,ui.quest_journal,covers,EXTRACTED
+gemini/game-components/2026-11-25,presentation.asset_core,covers,EXTRACTED
+gemini/game-components/2026-11-26,combat.command_round,covers,EXTRACTED
+gemini/game-components/2026-11-26,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-11-26,combat.move_set,covers,EXTRACTED
+gemini/game-components/2026-11-26,combat.type_chart,covers,EXTRACTED
+gemini/game-components/2026-11-26,pets.battle_party,covers,EXTRACTED
+gemini/game-components/2026-11-26,pets.capture_mechanic,covers,EXTRACTED
+gemini/game-components/2026-11-27,inventory.drop_director,covers,EXTRACTED
+gemini/game-components/2026-11-28,inventory.gear_comparison,covers,EXTRACTED
+gemini/game-components/2026-11-29,inventory.salvage_system,covers,EXTRACTED
+gemini/game-components/2026-11-30,combat.tactical_pause,covers,EXTRACTED
+gemini/game-components/2026-12-01,combat.hotbar_abilities,covers,EXTRACTED
+gemini/game-components/2026-12-01,combat.prepared_spellbook,covers,EXTRACTED
+gemini/game-components/2026-12-02,combat.party_command_queue,covers,EXTRACTED
+genre:genre.action_rpg,combat.aggro_table,genre-new,
+genre:genre.action_rpg,combat.boss_encounter_script,genre-new,
+genre:genre.action_rpg,combat.contact_attack,genre-new,
+genre:genre.action_rpg,combat.damage_resolver,genre-member,
+genre:genre.action_rpg,combat.damage_resolver,genre-signature,
+genre:genre.action_rpg,combat.elite_affixes,genre-new,
+genre:genre.action_rpg,combat.elite_encounter_director,genre-new,
+genre:genre.action_rpg,combat.elite_telegraph_scheduler,genre-new,
+genre:genre.action_rpg,combat.enemy_tier_scaling,genre-new,
+genre:genre.action_rpg,combat.enemy_tier_scaling,genre-signature,
+genre:genre.action_rpg,combat.equipment_slots,genre-member,
+genre:genre.action_rpg,combat.hotbar_abilities,genre-new,
+genre:genre.action_rpg,combat.hotbar_abilities,genre-signature,
+genre:genre.action_rpg,combat.melee_basic,genre-member,
+genre:genre.action_rpg,combat.spawn_director,genre-new,
+genre:genre.action_rpg,combat.status_effects,genre-member,
+genre:genre.action_rpg,combat.unit_roster,genre-member,
+genre:genre.action_rpg,economy.currency,genre-member,
+genre:genre.action_rpg,inventory.affix_loot_generator,genre-new,
+genre:genre.action_rpg,inventory.affix_loot_generator,genre-signature,
+genre:genre.action_rpg,inventory.core_inventory,genre-member,
+genre:genre.action_rpg,inventory.drop_director,genre-new,
+genre:genre.action_rpg,inventory.gear_comparison,genre-new,
+genre:genre.action_rpg,inventory.loot_table,genre-member,
+genre:genre.action_rpg,inventory.loot_table,genre-signature,
+genre:genre.action_rpg,inventory.potion_belt,genre-new,
+genre:genre.action_rpg,inventory.salvage_system,genre-new,
+genre:genre.action_rpg,inventory.slotted_bag,genre-member,
+genre:genre.action_rpg,movement.basic_walk,genre-member,
+genre:genre.action_rpg,movement.character_body,genre-new,
+genre:genre.action_rpg,movement.dash_ability,genre-new,
+genre:genre.action_rpg,movement.ground_sensor,genre-new,
+genre:genre.action_rpg,movement.jump_core,genre-new,
+genre:genre.action_rpg,movement.pathfinding_system,genre-new,
+genre:genre.action_rpg,movement.patrol_route,genre-new,
+genre:genre.action_rpg,movement.physics_core,genre-new,
+genre:genre.action_rpg,movement.pursuit_agent,genre-new,
+genre:genre.action_rpg,movement.wall_interaction,genre-new,
+genre:genre.action_rpg,persistence.save_system,genre-member,
+genre:genre.action_rpg,presentation.color_palette,genre-member,
+genre:genre.action_rpg,presentation.intent_marks,genre-member,
+genre:genre.action_rpg,presentation.object_placer,genre-member,
+genre:genre.action_rpg,presentation.style_presets,genre-member,
+genre:genre.action_rpg,progression.ability_loadout,genre-new,
+genre:genre.action_rpg,progression.attribute_sheet,genre-member,
+genre:genre.action_rpg,progression.build_respec,genre-new,
+genre:genre.action_rpg,progression.mastery,genre-new,
+genre:genre.action_rpg,progression.power_up_grant,genre-new,
+genre:genre.action_rpg,progression.quest_log,genre-member,
+genre:genre.action_rpg,progression.quest_reward_coordinator,genre-new,
+genre:genre.action_rpg,progression.skills_tree,genre-member,
+genre:genre.action_rpg,progression.specialization,genre-new,
+genre:genre.action_rpg,progression.xp_leveling,genre-member,
+genre:genre.action_rpg,progression.xp_leveling,genre-signature,
+genre:genre.action_rpg,ui.dialogue_box,genre-member,
+genre:genre.action_rpg,ui.dialogue_tree_engine,genre-member,
+genre:genre.action_rpg,ui.minimap,genre-member,
+genre:genre.action_rpg,ui.narrative_journal,genre-member,
+genre:genre.action_rpg,ui.quest_journal,genre-new,
+genre:genre.action_rpg,ui.quest_tracker,genre-member,
+genre:genre.action_rpg,ui.safe_area_layout,genre-member,
+genre:genre.action_rpg,utility.behavior_fsm,genre-member,
+genre:genre.action_rpg,utility.command_bus,genre-new,
+genre:genre.action_rpg,utility.timer_system,genre-member,
+genre:genre.action_rpg,world.ability_gate,genre-new,
+genre:genre.action_rpg,world.arena_hazards,genre-new,
+genre:genre.action_rpg,world.biome_system,genre-member,
+genre:genre.action_rpg,world.boss_room_seal,genre-new,
+genre:genre.action_rpg,world.edge_transition,genre-member,
+genre:genre.action_rpg,world.fog_of_war_reveal,genre-member,
+genre:genre.action_rpg,world.hazard_volume,genre-new,
+genre:genre.action_rpg,world.interconnected_map_graph,genre-new,
+genre:genre.action_rpg,world.noise_lib,genre-new,
+genre:genre.action_rpg,world.terrain_generator,genre-member,
+genre:genre.action_rpg,world.tile_grid,genre-member,
+genre:genre.action_rpg,world.vision_system,genre-member,
+genre:genre.action_rpg,world.waypoint_travel,genre-new,
+genre:genre.action_rpg,world.world_state_flags,genre-member,
+genre:genre.battle_royale,combat.aim_assist,genre-member,
+genre:genre.battle_royale,combat.ammo_economy,genre-member,
+genre:genre.battle_royale,combat.cover_system,genre-member,
+genre:genre.battle_royale,combat.downed_revive,genre-new,
+genre:genre.battle_royale,combat.downed_revive,genre-signature,
+genre:genre.battle_royale,combat.projectile_system,genre-member,
+genre:genre.battle_royale,combat.weapon_loadout,genre-member,
+genre:genre.battle_royale,combat.weapon_loadout,genre-signature,
+genre:genre.battle_royale,inventory.core_inventory,genre-member,
+genre:genre.battle_royale,inventory.loot_table,genre-member,
+genre:genre.battle_royale,presentation.hit_feedback,genre-member,
+genre:genre.battle_royale,presentation.spectator_mode,genre-new,
+genre:genre.battle_royale,progression.match_lifecycle,genre-new,
+genre:genre.battle_royale,progression.match_lifecycle,genre-signature,
+genre:genre.battle_royale,social.leaderboard,genre-member,
+genre:genre.battle_royale,social.party_system,genre-member,
+genre:genre.battle_royale,ui.minimap,genre-member,
+genre:genre.battle_royale,world.drop_deployment,genre-new,
+genre:genre.battle_royale,world.drop_deployment,genre-signature,
+genre:genre.battle_royale,world.zone_collapse,genre-new,
+genre:genre.battle_royale,world.zone_collapse,genre-signature,
+genre:genre.board_game,economy.currency,genre-member,
+genre:genre.board_game,economy.currency,genre-signature,
+genre:genre.board_game,inventory.card_draw_deck,genre-new,
+genre:genre.board_game,inventory.card_draw_deck,genre-signature,
+genre:genre.board_game,movement.token_movement,genre-new,
+genre:genre.board_game,movement.token_movement,genre-signature,
+genre:genre.board_game,social.hotseat_turn_pass,genre-new,
+genre:genre.board_game,social.hotseat_turn_pass,genre-signature,
+genre:genre.board_game,social.party_system,genre-member,
+genre:genre.board_game,ui.hud,genre-member,
+genre:genre.board_game,utility.dice_roll_resolver,genre-new,
+genre:genre.board_game,utility.dice_roll_resolver,genre-signature,
+genre:genre.board_game,utility.timer_system,genre-member,
+genre:genre.board_game,world.board_track_path,genre-new,
+genre:genre.board_game,world.board_track_path,genre-signature,
+genre:genre.board_game,world.tile_grid,genre-member,
+genre:genre.canine_survival,housing.den_and_cache,genre-new,
+genre:genre.canine_survival,housing.den_and_cache,genre-signature,
+genre:genre.canine_survival,movement.carry_in_mouth,genre-new,
+genre:genre.canine_survival,movement.carry_in_mouth,genre-signature,
+genre:genre.canine_survival,movement.character_body,genre-member,
+genre:genre.canine_survival,movement.ground_sensor,genre-member,
+genre:genre.canine_survival,movement.jump_core,genre-member,
+genre:genre.canine_survival,movement.physics_core,genre-member,
+genre:genre.canine_survival,movement.run_control,genre-member,
+genre:genre.canine_survival,pets.waking_thing,genre-new,
+genre:genre.canine_survival,presentation.camera_follow,genre-member,
+genre:genre.canine_survival,presentation.object_placer,genre-member,
+genre:genre.canine_survival,progression.body_dials,genre-new,
+genre:genre.canine_survival,progression.body_dials,genre-signature,
+genre:genre.canine_survival,world.biome_system,genre-member,
+genre:genre.canine_survival,world.day_night_cycle,genre-member,
+genre:genre.canine_survival,world.day_night_cycle,genre-signature,
+genre:genre.canine_survival,world.scent_field,genre-new,
+genre:genre.canine_survival,world.scent_field,genre-signature,
+genre:genre.canine_survival,world.terrain_generator,genre-member,
+genre:genre.canine_survival,world.weather_system,genre-member,
+genre:genre.canine_survival,world.weather_system,genre-signature,
+genre:genre.card_deckbuilder,combat.damage_resolver,genre-member,
+genre:genre.card_deckbuilder,combat.damage_resolver,genre-signature,
+genre:genre.card_deckbuilder,combat.energy_per_turn,genre-new,
+genre:genre.card_deckbuilder,combat.energy_per_turn,genre-signature,
+genre:genre.card_deckbuilder,combat.status_effects,genre-member,
+genre:genre.card_deckbuilder,inventory.core_inventory,genre-member,
+genre:genre.card_deckbuilder,inventory.deck_manager,genre-new,
+genre:genre.card_deckbuilder,inventory.deck_manager,genre-signature,
+genre:genre.card_deckbuilder,inventory.loot_table,genre-member,
+genre:genre.card_deckbuilder,progression.relic_passive,genre-new,
+genre:genre.card_deckbuilder,progression.relic_passive,genre-signature,
+genre:genre.card_deckbuilder,ui.draft_reward_screen,genre-new,
+genre:genre.card_deckbuilder,ui.draft_reward_screen,genre-signature,
+genre:genre.card_deckbuilder,utility.card_effect_dsl,genre-new,
+genre:genre.card_deckbuilder,utility.card_effect_dsl,genre-signature,
+genre:genre.card_deckbuilder,utility.command_bus,genre-member,
+genre:genre.casino_gacha,economy.currency,genre-member,
+genre:genre.casino_gacha,economy.duplicate_converter,genre-new,
+genre:genre.casino_gacha,economy.duplicate_converter,genre-signature,
+genre:genre.casino_gacha,economy.gacha_banner,genre-new,
+genre:genre.casino_gacha,economy.gacha_banner,genre-signature,
+genre:genre.casino_gacha,economy.pity_system,genre-new,
+genre:genre.casino_gacha,economy.pity_system,genre-signature,
+genre:genre.casino_gacha,inventory.loot_table,genre-member,
+genre:genre.casino_gacha,persistence.save_system,genre-member,
+genre:genre.casino_gacha,presentation.audio_system,genre-member,
+genre:genre.casino_gacha,presentation.particle_system,genre-member,
+genre:genre.casino_gacha,presentation.slot_reel_resolver,genre-new,
+genre:genre.casino_gacha,ui.notification_toast,genre-member,
+genre:genre.casino_gacha,utility.probability_core,genre-new,
+genre:genre.casino_gacha,utility.probability_core,genre-signature,
+genre:genre.construction_management_sim,economy.currency,genre-member,
+genre:genre.construction_management_sim,economy.currency,genre-signature,
+genre:genre.construction_management_sim,economy.team_resources,genre-member,
+genre:genre.construction_management_sim,presentation.iso_projection,genre-member,
+genre:genre.construction_management_sim,presentation.object_placer,genre-member,
+genre:genre.construction_management_sim,progression.production_queue,genre-member,
+genre:genre.construction_management_sim,ui.demand_indicators,genre-new,
+genre:genre.construction_management_sim,ui.demand_indicators,genre-signature,
+genre:genre.construction_management_sim,world.citizen_agent_sim,genre-new,
+genre:genre.construction_management_sim,world.citizen_agent_sim,genre-signature,
+genre:genre.construction_management_sim,world.disaster_event,genre-new,
+genre:genre.construction_management_sim,world.environment_builder,genre-member,
+genre:genre.construction_management_sim,world.service_coverage,genre-new,
+genre:genre.construction_management_sim,world.service_coverage,genre-signature,
+genre:genre.construction_management_sim,world.tile_grid,genre-member,
+genre:genre.construction_management_sim,world.zone_planner,genre-new,
+genre:genre.construction_management_sim,world.zone_planner,genre-signature,
+genre:genre.crpg,combat.aggro_table,genre-member,
+genre:genre.crpg,combat.boss_encounter_script,genre-new,
+genre:genre.crpg,combat.contact_attack,genre-member,
+genre:genre.crpg,combat.damage_resolver,genre-member,
+genre:genre.crpg,combat.elite_affixes,genre-new,
+genre:genre.crpg,combat.elite_encounter_director,genre-new,
+genre:genre.crpg,combat.elite_telegraph_scheduler,genre-new,
+genre:genre.crpg,combat.enemy_tier_scaling,genre-member,
+genre:genre.crpg,combat.hotbar_abilities,genre-member,
+genre:genre.crpg,combat.party_command_queue,genre-new,
+genre:genre.crpg,combat.prepared_spellbook,genre-new,
+genre:genre.crpg,combat.status_effects,genre-member,
+genre:genre.crpg,combat.tactical_pause,genre-new,
+genre:genre.crpg,combat.unit_roster,genre-member,
+genre:genre.crpg,economy.currency,genre-member,
+genre:genre.crpg,inventory.affix_loot_generator,genre-member,
+genre:genre.crpg,inventory.core_inventory,genre-member,
+genre:genre.crpg,inventory.drop_director,genre-member,
+genre:genre.crpg,inventory.loot_table,genre-member,
+genre:genre.crpg,inventory.slotted_bag,genre-member,
+genre:genre.crpg,movement.character_body,genre-new,
+genre:genre.crpg,movement.dash_ability,genre-new,
+genre:genre.crpg,movement.ground_sensor,genre-new,
+genre:genre.crpg,movement.jump_core,genre-new,
+genre:genre.crpg,movement.pathfinding_system,genre-member,
+genre:genre.crpg,movement.physics_core,genre-new,
+genre:genre.crpg,movement.pursuit_agent,genre-member,
+genre:genre.crpg,movement.wall_interaction,genre-new,
+genre:genre.crpg,persistence.save_system,genre-member,
+genre:genre.crpg,presentation.intent_marks,genre-member,
+genre:genre.crpg,progression.ability_loadout,genre-new,
+genre:genre.crpg,progression.attribute_sheet,genre-new,
+genre:genre.crpg,progression.attribute_sheet,genre-signature,
+genre:genre.crpg,progression.build_respec,genre-new,
+genre:genre.crpg,progression.mastery,genre-new,
+genre:genre.crpg,progression.power_up_grant,genre-new,
+genre:genre.crpg,progression.quest_log,genre-member,
+genre:genre.crpg,progression.quest_log,genre-signature,
+genre:genre.crpg,progression.quest_reward_coordinator,genre-new,
+genre:genre.crpg,progression.skills_tree,genre-member,
+genre:genre.crpg,progression.specialization,genre-new,
+genre:genre.crpg,progression.xp_leveling,genre-member,
+genre:genre.crpg,social.party_formation,genre-new,
+genre:genre.crpg,social.party_formation,genre-signature,
+genre:genre.crpg,social.party_system,genre-member,
+genre:genre.crpg,social.reputation_system,genre-new,
+genre:genre.crpg,social.reputation_system,genre-signature,
+genre:genre.crpg,ui.dialogue_box,genre-member,
+genre:genre.crpg,ui.dialogue_tree_engine,genre-new,
+genre:genre.crpg,ui.dialogue_tree_engine,genre-signature,
+genre:genre.crpg,ui.narrative_journal,genre-member,
+genre:genre.crpg,ui.quest_journal,genre-new,
+genre:genre.crpg,ui.quest_tracker,genre-member,
+genre:genre.crpg,ui.safe_area_layout,genre-member,
+genre:genre.crpg,utility.behavior_fsm,genre-member,
+genre:genre.crpg,utility.command_bus,genre-member,
+genre:genre.crpg,utility.timer_system,genre-member,
+genre:genre.crpg,world.ability_gate,genre-new,
+genre:genre.crpg,world.arena_hazards,genre-new,
+genre:genre.crpg,world.boss_room_seal,genre-new,
+genre:genre.crpg,world.hazard_volume,genre-new,
+genre:genre.crpg,world.interconnected_map_graph,genre-new,
+genre:genre.crpg,world.noise_lib,genre-new,
+genre:genre.crpg,world.rest_camp,genre-new,
+genre:genre.crpg,world.terrain_generator,genre-new,
+genre:genre.crpg,world.world_state_flags,genre-member,
+genre:genre.driver_rpg,economy.currency,genre-member,
+genre:genre.driver_rpg,economy.gig_economy,genre-new,
+genre:genre.driver_rpg,economy.gig_economy,genre-signature,
+genre:genre.driver_rpg,economy.wager_races,genre-new,
+genre:genre.driver_rpg,economy.wager_races,genre-signature,
+genre:genre.driver_rpg,housing.garage_management,genre-new,
+genre:genre.driver_rpg,housing.garage_management,genre-signature,
+genre:genre.driver_rpg,movement.ai_driver,genre-member,
+genre:genre.driver_rpg,movement.vehicle_basic,genre-member,
+genre:genre.driver_rpg,movement.vehicle_tuning,genre-member,
+genre:genre.driver_rpg,movement.vehicle_tuning,genre-signature,
+genre:genre.driver_rpg,persistence.ghost_replay,genre-member,
+genre:genre.driver_rpg,progression.drift_scoring,genre-member,
+genre:genre.driver_rpg,progression.driver_progression,genre-new,
+genre:genre.driver_rpg,progression.driver_progression,genre-signature,
+genre:genre.driver_rpg,progression.quest_log,genre-member,
+genre:genre.driver_rpg,progression.skills_tree,genre-member,
+genre:genre.driver_rpg,progression.xp_leveling,genre-member,
+genre:genre.driver_rpg,social.reputation_system,genre-member,
+genre:genre.driver_rpg,social.street_rep_tiers,genre-new,
+genre:genre.driver_rpg,social.street_rep_tiers,genre-signature,
+genre:genre.driver_rpg,ui.dialogue_box,genre-member,
+genre:genre.driver_rpg,ui.hud,genre-member,
+genre:genre.driver_rpg,world.point_of_interest_network,genre-member,
+genre:genre.driver_rpg,world.track_circuit,genre-member,
+genre:genre.driving_racing,movement.ai_driver,genre-new,
+genre:genre.driving_racing,movement.ai_driver,genre-signature,
+genre:genre.driving_racing,movement.physics_core,genre-member,
+genre:genre.driving_racing,movement.vehicle_basic,genre-member,
+genre:genre.driving_racing,movement.vehicle_tuning,genre-new,
+genre:genre.driving_racing,movement.vehicle_tuning,genre-signature,
+genre:genre.driving_racing,persistence.ghost_replay,genre-new,
+genre:genre.driving_racing,persistence.ghost_replay,genre-signature,
+genre:genre.driving_racing,presentation.camera_follow,genre-member,
+genre:genre.driving_racing,presentation.screen_shake,genre-member,
+genre:genre.driving_racing,progression.drift_scoring,genre-new,
+genre:genre.driving_racing,progression.drift_scoring,genre-signature,
+genre:genre.driving_racing,social.leaderboard,genre-member,
+genre:genre.driving_racing,ui.hud,genre-member,
+genre:genre.driving_racing,ui.minimap,genre-member,
+genre:genre.driving_racing,utility.rubber_band_ai,genre-new,
+genre:genre.driving_racing,utility.rubber_band_ai,genre-signature,
+genre:genre.driving_racing,utility.timer_system,genre-member,
+genre:genre.driving_racing,world.track_circuit,genre-new,
+genre:genre.driving_racing,world.track_circuit,genre-signature,
+genre:genre.dungeon_crawler,combat.action_point_economy,genre-member,
+genre:genre.dungeon_crawler,combat.aggro_table,genre-member,
+genre:genre.dungeon_crawler,combat.boss_encounter_script,genre-new,
+genre:genre.dungeon_crawler,combat.boss_encounter_script,genre-signature,
+genre:genre.dungeon_crawler,combat.contact_attack,genre-member,
+genre:genre.dungeon_crawler,combat.damage_resolver,genre-member,
+genre:genre.dungeon_crawler,combat.engage_target,genre-member,
+genre:genre.dungeon_crawler,combat.equipment_slots,genre-member,
+genre:genre.dungeon_crawler,combat.melee_basic,genre-member,
+genre:genre.dungeon_crawler,combat.room_encounters,genre-member,
+genre:genre.dungeon_crawler,combat.status_effects,genre-member,
+genre:genre.dungeon_crawler,combat.turn_order_queue,genre-member,
+genre:genre.dungeon_crawler,combat.unit_roster,genre-member,
+genre:genre.dungeon_crawler,inventory.affix_loot_generator,genre-member,
+genre:genre.dungeon_crawler,inventory.ground_items,genre-member,
+genre:genre.dungeon_crawler,inventory.loot_table,genre-member,
+genre:genre.dungeon_crawler,inventory.potion_belt,genre-member,
+genre:genre.dungeon_crawler,movement.basic_walk,genre-member,
+genre:genre.dungeon_crawler,movement.pathfinding_system,genre-member,
+genre:genre.dungeon_crawler,movement.pursuit_agent,genre-member,
+genre:genre.dungeon_crawler,presentation.audio_system,genre-member,
+genre:genre.dungeon_crawler,presentation.battle_stage,genre-member,
+genre:genre.dungeon_crawler,presentation.camera_follow,genre-member,
+genre:genre.dungeon_crawler,presentation.hit_feedback,genre-member,
+genre:genre.dungeon_crawler,presentation.intent_marks,genre-member,
+genre:genre.dungeon_crawler,presentation.screen_shake,genre-member,
+genre:genre.dungeon_crawler,presentation.style_presets,genre-member,
+genre:genre.dungeon_crawler,progression.xp_leveling,genre-member,
+genre:genre.dungeon_crawler,ui.event_log,genre-member,
+genre:genre.dungeon_crawler,ui.hud,genre-member,
+genre:genre.dungeon_crawler,ui.inventory_panel,genre-member,
+genre:genre.dungeon_crawler,utility.behavior_fsm,genre-member,
+genre:genre.dungeon_crawler,world.dungeon_doors,genre-member,
+genre:genre.dungeon_crawler,world.floor_descent,genre-new,
+genre:genre.dungeon_crawler,world.floor_descent,genre-signature,
+genre:genre.dungeon_crawler,world.fog_of_war_reveal,genre-new,
+genre:genre.dungeon_crawler,world.fog_of_war_reveal,genre-signature,
+genre:genre.dungeon_crawler,world.hazard_volume,genre-member,
+genre:genre.dungeon_crawler,world.room_template,genre-new,
+genre:genre.dungeon_crawler,world.room_template,genre-signature,
+genre:genre.dungeon_crawler,world.trap_system,genre-new,
+genre:genre.dungeon_crawler,world.trap_system,genre-signature,
+genre:genre.dungeon_crawler,world.vision_system,genre-member,
+genre:genre.exploration_collectathon,economy.collectible_scatter,genre-member,
+genre:genre.exploration_collectathon,economy.collectible_scatter,genre-signature,
+genre:genre.exploration_collectathon,movement.character_body,genre-member,
+genre:genre.exploration_collectathon,movement.dash_ability,genre-member,
+genre:genre.exploration_collectathon,movement.grapple_traversal,genre-new,
+genre:genre.exploration_collectathon,movement.grapple_traversal,genre-signature,
+genre:genre.exploration_collectathon,movement.ground_sensor,genre-member,
+genre:genre.exploration_collectathon,movement.jump_core,genre-member,
+genre:genre.exploration_collectathon,movement.physics_core,genre-member,
+genre:genre.exploration_collectathon,movement.run_control,genre-member,
+genre:genre.exploration_collectathon,presentation.asset_baker,genre-new,
+genre:genre.exploration_collectathon,presentation.asset_core,genre-new,
+genre:genre.exploration_collectathon,presentation.audio_system,genre-member,
+genre:genre.exploration_collectathon,presentation.camera_follow,genre-member,
+genre:genre.exploration_collectathon,presentation.lod_system,genre-member,
+genre:genre.exploration_collectathon,presentation.low_poly_generator,genre-member,
+genre:genre.exploration_collectathon,presentation.photo_mode,genre-new,
+genre:genre.exploration_collectathon,progression.completion_tracker,genre-new,
+genre:genre.exploration_collectathon,progression.completion_tracker,genre-signature,
+genre:genre.exploration_collectathon,progression.level_goal,genre-member,
+genre:genre.exploration_collectathon,ui.guided_hint_system,genre-new,
+genre:genre.exploration_collectathon,ui.guided_hint_system,genre-signature,
+genre:genre.exploration_collectathon,ui.minimap,genre-member,
+genre:genre.exploration_collectathon,world.hidden_alcove,genre-new,
+genre:genre.exploration_collectathon,world.hidden_alcove,genre-signature,
+genre:genre.fighting,combat.block_parry_system,genre-new,
+genre:genre.fighting,combat.block_parry_system,genre-signature,
+genre:genre.fighting,combat.combo_chain,genre-new,
+genre:genre.fighting,combat.combo_chain,genre-signature,
+genre:genre.fighting,combat.damage_resolver,genre-member,
+genre:genre.fighting,combat.damage_resolver,genre-signature,
+genre:genre.fighting,combat.hitbox_hurtbox,genre-new,
+genre:genre.fighting,combat.hitbox_hurtbox,genre-signature,
+genre:genre.fighting,combat.melee_basic,genre-member,
+genre:genre.fighting,combat.round_manager,genre-new,
+genre:genre.fighting,combat.round_manager,genre-signature,
+genre:genre.fighting,combat.status_effects,genre-member,
+genre:genre.fighting,combat.super_meter,genre-new,
+genre:genre.fighting,combat.super_meter,genre-signature,
+genre:genre.fighting,combat.throw_tech,genre-new,
+genre:genre.fighting,movement.character_body,genre-member,
+genre:genre.fighting,presentation.particle_system,genre-member,
+genre:genre.fighting,presentation.screen_shake,genre-member,
+genre:genre.fighting,ui.hud,genre-member,
+genre:genre.fighting,ui.hud,genre-signature,
+genre:genre.fighting,utility.behavior_fsm,genre-member,
+genre:genre.idle_incremental,economy.auto_producer,genre-new,
+genre:genre.idle_incremental,economy.auto_producer,genre-signature,
+genre:genre.idle_incremental,economy.currency,genre-member,
+genre:genre.idle_incremental,economy.offline_earnings,genre-new,
+genre:genre.idle_incremental,economy.offline_earnings,genre-signature,
+genre:genre.idle_incremental,persistence.save_system,genre-member,
+genre:genre.idle_incremental,progression.achievement_milestones,genre-new,
+genre:genre.idle_incremental,progression.prestige_reset,genre-new,
+genre:genre.idle_incremental,progression.prestige_reset,genre-signature,
+genre:genre.idle_incremental,progression.production_queue,genre-member,
+genre:genre.idle_incremental,progression.upgrade_tree,genre-new,
+genre:genre.idle_incremental,progression.upgrade_tree,genre-signature,
+genre:genre.idle_incremental,ui.notification_toast,genre-member,
+genre:genre.idle_incremental,utility.timer_system,genre-member,
+genre:genre.life_sim,housing.furnish_mode,genre-new,
+genre:genre.life_sim,housing.home_system,genre-member,
+genre:genre.life_sim,persistence.save_system,genre-member,
+genre:genre.life_sim,progression.career_track,genre-new,
+genre:genre.life_sim,progression.career_track,genre-signature,
+genre:genre.life_sim,progression.skills_tree,genre-member,
+genre:genre.life_sim,social.moodlet_system,genre-new,
+genre:genre.life_sim,social.moodlet_system,genre-signature,
+genre:genre.life_sim,social.needs_decay,genre-new,
+genre:genre.life_sim,social.needs_decay,genre-signature,
+genre:genre.life_sim,social.relationship_graph,genre-new,
+genre:genre.life_sim,social.relationship_graph,genre-signature,
+genre:genre.life_sim,ui.dialogue_box,genre-member,
+genre:genre.life_sim,world.citizen_agent_sim,genre-member,
+genre:genre.life_sim,world.day_night_cycle,genre-member,
+genre:genre.logic_puzzle,persistence.save_system,genre-member,
+genre:genre.logic_puzzle,presentation.audio_system,genre-member,
+genre:genre.logic_puzzle,progression.puzzle_difficulty_rater,genre-new,
+genre:genre.logic_puzzle,progression.puzzle_difficulty_rater,genre-signature,
+genre:genre.logic_puzzle,social.leaderboard,genre-member,
+genre:genre.logic_puzzle,ui.hint_system,genre-new,
+genre:genre.logic_puzzle,ui.hint_system,genre-signature,
+genre:genre.logic_puzzle,ui.pencil_marks,genre-new,
+genre:genre.logic_puzzle,utility.logic_grid_engine,genre-new,
+genre:genre.logic_puzzle,utility.logic_grid_engine,genre-signature,
+genre:genre.logic_puzzle,utility.timer_system,genre-member,
+genre:genre.logic_puzzle,world.daily_puzzle_seed,genre-new,
+genre:genre.logic_puzzle,world.daily_puzzle_seed,genre-signature,
+genre:genre.logic_puzzle,world.tile_grid,genre-member,
+genre:genre.metroidvania,movement.dash_ability,genre-member,
+genre:genre.metroidvania,movement.ground_sensor,genre-member,
+genre:genre.metroidvania,movement.jump_core,genre-member,
+genre:genre.metroidvania,movement.jump_core,genre-signature,
+genre:genre.metroidvania,movement.ledge_grab,genre-member,
+genre:genre.metroidvania,movement.physics_core,genre-member,
+genre:genre.metroidvania,movement.wall_interaction,genre-member,
+genre:genre.metroidvania,persistence.save_system,genre-member,
+genre:genre.metroidvania,persistence.save_system,genre-signature,
+genre:genre.metroidvania,progression.checkpoint_flag,genre-member,
+genre:genre.metroidvania,progression.power_up_grant,genre-new,
+genre:genre.metroidvania,progression.power_up_grant,genre-signature,
+genre:genre.metroidvania,progression.skills_tree,genre-member,
+genre:genre.metroidvania,progression.xp_leveling,genre-member,
+genre:genre.metroidvania,ui.map_reveal_system,genre-new,
+genre:genre.metroidvania,ui.map_reveal_system,genre-signature,
+genre:genre.metroidvania,ui.minimap,genre-member,
+genre:genre.metroidvania,world.ability_gate,genre-new,
+genre:genre.metroidvania,world.ability_gate,genre-signature,
+genre:genre.metroidvania,world.boss_room_seal,genre-new,
+genre:genre.metroidvania,world.interconnected_map_graph,genre-new,
+genre:genre.metroidvania,world.interconnected_map_graph,genre-signature,
+genre:genre.metroidvania,world.moving_platform,genre-member,
+genre:genre.metroidvania,world.spring_launcher,genre-member,
+genre:genre.monster_taming,combat.command_round,genre-new,
+genre:genre.monster_taming,combat.move_set,genre-new,
+genre:genre.monster_taming,combat.turn_order_queue,genre-member,
+genre:genre.monster_taming,combat.type_chart,genre-member,
+genre:genre.monster_taming,inventory.slotted_bag,genre-member,
+genre:genre.monster_taming,pets.battle_party,genre-new,
+genre:genre.monster_taming,pets.capture_mechanic,genre-new,
+genre:genre.monster_taming,pets.capture_mechanic,genre-signature,
+genre:genre.monster_taming,pets.evolution_tree,genre-new,
+genre:genre.monster_taming,pets.evolution_tree,genre-signature,
+genre:genre.monster_taming,pets.gym_challenge,genre-new,
+genre:genre.monster_taming,pets.monster_dex,genre-new,
+genre:genre.monster_taming,pets.monster_dex,genre-signature,
+genre:genre.monster_taming,pets.pet_companion,genre-member,
+genre:genre.monster_taming,pets.team_composition,genre-new,
+genre:genre.monster_taming,pets.team_composition,genre-signature,
+genre:genre.monster_taming,progression.xp_leveling,genre-member,
+genre:genre.monster_taming,social.party_system,genre-member,
+genre:genre.open_world,movement.vehicle_summon,genre-new,
+genre:genre.open_world,presentation.lod_system,genre-member,
+genre:genre.open_world,progression.quest_log,genre-member,
+genre:genre.open_world,world.biome_system,genre-member,
+genre:genre.open_world,world.chunk_manager,genre-member,
+genre:genre.open_world,world.chunk_manager,genre-signature,
+genre:genre.open_world,world.day_night_cycle,genre-member,
+genre:genre.open_world,world.dynamic_encounter_spawner,genre-new,
+genre:genre.open_world,world.dynamic_encounter_spawner,genre-signature,
+genre:genre.open_world,world.mob_patrol,genre-member,
+genre:genre.open_world,world.point_of_interest_network,genre-new,
+genre:genre.open_world,world.point_of_interest_network,genre-signature,
+genre:genre.open_world,world.streaming_world_loader,genre-new,
+genre:genre.open_world,world.streaming_world_loader,genre-signature,
+genre:genre.open_world,world.terrain_generator,genre-member,
+genre:genre.open_world,world.weather_system,genre-member,
+genre:genre.open_world,world.world_builder,genre-member,
+genre:genre.open_world,world.world_state_flags,genre-new,
+genre:genre.open_world,world.world_state_flags,genre-signature,
+genre:genre.pet_sim,persistence.save_system,genre-member,
+genre:genre.pet_sim,pets.breed_genealogy,genre-new,
+genre:genre.pet_sim,pets.breed_genealogy,genre-signature,
+genre:genre.pet_sim,pets.egg_hatchery,genre-member,
+genre:genre.pet_sim,pets.pet_companion,genre-member,
+genre:genre.pet_sim,pets.pet_companion,genre-signature,
+genre:genre.pet_sim,pets.pet_show_judge,genre-new,
+genre:genre.pet_sim,pets.pet_show_judge,genre-signature,
+genre:genre.pet_sim,pets.pet_training_minigame,genre-new,
+genre:genre.pet_sim,pets.pet_training_minigame,genre-signature,
+genre:genre.pet_sim,social.home_trade_stand,genre-member,
+genre:genre.pet_sim,ui.pet_hatch_presenter,genre-member,
+genre:genre.pet_sim,ui.pet_needs_panel,genre-new,
+genre:genre.pet_sim,ui.pet_needs_panel,genre-signature,
+genre:genre.physics_sandbox,movement.joint_builder,genre-new,
+genre:genre.physics_sandbox,movement.joint_builder,genre-signature,
+genre:genre.physics_sandbox,movement.physics_core,genre-member,
+genre:genre.physics_sandbox,movement.ragdoll_system,genre-new,
+genre:genre.physics_sandbox,persistence.contraption_save_load,genre-new,
+genre:genre.physics_sandbox,persistence.contraption_save_load,genre-signature,
+genre:genre.physics_sandbox,presentation.force_visualizer,genre-new,
+genre:genre.physics_sandbox,presentation.force_visualizer,genre-signature,
+genre:genre.physics_sandbox,presentation.object_placer,genre-member,
+genre:genre.physics_sandbox,presentation.particle_system,genre-member,
+genre:genre.physics_sandbox,utility.behavior_fsm,genre-member,
+genre:genre.physics_sandbox,utility.command_bus,genre-member,
+genre:genre.physics_sandbox,world.fluid_buoyancy,genre-new,
+genre:genre.physics_sandbox,world.fluid_buoyancy,genre-signature,
+genre:genre.platformer,economy.collectible_scatter,genre-new,
+genre:genre.platformer,economy.collectible_scatter,genre-signature,
+genre:genre.platformer,movement.dash_ability,genre-member,
+genre:genre.platformer,movement.ground_sensor,genre-member,
+genre:genre.platformer,movement.ground_sensor,genre-signature,
+genre:genre.platformer,movement.jump_core,genre-member,
+genre:genre.platformer,movement.jump_core,genre-signature,
+genre:genre.platformer,movement.ledge_grab,genre-member,
+genre:genre.platformer,movement.physics_core,genre-member,
+genre:genre.platformer,movement.wall_interaction,genre-member,
+genre:genre.platformer,presentation.camera_follow,genre-member,
+genre:genre.platformer,progression.checkpoint_flag,genre-new,
+genre:genre.platformer,progression.checkpoint_flag,genre-signature,
+genre:genre.platformer,progression.level_goal,genre-member,
+genre:genre.platformer,progression.level_goal,genre-signature,
+genre:genre.platformer,utility.timer_system,genre-member,
+genre:genre.platformer,world.hazard_volume,genre-member,
+genre:genre.platformer,world.hazard_volume,genre-signature,
+genre:genre.platformer,world.moving_platform,genre-new,
+genre:genre.platformer,world.moving_platform,genre-signature,
+genre:genre.platformer,world.spring_launcher,genre-new,
+genre:genre.platformer,world.spring_launcher,genre-signature,
+genre:genre.point_and_click,inventory.core_inventory,genre-member,
+genre:genre.point_and_click,inventory.inventory_combine,genre-new,
+genre:genre.point_and_click,inventory.inventory_combine,genre-signature,
+genre:genre.point_and_click,persistence.save_system,genre-member,
+genre:genre.point_and_click,presentation.atmosphere_system,genre-member,
+genre:genre.point_and_click,ui.dialogue_box,genre-member,
+genre:genre.point_and_click,ui.dialogue_tree_engine,genre-member,
+genre:genre.point_and_click,ui.narrative_journal,genre-new,
+genre:genre.point_and_click,ui.narrative_journal,genre-signature,
+genre:genre.point_and_click,utility.room_escape_timer,genre-new,
+genre:genre.point_and_click,world.hotspot_layer,genre-new,
+genre:genre.point_and_click,world.hotspot_layer,genre-signature,
+genre:genre.point_and_click,world.puzzle_lock_chain,genre-new,
+genre:genre.point_and_click,world.puzzle_lock_chain,genre-signature,
+genre:genre.programming_game,movement.robot_command_queue,genre-new,
+genre:genre.programming_game,movement.robot_command_queue,genre-signature,
+genre:genre.programming_game,progression.code_puzzle_validator,genre-new,
+genre:genre.programming_game,progression.code_puzzle_validator,genre-signature,
+genre:genre.programming_game,progression.level_goal,genre-member,
+genre:genre.programming_game,social.leaderboard,genre-member,
+genre:genre.programming_game,ui.debugger_overlay,genre-new,
+genre:genre.programming_game,ui.debugger_overlay,genre-signature,
+genre:genre.programming_game,ui.hud,genre-member,
+genre:genre.programming_game,utility.behavior_fsm,genre-member,
+genre:genre.programming_game,utility.command_bus,genre-member,
+genre:genre.programming_game,utility.sandboxed_vm,genre-new,
+genre:genre.programming_game,utility.sandboxed_vm,genre-signature,
+genre:genre.programming_game,utility.visual_node_script,genre-new,
+genre:genre.programming_game,utility.visual_node_script,genre-signature,
+genre:genre.puzzle_platformer,movement.dash_ability,genre-member,
+genre:genre.puzzle_platformer,movement.ground_sensor,genre-member,
+genre:genre.puzzle_platformer,movement.jump_core,genre-member,
+genre:genre.puzzle_platformer,movement.jump_core,genre-signature,
+genre:genre.puzzle_platformer,movement.physics_core,genre-member,
+genre:genre.puzzle_platformer,movement.wall_interaction,genre-member,
+genre:genre.puzzle_platformer,presentation.camera_follow,genre-member,
+genre:genre.puzzle_platformer,progression.checkpoint_flag,genre-member,
+genre:genre.puzzle_platformer,progression.level_goal,genre-member,
+genre:genre.puzzle_platformer,utility.behavior_fsm,genre-member,
+genre:genre.puzzle_platformer,utility.command_bus,genre-member,
+genre:genre.puzzle_platformer,utility.rewind_time,genre-new,
+genre:genre.puzzle_platformer,utility.rewind_time,genre-signature,
+genre:genre.puzzle_platformer,world.door_gate,genre-new,
+genre:genre.puzzle_platformer,world.door_gate,genre-signature,
+genre:genre.puzzle_platformer,world.hazard_volume,genre-member,
+genre:genre.puzzle_platformer,world.moving_platform,genre-member,
+genre:genre.puzzle_platformer,world.pressure_plate,genre-new,
+genre:genre.puzzle_platformer,world.pressure_plate,genre-signature,
+genre:genre.puzzle_platformer,world.pushable_block,genre-new,
+genre:genre.puzzle_platformer,world.pushable_block,genre-signature,
+genre:genre.puzzle_platformer,world.spring_launcher,genre-member,
+genre:genre.puzzle_platformer,world.switch_mechanism,genre-new,
+genre:genre.puzzle_platformer,world.switch_mechanism,genre-signature,
+genre:genre.puzzle_platformer,world.teleport_pair,genre-new,
+genre:genre.rhythm,economy.combo_multiplier,genre-new,
+genre:genre.rhythm,economy.combo_multiplier,genre-signature,
+genre:genre.rhythm,persistence.chart_loader,genre-new,
+genre:genre.rhythm,persistence.chart_loader,genre-signature,
+genre:genre.rhythm,presentation.audio_system,genre-member,
+genre:genre.rhythm,progression.xp_leveling,genre-member,
+genre:genre.rhythm,social.leaderboard,genre-member,
+genre:genre.rhythm,social.leaderboard,genre-signature,
+genre:genre.rhythm,ui.hud,genre-member,
+genre:genre.rhythm,ui.note_highway,genre-new,
+genre:genre.rhythm,ui.note_highway,genre-signature,
+genre:genre.rhythm,utility.beat_clock,genre-new,
+genre:genre.rhythm,utility.beat_clock,genre-signature,
+genre:genre.rhythm,utility.judgement_window,genre-new,
+genre:genre.rhythm,utility.judgement_window,genre-signature,
+genre:genre.rhythm,utility.timer_system,genre-member,
+genre:genre.roguelike,combat.boss_encounter_script,genre-member,
+genre:genre.roguelike,inventory.affix_loot_generator,genre-member,
+genre:genre.roguelike,persistence.save_system,genre-member,
+genre:genre.roguelike,progression.draft_on_level_up,genre-new,
+genre:genre.roguelike,progression.draft_on_level_up,genre-signature,
+genre:genre.roguelike,progression.permadeath_flag,genre-member,
+genre:genre.roguelike,progression.permadeath_flag,genre-signature,
+genre:genre.roguelike,progression.run_meta_progression,genre-new,
+genre:genre.roguelike,progression.run_meta_progression,genre-signature,
+genre:genre.roguelike,progression.xp_leveling,genre-member,
+genre:genre.roguelike,ui.death_summary,genre-new,
+genre:genre.roguelike,ui.death_summary,genre-signature,
+genre:genre.roguelike,world.floor_descent,genre-member,
+genre:genre.roguelike,world.floor_descent,genre-signature,
+genre:genre.roguelike,world.fog_of_war_reveal,genre-member,
+genre:genre.roguelike,world.room_template,genre-member,
+genre:genre.roguelike,world.run_seed_manager,genre-new,
+genre:genre.roguelike,world.run_seed_manager,genre-signature,
+genre:genre.roguelike,world.trap_system,genre-member,
+genre:genre.shooter,combat.aim_assist,genre-new,
+genre:genre.shooter,combat.ammo_economy,genre-new,
+genre:genre.shooter,combat.ammo_economy,genre-signature,
+genre:genre.shooter,combat.cover_system,genre-new,
+genre:genre.shooter,combat.cover_system,genre-signature,
+genre:genre.shooter,combat.damage_resolver,genre-member,
+genre:genre.shooter,combat.damage_resolver,genre-signature,
+genre:genre.shooter,combat.projectile_system,genre-new,
+genre:genre.shooter,combat.projectile_system,genre-signature,
+genre:genre.shooter,combat.status_effects,genre-member,
+genre:genre.shooter,combat.weapon_loadout,genre-new,
+genre:genre.shooter,combat.weapon_loadout,genre-signature,
+genre:genre.shooter,movement.pathfinding_system,genre-member,
+genre:genre.shooter,presentation.camera_follow,genre-member,
+genre:genre.shooter,presentation.first_person_camera,genre-member,
+genre:genre.shooter,presentation.hit_feedback,genre-new,
+genre:genre.shooter,presentation.hit_feedback,genre-signature,
+genre:genre.shooter,presentation.particle_system,genre-member,
+genre:genre.shooter,presentation.screen_shake,genre-member,
+genre:genre.shooter,ui.hud,genre-member,
+genre:genre.sports,movement.ball_carrier,genre-new,
+genre:genre.sports,movement.ball_carrier,genre-signature,
+genre:genre.sports,movement.character_body,genre-member,
+genre:genre.sports,movement.physics_core,genre-member,
+genre:genre.sports,movement.run_control,genre-member,
+genre:genre.sports,movement.skill_move_set,genre-new,
+genre:genre.sports,movement.skill_move_set,genre-signature,
+genre:genre.sports,social.leaderboard,genre-member,
+genre:genre.sports,social.team_roster,genre-new,
+genre:genre.sports,social.team_roster,genre-signature,
+genre:genre.sports,ui.hud,genre-member,
+genre:genre.sports,utility.behavior_fsm,genre-member,
+genre:genre.sports,utility.match_clock,genre-new,
+genre:genre.sports,utility.match_clock,genre-signature,
+genre:genre.sports,utility.referee_rules,genre-new,
+genre:genre.sports,utility.timer_system,genre-member,
+genre:genre.sports,world.goal_zone,genre-new,
+genre:genre.sports,world.goal_zone,genre-signature,
+genre:genre.survival_adventure,combat.vital_stats,genre-new,
+genre:genre.survival_adventure,combat.vital_stats,genre-signature,
+genre:genre.survival_adventure,housing.build_placement,genre-new,
+genre:genre.survival_adventure,housing.build_placement,genre-signature,
+genre:genre.survival_adventure,inventory.core_inventory,genre-member,
+genre:genre.survival_adventure,inventory.crafting_bench,genre-member,
+genre:genre.survival_adventure,inventory.loot_table,genre-member,
+genre:genre.survival_adventure,inventory.spoilage_system,genre-new,
+genre:genre.survival_adventure,persistence.save_system,genre-member,
+genre:genre.survival_adventure,world.day_night_cycle,genre-member,
+genre:genre.survival_adventure,world.day_night_cycle,genre-signature,
+genre:genre.survival_adventure,world.fire_warmth,genre-new,
+genre:genre.survival_adventure,world.fire_warmth,genre-signature,
+genre:genre.survival_adventure,world.harvest_node,genre-new,
+genre:genre.survival_adventure,world.harvest_node,genre-signature,
+genre:genre.survival_adventure,world.hazard_volume,genre-member,
+genre:genre.survival_adventure,world.terrain_generator,genre-member,
+genre:genre.survival_adventure,world.weather_system,genre-member,
+genre:genre.survival_horror,combat.fear_sanity_meter,genre-new,
+genre:genre.survival_horror,combat.fear_sanity_meter,genre-signature,
+genre:genre.survival_horror,combat.vital_stats,genre-member,
+genre:genre.survival_horror,inventory.core_inventory,genre-member,
+genre:genre.survival_horror,inventory.scarcity_inventory,genre-new,
+genre:genre.survival_horror,inventory.scarcity_inventory,genre-signature,
+genre:genre.survival_horror,inventory.spoilage_system,genre-member,
+genre:genre.survival_horror,persistence.limited_save,genre-new,
+genre:genre.survival_horror,persistence.limited_save,genre-signature,
+genre:genre.survival_horror,presentation.atmosphere_system,genre-member,
+genre:genre.survival_horror,presentation.audio_system,genre-member,
+genre:genre.survival_horror,utility.behavior_fsm,genre-member,
+genre:genre.survival_horror,world.hiding_spot,genre-new,
+genre:genre.survival_horror,world.hiding_spot,genre-signature,
+genre:genre.survival_horror,world.mob_patrol,genre-member,
+genre:genre.survival_horror,world.stalker_ai,genre-new,
+genre:genre.survival_horror,world.stalker_ai,genre-signature,
+genre:genre.survival_horror,world.vision_system,genre-member,
+genre:genre.text_interactive_fiction,persistence.save_bookmark,genre-new,
+genre:genre.text_interactive_fiction,persistence.save_bookmark,genre-signature,
+genre:genre.text_interactive_fiction,persistence.save_system,genre-member,
+genre:genre.text_interactive_fiction,presentation.atmosphere_system,genre-member,
+genre:genre.text_interactive_fiction,presentation.audio_system,genre-member,
+genre:genre.text_interactive_fiction,ui.choice_consequence,genre-new,
+genre:genre.text_interactive_fiction,ui.choice_consequence,genre-signature,
+genre:genre.text_interactive_fiction,ui.dialogue_box,genre-member,
+genre:genre.text_interactive_fiction,ui.passage_engine,genre-new,
+genre:genre.text_interactive_fiction,ui.passage_engine,genre-signature,
+genre:genre.text_interactive_fiction,ui.story_stats,genre-new,
+genre:genre.text_interactive_fiction,ui.story_stats,genre-signature,
+genre:genre.text_interactive_fiction,ui.text_parser_fallback,genre-new,
+genre:genre.tile_matching,inventory.booster_pieces,genre-new,
+genre:genre.tile_matching,presentation.audio_system,genre-member,
+genre:genre.tile_matching,progression.cascade_scoring,genre-new,
+genre:genre.tile_matching,progression.cascade_scoring,genre-signature,
+genre:genre.tile_matching,progression.level_objective_set,genre-new,
+genre:genre.tile_matching,progression.level_objective_set,genre-signature,
+genre:genre.tile_matching,progression.xp_leveling,genre-member,
+genre:genre.tile_matching,social.leaderboard,genre-member,
+genre:genre.tile_matching,utility.timer_system,genre-member,
+genre:genre.tile_matching,world.blocker_tiles,genre-new,
+genre:genre.tile_matching,world.match_resolver,genre-new,
+genre:genre.tile_matching,world.match_resolver,genre-signature,
+genre:genre.tile_matching,world.multiplier_tile,genre-new,
+genre:genre.tile_matching,world.swap_validator,genre-new,
+genre:genre.tile_matching,world.swap_validator,genre-signature,
+genre:genre.tile_matching,world.tile_grid,genre-member,
+genre:genre.transport_tycoon,economy.currency,genre-member,
+genre:genre.transport_tycoon,economy.team_resources,genre-member,
+genre:genre.transport_tycoon,inventory.cargo_manifest,genre-new,
+genre:genre.transport_tycoon,inventory.cargo_manifest,genre-signature,
+genre:genre.transport_tycoon,inventory.core_inventory,genre-member,
+genre:genre.transport_tycoon,movement.pathfinding_system,genre-member,
+genre:genre.transport_tycoon,movement.vehicle_basic,genre-member,
+genre:genre.transport_tycoon,presentation.iso_projection,genre-member,
+genre:genre.transport_tycoon,progression.network_efficiency_score,genre-new,
+genre:genre.transport_tycoon,progression.network_efficiency_score,genre-signature,
+genre:genre.transport_tycoon,progression.production_queue,genre-member,
+genre:genre.transport_tycoon,ui.minimap,genre-member,
+genre:genre.transport_tycoon,utility.depot_dispatch,genre-new,
+genre:genre.transport_tycoon,utility.depot_dispatch,genre-signature,
+genre:genre.transport_tycoon,world.day_night_cycle,genre-member,
+genre:genre.transport_tycoon,world.passenger_flow,genre-new,
+genre:genre.transport_tycoon,world.passenger_flow,genre-signature,
+genre:genre.transport_tycoon,world.route_network,genre-new,
+genre:genre.transport_tycoon,world.route_network,genre-signature,
+genre:genre.transport_tycoon,world.tile_grid,genre-member,
+genre:genre.turn_based_tactics,combat.action_point_economy,genre-new,
+genre:genre.turn_based_tactics,combat.action_point_economy,genre-signature,
+genre:genre.turn_based_tactics,combat.cover_bonus_grid,genre-new,
+genre:genre.turn_based_tactics,combat.cover_bonus_grid,genre-signature,
+genre:genre.turn_based_tactics,combat.damage_resolver,genre-member,
+genre:genre.turn_based_tactics,combat.status_effects,genre-member,
+genre:genre.turn_based_tactics,combat.tactical_attack,genre-new,
+genre:genre.turn_based_tactics,combat.turn_order_queue,genre-new,
+genre:genre.turn_based_tactics,combat.turn_order_queue,genre-signature,
+genre:genre.turn_based_tactics,combat.type_chart,genre-new,
+genre:genre.turn_based_tactics,combat.unit_roster,genre-member,
+genre:genre.turn_based_tactics,movement.grid_movement_range,genre-new,
+genre:genre.turn_based_tactics,movement.grid_movement_range,genre-signature,
+genre:genre.turn_based_tactics,progression.permadeath_flag,genre-new,
+genre:genre.turn_based_tactics,utility.behavior_fsm,genre-member,
+genre:genre.turn_based_tactics,utility.command_bus,genre-member,
+genre:genre.turn_based_tactics,world.tile_grid,genre-member,
+genre:genre.turn_based_tactics,world.vision_system,genre-member,
+genre:genre.vehicular_combat,combat.damage_resolver,genre-member,
+genre:genre.vehicular_combat,combat.projectile_system,genre-member,
+genre:genre.vehicular_combat,combat.ram_damage_model,genre-new,
+genre:genre.vehicular_combat,combat.ram_damage_model,genre-signature,
+genre:genre.vehicular_combat,combat.status_effects,genre-member,
+genre:genre.vehicular_combat,combat.vehicle_damage_states,genre-new,
+genre:genre.vehicular_combat,combat.vehicle_damage_states,genre-signature,
+genre:genre.vehicular_combat,combat.vehicle_mount_weapons,genre-new,
+genre:genre.vehicular_combat,combat.vehicle_mount_weapons,genre-signature,
+genre:genre.vehicular_combat,movement.physics_core,genre-member,
+genre:genre.vehicular_combat,movement.vehicle_basic,genre-member,
+genre:genre.vehicular_combat,movement.vehicle_tuning,genre-member,
+genre:genre.vehicular_combat,presentation.particle_system,genre-member,
+genre:genre.vehicular_combat,presentation.screen_shake,genre-member,
+genre:genre.vehicular_combat,ui.hud,genre-member,
+genre:genre.vehicular_combat,utility.timer_system,genre-member,
+genre:genre.vehicular_combat,world.arena_hazards,genre-new,
+genre:genre.vehicular_combat,world.arena_hazards,genre-signature,
+genre:genre.vehicular_combat,world.hazard_volume,genre-member,
+housing.build_placement,inventory.core_inventory,depends-on,
+housing.build_placement,presentation.object_placer,depends-on,
+housing.build_placement,world.tile_grid,depends-on,
+housing.den_and_cache,movement.carry_in_mouth,depends-on,
+housing.furnish_mode,economy.currency,depends-on,
+housing.furnish_mode,housing.home_system,depends-on,
+housing.garage_management,economy.currency,depends-on,
+housing.garage_management,movement.vehicle_basic,depends-on,
+housing.garage_management,movement.vehicle_tuning,depends-on,
+housing.home_system,inventory.core_inventory,depends-on,
+housing.home_system,persistence.save_system,depends-on,
+inventory.affix_loot_generator,inventory.loot_table,depends-on,
+inventory.booster_pieces,inventory.core_inventory,depends-on,
+inventory.booster_pieces,world.match_resolver,depends-on,
+inventory.card_draw_deck,inventory.deck_manager,depends-on,
+inventory.cargo_manifest,economy.currency,depends-on,
+inventory.cargo_manifest,inventory.core_inventory,depends-on,
+inventory.crafting_bench,inventory.slotted_bag,depends-on,
+inventory.deck_manager,inventory.core_inventory,depends-on,
+inventory.drop_director,combat.enemy_tier_scaling,depends-on,
+inventory.gear_comparison,combat.equipment_slots,depends-on,
+inventory.gear_comparison,combat.gear_sets,depends-on,
+inventory.ground_items,world.room_template,depends-on,
+inventory.inventory_combine,inventory.core_inventory,depends-on,
+inventory.loot_table,inventory.slotted_bag,depends-on,
+inventory.potion_belt,inventory.core_inventory,depends-on,
+inventory.potion_belt,inventory.slotted_bag,depends-on,
+inventory.salvage_system,inventory.slotted_bag,depends-on,
+inventory.scarcity_inventory,inventory.core_inventory,depends-on,
+inventory.slotted_bag,inventory.core_inventory,depends-on,
+inventory.spoilage_system,inventory.core_inventory,depends-on,
+movement.ai_driver,movement.vehicle_basic,depends-on,
+movement.ai_driver,world.track_circuit,depends-on,
+movement.ball_carrier,movement.character_body,depends-on,
+movement.ball_carrier,movement.physics_core,depends-on,
+movement.character_body,movement.physics_core,depends-on,
+movement.dash_ability,movement.character_body,depends-on,
+movement.dash_ability,movement.ground_sensor,depends-on,
+movement.grapple_traversal,movement.character_body,depends-on,
+movement.grapple_traversal,movement.physics_core,depends-on,
+movement.grid_agent,world.tile_grid,depends-on,
+movement.grid_movement_range,combat.action_point_economy,depends-on,
+movement.grid_movement_range,combat.unit_roster,depends-on,
+movement.grid_movement_range,movement.pathfinding_system,depends-on,
+movement.grid_movement_range,world.tile_grid,depends-on,
+movement.grid_pathfinder,movement.grid_agent,depends-on,
+movement.grid_pathfinder,world.tile_grid,depends-on,
+movement.ground_sensor,movement.character_body,depends-on,
+movement.joint_builder,movement.physics_core,depends-on,
+movement.jump_core,movement.character_body,depends-on,
+movement.jump_core,movement.ground_sensor,depends-on,
+movement.ledge_grab,movement.character_body,depends-on,
+movement.ledge_grab,movement.ground_sensor,depends-on,
+movement.ledge_grab,movement.jump_core,depends-on,
+movement.pathfinding_system,utility.command_bus,depends-on,
+movement.pathfinding_system,world.terrain_generator,depends-on,
+movement.patrol_route,combat.unit_roster,depends-on,
+movement.pursuit_agent,combat.unit_roster,depends-on,
+movement.pursuit_agent,movement.pathfinding_system,depends-on,
+movement.ragdoll_system,movement.physics_core,depends-on,
+movement.robot_command_queue,utility.command_bus,depends-on,
+movement.robot_command_queue,utility.visual_node_script,depends-on,
+movement.run_control,movement.character_body,depends-on,
+movement.run_control,movement.ground_sensor,depends-on,
+movement.skill_move_set,movement.ball_carrier,depends-on,
+movement.token_movement,world.board_track_path,depends-on,
+movement.vehicle_summon,movement.vehicle_basic,depends-on,
+movement.vehicle_tuning,movement.physics_core,depends-on,
+movement.vehicle_tuning,movement.vehicle_basic,depends-on,
+movement.wall_interaction,movement.character_body,depends-on,
+movement.wall_interaction,movement.ground_sensor,depends-on,
+movement.wall_interaction,movement.jump_core,depends-on,
+persistence.chart_loader,persistence.datastore_safe,depends-on,
+persistence.contraption_save_load,movement.joint_builder,depends-on,
+persistence.contraption_save_load,persistence.save_system,depends-on,
+persistence.datastore_safe,persistence.save_system,depends-on,
+persistence.ghost_replay,persistence.save_system,depends-on,
+persistence.ghost_replay,world.track_circuit,depends-on,
+persistence.limited_save,inventory.core_inventory,depends-on,
+persistence.limited_save,persistence.save_system,depends-on,
+persistence.profile_adapter,persistence.datastore_safe,depends-on,
+persistence.save_bookmark,persistence.save_system,depends-on,
+persistence.save_bookmark,ui.choice_consequence,depends-on,
+persistence.schema_migrator,persistence.save_system,depends-on,
+pets.battle_party,combat.unit_roster,depends-on,
+pets.battle_party,pets.team_composition,depends-on,
+pets.breed_genealogy,pets.egg_hatchery,depends-on,
+pets.capture_mechanic,inventory.slotted_bag,depends-on,
+pets.egg_hatchery,economy.currency,depends-on,
+pets.egg_hatchery,inventory.core_inventory,depends-on,
+pets.evolution_tree,pets.pet_companion,depends-on,
+pets.evolution_tree,progression.xp_leveling,depends-on,
+pets.gym_challenge,combat.turn_order_queue,depends-on,
+pets.gym_challenge,combat.type_chart,depends-on,
+pets.gym_challenge,pets.team_composition,depends-on,
+pets.monster_dex,pets.capture_mechanic,depends-on,
+pets.pet_bond,persistence.save_system,depends-on,
+pets.pet_bond,pets.pet_companion,depends-on,
+pets.pet_companion,movement.basic_walk,depends-on,
+pets.pet_show_judge,economy.currency,depends-on,
+pets.pet_show_judge,pets.pet_companion,depends-on,
+pets.pet_training_minigame,pets.pet_companion,depends-on,
+pets.pet_training_minigame,utility.timer_system,depends-on,
+pets.scent_tracker,pets.pet_bond,depends-on,
+pets.scent_tracker,pets.pet_companion,depends-on,
+pets.scent_tracker,world.point_of_interest_network,depends-on,
+pets.team_composition,pets.pet_companion,depends-on,
+pets.team_composition,social.party_system,depends-on,
+pets.waking_thing,movement.carry_in_mouth,depends-on,
+presentation.asset_baker,presentation.asset_core,depends-on,
+presentation.asset_core,presentation.low_poly_generator,depends-on,
+presentation.atmosphere_system,world.day_night_cycle,depends-on,
+presentation.atmosphere_system,world.weather_system,depends-on,
+presentation.depth_sorter,presentation.iso_projection,depends-on,
+presentation.first_person_camera,movement.character_body,depends-on,
+presentation.force_visualizer,movement.physics_core,depends-on,
+presentation.hit_feedback,ui.hud,depends-on,
+presentation.intent_marks,combat.unit_roster,depends-on,
+presentation.lod_system,presentation.low_poly_generator,depends-on,
+presentation.object_placer,presentation.low_poly_generator,depends-on,
+presentation.object_placer,world.biome_system,depends-on,
+presentation.object_placer,world.terrain_generator,depends-on,
+presentation.photo_mode,presentation.camera_follow,depends-on,
+presentation.scent_trail_renderer,pets.scent_tracker,depends-on,
+presentation.slot_reel_resolver,presentation.audio_system,depends-on,
+presentation.slot_reel_resolver,utility.probability_core,depends-on,
+presentation.spectator_mode,presentation.camera_follow,depends-on,
+presentation.style_presets,presentation.color_palette,depends-on,
+presentation.style_presets,presentation.low_poly_generator,depends-on,
+presentation.submersion_view,presentation.atmosphere_system,depends-on,
+presentation.submersion_view,presentation.first_person_camera,depends-on,
+presentation.submersion_view,world.voxel_volume,depends-on,
+presentation.tile_cursor,presentation.iso_projection,depends-on,
+presentation.tile_cursor,world.tile_grid,depends-on,
+presentation.voxel_mesher,world.voxel_volume,depends-on,
+progression.ability_loadout,progression.skills_tree,depends-on,
+progression.achievement_milestones,persistence.save_system,depends-on,
+progression.attribute_sheet,progression.xp_leveling,depends-on,
+progression.build_respec,economy.currency,depends-on,
+progression.build_respec,progression.attribute_sheet,depends-on,
+progression.build_respec,progression.skills_tree,depends-on,
+progression.career_track,progression.skills_tree,depends-on,
+progression.career_track,world.day_night_cycle,depends-on,
+progression.cascade_scoring,world.match_resolver,depends-on,
+progression.checkpoint_flag,movement.character_body,depends-on,
+progression.checkpoint_flag,world.hazard_volume,depends-on,
+progression.code_puzzle_validator,utility.visual_node_script,depends-on,
+progression.completion_tracker,progression.level_goal,depends-on,
+progression.discovery_log,persistence.save_system,depends-on,
+progression.discovery_log,world.point_of_interest_network,depends-on,
+progression.draft_on_level_up,progression.xp_leveling,depends-on,
+progression.drift_scoring,movement.vehicle_basic,depends-on,
+progression.driver_progression,progression.skills_tree,depends-on,
+progression.driver_progression,progression.xp_leveling,depends-on,
+progression.level_goal,movement.character_body,depends-on,
+progression.level_objective_set,utility.timer_system,depends-on,
+progression.match_lifecycle,social.leaderboard,depends-on,
+progression.match_lifecycle,utility.behavior_fsm,depends-on,
+progression.match_lifecycle,utility.timer_system,depends-on,
+progression.network_efficiency_score,economy.currency,depends-on,
+progression.network_efficiency_score,world.passenger_flow,depends-on,
+progression.network_efficiency_score,world.route_network,depends-on,
+progression.onboarding_gate,persistence.save_system,depends-on,
+progression.permadeath_flag,persistence.save_system,depends-on,
+progression.photo_collection,persistence.save_system,depends-on,
+progression.photo_collection,utility.photo_composition_scorer,depends-on,
+progression.photo_contracts,persistence.save_system,depends-on,
+progression.photo_contracts,progression.photo_collection,depends-on,
+progression.power_up_grant,movement.dash_ability,depends-on,
+progression.power_up_grant,movement.jump_core,depends-on,
+progression.power_up_grant,movement.wall_interaction,depends-on,
+progression.prestige_reset,economy.currency,depends-on,
+progression.production_queue,economy.team_resources,depends-on,
+progression.production_queue,utility.timer_system,depends-on,
+progression.puzzle_difficulty_rater,utility.logic_grid_engine,depends-on,
+progression.quest_log,economy.currency,depends-on,
+progression.quest_reward_coordinator,progression.quest_log,depends-on,
+progression.relic_passive,utility.command_bus,depends-on,
+progression.run_meta_progression,persistence.save_system,depends-on,
+progression.run_meta_progression,progression.permadeath_flag,depends-on,
+progression.skills_tree,progression.xp_leveling,depends-on,
+progression.specialization,progression.skills_tree,depends-on,
+progression.upgrade_tree,economy.currency,depends-on,
+social.giver,progression.quest_log,depends-on,
+social.giver,ui.dialogue_box,depends-on,
+social.home_trade_stand,housing.home_system,depends-on,
+social.home_trade_stand,inventory.core_inventory,depends-on,
+social.home_trade_stand,social.trade_coordinator,depends-on,
+social.home_trade_stand,social.trade_remote_handler,depends-on,
+social.hotseat_turn_pass,social.party_system,depends-on,
+social.moodlet_system,social.needs_decay,depends-on,
+social.needs_decay,utility.behavior_fsm,depends-on,
+social.party_credit_guard,social.party_system,depends-on,
+social.party_formation,social.party_system,depends-on,
+social.reputation_system,progression.quest_log,depends-on,
+social.street_rep_tiers,economy.gig_economy,depends-on,
+social.team_roster,social.party_system,depends-on,
+social.team_roster,utility.behavior_fsm,depends-on,
+social.trade_coordinator,economy.currency,depends-on,
+social.trade_coordinator,inventory.core_inventory,depends-on,
+social.trade_remote_handler,social.trade_coordinator,depends-on,
+social.trade_window,economy.currency,depends-on,
+social.trade_window,inventory.slotted_bag,depends-on,
+social.trade_window,social.trade_coordinator,depends-on,
+social.trade_window,social.trade_remote_handler,depends-on,
+ui.choice_consequence,ui.passage_engine,depends-on,
+ui.death_summary,progression.run_meta_progression,depends-on,
+ui.death_summary,world.floor_descent,depends-on,
+ui.debugger_overlay,movement.robot_command_queue,depends-on,
+ui.demand_indicators,world.zone_planner,depends-on,
+ui.dialogue_tree_engine,progression.attribute_sheet,depends-on,
+ui.dialogue_tree_engine,ui.dialogue_box,depends-on,
+ui.draft_reward_screen,inventory.deck_manager,depends-on,
+ui.draft_reward_screen,inventory.loot_table,depends-on,
+ui.guided_hint_system,progression.completion_tracker,depends-on,
+ui.hint_system,utility.logic_grid_engine,depends-on,
+ui.hud,economy.currency,depends-on,
+ui.interaction_prompt,ui.safe_area_layout,depends-on,
+ui.inventory_panel,inventory.core_inventory,depends-on,
+ui.inventory_panel,inventory.slotted_bag,depends-on,
+ui.inventory_panel,ui.hud,depends-on,
+ui.map_reveal_system,ui.minimap,depends-on,
+ui.map_reveal_system,world.interconnected_map_graph,depends-on,
+ui.map_reveal_system,world.vision_system,depends-on,
+ui.minimap,world.vision_system,depends-on,
+ui.narrative_journal,ui.dialogue_box,depends-on,
+ui.note_highway,persistence.chart_loader,depends-on,
+ui.note_highway,utility.beat_clock,depends-on,
+ui.passage_engine,ui.dialogue_box,depends-on,
+ui.pause_menu,ui.safe_area_layout,depends-on,
+ui.pencil_marks,world.tile_grid,depends-on,
+ui.pet_hatch_presenter,pets.egg_hatchery,depends-on,
+ui.pet_needs_panel,pets.pet_companion,depends-on,
+ui.photo_review_presenter,progression.photo_collection,depends-on,
+ui.photo_review_presenter,progression.photo_contracts,depends-on,
+ui.photo_review_presenter,utility.photo_composition_scorer,depends-on,
+ui.quest_journal,progression.quest_log,depends-on,
+ui.quest_tracker,progression.quest_log,depends-on,
+ui.quest_tracker,ui.safe_area_layout,depends-on,
+ui.quick_select_wheel,ui.safe_area_layout,depends-on,
+ui.settings_panel,ui.safe_area_layout,depends-on,
+ui.story_stats,ui.choice_consequence,depends-on,
+ui.text_parser_fallback,ui.passage_engine,depends-on,
+ui.title_screen,ui.safe_area_layout,depends-on,
+ui.tooltip_layer,ui.safe_area_layout,depends-on,
+utility.beat_clock,presentation.audio_system,depends-on,
+utility.behavior_fsm,movement.pathfinding_system,depends-on,
+utility.behavior_fsm,utility.command_bus,depends-on,
+utility.card_effect_dsl,combat.damage_resolver,depends-on,
+utility.card_effect_dsl,combat.status_effects,depends-on,
+utility.card_effect_dsl,utility.command_bus,depends-on,
+utility.depot_dispatch,movement.vehicle_basic,depends-on,
+utility.depot_dispatch,utility.timer_system,depends-on,
+utility.depot_dispatch,world.route_network,depends-on,
+utility.judgement_window,ui.note_highway,depends-on,
+utility.judgement_window,utility.beat_clock,depends-on,
+utility.logic_grid_engine,world.noise_lib,depends-on,
+utility.logic_grid_engine,world.tile_grid,depends-on,
+utility.match_clock,utility.timer_system,depends-on,
+utility.photo_composition_scorer,presentation.photo_mode,depends-on,
+utility.probability_core,world.noise_lib,depends-on,
+utility.referee_rules,utility.match_clock,depends-on,
+utility.referee_rules,world.goal_zone,depends-on,
+utility.rewind_time,utility.timer_system,depends-on,
+utility.room_escape_timer,utility.timer_system,depends-on,
+utility.rubber_band_ai,movement.vehicle_basic,depends-on,
+utility.rubber_band_ai,world.track_circuit,depends-on,
+utility.sandboxed_vm,utility.command_bus,depends-on,
+utility.visual_node_script,utility.command_bus,depends-on,
+world.ability_gate,progression.power_up_grant,depends-on,
+world.ability_gate,progression.skills_tree,depends-on,
+world.arena_hazards,utility.timer_system,depends-on,
+world.arena_hazards,world.hazard_volume,depends-on,
+world.biome_system,world.noise_lib,depends-on,
+world.biome_system,world.terrain_generator,depends-on,
+world.blocker_tiles,world.match_resolver,depends-on,
+world.board_track_path,world.tile_grid,depends-on,
+world.boss_room_seal,combat.damage_resolver,depends-on,
+world.boss_room_seal,world.interconnected_map_graph,depends-on,
+world.cave_system,world.noise_lib,depends-on,
+world.cave_system,world.terrain_generator,depends-on,
+world.chunk_manager,movement.basic_walk,depends-on,
+world.chunk_manager,world.terrain_generator,depends-on,
+world.citizen_agent_sim,movement.pathfinding_system,depends-on,
+world.citizen_agent_sim,world.zone_planner,depends-on,
+world.daily_puzzle_seed,persistence.save_system,depends-on,
+world.daily_puzzle_seed,world.noise_lib,depends-on,
+world.disaster_event,utility.timer_system,depends-on,
+world.disaster_event,world.tile_grid,depends-on,
+world.door_gate,world.pressure_plate,depends-on,
+world.door_gate,world.switch_mechanism,depends-on,
+world.drop_deployment,movement.character_body,depends-on,
+world.drop_deployment,ui.minimap,depends-on,
+world.dungeon_doors,inventory.core_inventory,depends-on,
+world.dungeon_doors,world.floor_descent,depends-on,
+world.dynamic_encounter_spawner,combat.enemy_tier_scaling,depends-on,
+world.dynamic_encounter_spawner,world.mob_patrol,depends-on,
+world.environment_builder,presentation.style_presets,depends-on,
+world.environment_builder,world.biome_system,depends-on,
+world.environment_builder,world.weather_system,depends-on,
+world.erosion_simulator,world.terrain_generator,depends-on,
+world.fire_warmth,presentation.particle_system,depends-on,
+world.floor_descent,persistence.save_system,depends-on,
+world.fluid_buoyancy,movement.physics_core,depends-on,
+world.fluid_buoyancy,world.water_system,depends-on,
+world.fog_of_war_reveal,world.vision_system,depends-on,
+world.goal_zone,movement.physics_core,depends-on,
+world.harvest_node,inventory.loot_table,depends-on,
+world.hazard_volume,movement.character_body,depends-on,
+world.hidden_alcove,world.vision_system,depends-on,
+world.hiding_spot,movement.character_body,depends-on,
+world.hiding_spot,world.vision_system,depends-on,
+world.hotspot_layer,presentation.camera_follow,depends-on,
+world.interconnected_map_graph,world.ability_gate,depends-on,
+world.mob_patrol,movement.character_body,depends-on,
+world.moving_platform,movement.ground_sensor,depends-on,
+world.moving_platform,movement.physics_core,depends-on,
+world.moving_platform,world.switch_mechanism,depends-on,
+world.multiplier_tile,world.match_resolver,depends-on,
+world.passenger_flow,world.day_night_cycle,depends-on,
+world.passenger_flow,world.route_network,depends-on,
+world.point_of_interest_network,ui.minimap,depends-on,
+world.pressure_plate,world.pushable_block,depends-on,
+world.pushable_block,movement.physics_core,depends-on,
+world.puzzle_lock_chain,world.hotspot_layer,depends-on,
+world.rest_camp,social.party_system,depends-on,
+world.room_template,world.floor_descent,depends-on,
+world.route_network,movement.pathfinding_system,depends-on,
+world.route_network,world.tile_grid,depends-on,
+world.run_seed_manager,persistence.save_system,depends-on,
+world.service_coverage,world.tile_grid,depends-on,
+world.spring_launcher,movement.character_body,depends-on,
+world.spring_launcher,movement.physics_core,depends-on,
+world.stalker_ai,movement.pathfinding_system,depends-on,
+world.stalker_ai,utility.behavior_fsm,depends-on,
+world.stalker_ai,world.mob_patrol,depends-on,
+world.streaming_world_loader,presentation.lod_system,depends-on,
+world.streaming_world_loader,world.chunk_manager,depends-on,
+world.surface_approach,presentation.object_placer,depends-on,
+world.surface_approach,world.floor_descent,depends-on,
+world.surface_approach,world.terrain_generator,depends-on,
+world.swap_validator,world.match_resolver,depends-on,
+world.teleport_pair,movement.character_body,depends-on,
+world.terrain_generator,world.noise_lib,depends-on,
+world.track_circuit,utility.timer_system,depends-on,
+world.trap_system,world.hazard_volume,depends-on,
+world.water_system,world.terrain_generator,depends-on,
+world.waypoint_travel,ui.minimap,depends-on,
+world.weather_system,world.day_night_cycle,depends-on,
+world.world_builder,presentation.object_placer,depends-on,
+world.world_builder,world.biome_system,depends-on,
+world.world_builder,world.cave_system,depends-on,
+world.world_builder,world.erosion_simulator,depends-on,
+world.world_builder,world.terrain_generator,depends-on,
+world.world_builder,world.water_system,depends-on,
+world.world_state_flags,persistence.save_system,depends-on,
+world.zone_collapse,ui.minimap,depends-on,
+world.zone_collapse,world.hazard_volume,depends-on,
+world.zone_planner,world.tile_grid,depends-on,
