@@ -483,6 +483,18 @@
     },
     {
       "detail": "open",
+      "kind": "backlog-question",
+      "source": "backlog:q-2026-12-03-combat.turn_meter",
+      "target": "combat.turn_meter"
+    },
+    {
+      "detail": "",
+      "kind": "raised-by",
+      "source": "backlog:q-2026-12-03-combat.turn_meter",
+      "target": "gemini/game-components/2026-12-03"
+    },
+    {
+      "detail": "open",
       "kind": "backlog-wiring",
       "source": "backlog:undeclared-egg-hatchery",
       "target": "pets.egg_hatchery"
@@ -4098,6 +4110,12 @@
       "kind": "covers",
       "source": "gemini/game-components/2026-12-02",
       "target": "combat.party_command_queue"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-03",
+      "target": "combat.turn_meter"
     },
     {
       "detail": "",
@@ -11256,6 +11274,12 @@
       "type": "backlog"
     },
     {
+      "id": "backlog:q-2026-12-03-combat.turn_meter",
+      "kind": "question",
+      "status": "open",
+      "type": "backlog"
+    },
+    {
       "id": "backlog:undeclared-egg-hatchery",
       "kind": "wiring",
       "status": "open",
@@ -12015,6 +12039,10 @@
     },
     {
       "id": "gemini/game-components/2026-12-02",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-03",
       "type": "source"
     },
     {
@@ -14335,6 +14363,12 @@
       "id": "q-2026-12-02-combat.party_command_queue",
       "kind": "question",
       "target": "combat.party_command_queue"
+    },
+    {
+      "ask": "Check that turn_meter replaces only the initiative order, leaving turn announcement, round counting and turn ending to combat.turn_order_queue.",
+      "id": "q-2026-12-03-combat.turn_meter",
+      "kind": "question",
+      "target": "combat.turn_meter"
     },
     {
       "ask": "Decide whether economy.shop, social.giver and world.surface_approach belong in the dungeon_crawler and action_rpg genres, and add them if so.",
