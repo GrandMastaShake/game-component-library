@@ -4,6 +4,7 @@ backlog:hold-arpg-ability-kits,gemini/game-components-design/2026-10-09-master-d
 backlog:hold-dungeon-webgl,gemini/game-components/2026-10-29,raised-by,
 backlog:hold-dungeon-webgl,world.dungeon_doors,backlog-wiring,hold
 backlog:plan-audio-spectrum-conductor,gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor,raised-by,
+backlog:plan-audio-spectrum-conductor,presentation.audio_spectrum_conductor,backlog-planned-component,done
 backlog:plan-continuous-tracking,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-hold-notes,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-life-gauge,gemini/game-components-design/2026-10-09-master-document,raised-by,
@@ -1582,6 +1583,7 @@ presentation.asset_baker,presentation.asset_core,depends-on,
 presentation.asset_core,presentation.low_poly_generator,depends-on,
 presentation.atmosphere_system,world.day_night_cycle,depends-on,
 presentation.atmosphere_system,world.weather_system,depends-on,
+presentation.audio_spectrum_conductor,presentation.audio_system,depends-on,
 presentation.depth_sorter,presentation.iso_projection,depends-on,
 presentation.first_person_camera,movement.character_body,depends-on,
 presentation.force_visualizer,movement.physics_core,depends-on,

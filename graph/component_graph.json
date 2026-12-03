@@ -32,6 +32,12 @@
       "target": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor"
     },
     {
+      "detail": "done",
+      "kind": "backlog-planned-component",
+      "source": "backlog:plan-audio-spectrum-conductor",
+      "target": "presentation.audio_spectrum_conductor"
+    },
+    {
       "detail": "",
       "kind": "raised-by",
       "source": "backlog:plan-continuous-tracking",
@@ -9502,6 +9508,12 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "presentation.audio_spectrum_conductor",
+      "target": "presentation.audio_system"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "presentation.depth_sorter",
       "target": "presentation.iso_projection"
     },
@@ -11000,7 +11012,7 @@
     {
       "id": "backlog:plan-audio-spectrum-conductor",
       "kind": "planned-component",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -12712,6 +12724,13 @@
     },
     {
       "category": "presentation",
+      "id": "presentation.audio_spectrum_conductor",
+      "path": "components/presentation/AudioSpectrumConductor.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "presentation",
       "id": "presentation.audio_system",
       "path": "components/presentation/AudioSystem.component.json",
       "tier": "external-only",
@@ -14077,12 +14096,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Add a descriptor for a presentation-only listener that turns the master audio mix into four smoothed band levels for stage visuals, read-only and never touching timing or score. Master doc 3.12 and the spec describe it.",
-      "id": "plan-audio-spectrum-conductor",
-      "kind": "planned-component",
-      "target": "presentation.audio_spectrum_conductor"
-    },
     {
       "ask": "Add a descriptor for sustain and hold notes: a note with a start and an end, judged on press and on release, with a tick or drain while held. Master doc section 3.6. The id is a proposal.",
       "id": "plan-hold-notes",

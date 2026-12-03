@@ -1,0 +1,141 @@
+{
+  "id": "presentation.audio_spectrum_conductor",
+  "name": "Audio Spectrum Conductor",
+  "category": "presentation",
+  "description": "Turns what the player is hearing into four smoothed loudness levels that stage visuals can read every frame: sub-bass, bass, midrange and treble. It taps the mix that presentation.audio_system plays, splits the spectrum into four log-spaced bands, averages each band, converts to decibels, smooths with a fast rise and a slow fall, and normalizes against a rolling average so a quiet track and a loud one both fill the 0 to 1 range.\n\nIT IS A PASSIVE TAP. It never changes playback, never touches song position, judgement, hit testing or score, and nothing in gameplay may read it. utility.beat_clock stays the only timing truth; a dropped analysis frame here can dim a light, never move a note. That is why it has no events: the levels are read, not announced, and a rule that wanted to react to a bass hit would be reading presentation as if it were timing.\n\nWHAT READS IT: equalizer pillars, a subwoofer pulse, bloom or emission intensity, particle rates, and ui.note_highway if it wants its lanes to glow with the music. The four levels are also offered as one vector so a shader can take them in a single uniform. Band edges, attack and decay are data, so a genre can weight the bass for a club stage and the treble for a chiptune one.\n\nWHEN NOTHING IS PLAYING the levels fall to zero at the decay rate rather than snapping, and the rolling average resets on presentation.musicChanged so a new track does not inherit the last one's loudness.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "busName",
+      "type": "string",
+      "required": false,
+      "default": "master",
+      "description": "Which mix to listen to. The master bus by default; a music-only sub-mix keeps footsteps out of the lights."
+    },
+    {
+      "name": "bandEdgesHz",
+      "type": "array",
+      "required": false,
+      "default": [
+        20,
+        60,
+        250,
+        4000,
+        20000
+      ],
+      "description": "Five edges for four bands: sub-bass, bass, midrange, treble."
+    },
+    {
+      "name": "bandWeights",
+      "type": "array",
+      "required": false,
+      "default": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "description": "Per-band gain after normalization, so a stage can lean on the bass or the treble."
+    },
+    {
+      "name": "attackMs",
+      "type": "number",
+      "required": false,
+      "default": 10,
+      "description": "How fast a level rises. Short, so a kick drum lands on the frame it is heard."
+    },
+    {
+      "name": "decayMs",
+      "type": "number",
+      "required": false,
+      "default": 180,
+      "description": "How fast a level falls. Longer than the attack, so lights breathe instead of flickering."
+    },
+    {
+      "name": "rollingWindowSeconds",
+      "type": "number",
+      "required": false,
+      "default": 4,
+      "description": "Window for the rolling average that normalization divides by."
+    },
+    {
+      "name": "fftSize",
+      "type": "number",
+      "required": false,
+      "default": 2048,
+      "description": "Analysis size handed to the engine's spectrum analyzer; larger resolves the bass better and responds later."
+    },
+    {
+      "name": "enabled",
+      "type": "boolean",
+      "required": false,
+      "default": true,
+      "description": "Off means every level decays to zero and no analysis runs, for low-end devices."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "bandLevels",
+      "type": "array",
+      "description": "Four normalized levels from 0 to 1, lowest band first."
+    },
+    {
+      "name": "bandVector",
+      "type": "object",
+      "description": "The same four levels as x, y, z, w for a shader uniform."
+    },
+    {
+      "name": "loudestBand",
+      "type": "number",
+      "description": "Index of the band with the highest level this frame, or -1 when all are zero."
+    }
+  ],
+  "events": {
+    "emits": [],
+    "listensTo": [
+      "presentation.musicChanged"
+    ]
+  },
+  "dependencies": [
+    "presentation.audio_system"
+  ],
+  "tags": [
+    "audio",
+    "spectrum",
+    "visualizer",
+    "rhythm",
+    "stage",
+    "presentation-only"
+  ],
+  "provenance": "Planned in the master design document (section 3.12) and its Audio Spectrum Conductor spec (2026-10-12), both filed under sources/gemini. Searched the catalogue on 2026-12-03 for spectrum, equalizer, FFT, frequency and visualizer: nothing analyses audio. presentation.audio_system plays sound and says nothing about what it sounds like; utility.beat_clock maps playback position to beats and is timing truth, which this must never become; presentation.force_visualizer draws physics forces. Library-native."
+}
