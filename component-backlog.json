@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "about": "Work queue for the scheduled component build runs. Item kinds: planned-component, planned-feature, question, wiring, docs. Status: open, done, hold. A done item needs a resolution. tools/component_graph.py reads this file and lints it. source is a Gemini note id or audit:component-graph for gaps the graph tool itself found.",
+  "items": [
+    {
+      "id": "plan-audio-spectrum-conductor",
+      "kind": "planned-component",
+      "target": "presentation.audio_spectrum_conductor",
+      "status": "open",
+      "source": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
+      "ask": "Add a descriptor for a presentation-only listener that turns the master audio mix into four smoothed band levels for stage visuals, read-only and never touching timing or score. Master doc 3.12 and the spec describe it."
+    },
+    {
+      "id": "plan-hold-notes",
+      "kind": "planned-feature",
+      "target": "utility.hold_note_tracker",
+      "status": "open",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "ask": "Add a descriptor for sustain and hold notes: a note with a start and an end, judged on press and on release, with a tick or drain while held. Master doc section 3.6. The id is a proposal."
+    },
+    {
+      "id": "plan-scroll-velocity",
+      "kind": "planned-feature",
+      "target": "ui.scroll_velocity_curve",
+      "status": "open",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "ask": "Add a descriptor for scroll velocity: a timeline of speed changes that maps chart time to highway distance without changing judgement timing. Master doc section 3.7. The id is a proposal."
+    },
+    {
+      "id": "plan-rhythm-action-bridge",
+      "kind": "planned-feature",
+      "target": "combat.rhythm_action_dispatcher",
+      "status": "open",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "ask": "Check whether combat.phrase_highway and combat.phrase_resolver already cover turning judged hits into combat actions. If they do, record that and close this item; if not, add a descriptor. Master doc section 3.8. The id is a proposal."
+    },
+    {
+      "id": "plan-life-gauge",
+      "kind": "planned-feature",
+      "target": "combat.rhythm_life_gauge",
+      "status": "open",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "ask": "Add a descriptor for a rhythm life gauge and fail state: judgements raise or drain a gauge and an empty gauge ends the song. Master doc section 3.9. The id is a proposal."
+    },
+    {
+      "id": "plan-continuous-tracking",
+      "kind": "planned-feature",
+      "target": "utility.continuous_track_judge",
+      "status": "open",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "ask": "Add a descriptor for continuous curve or laser notes judged by how closely an analog input follows a path over time. Master doc section 3.10. The id is a proposal."
+    },
+    {
+      "id": "plan-rhythm-camera",
+      "kind": "planned-feature",
+      "target": "presentation.rhythm_camera_director",
+      "status": "open",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "ask": "Add a descriptor for a presentation-only camera and stage director keyed to beat and section changes. Master doc section 3.11. The id is a proposal."
+    },
+    {
+      "id": "q-2026-11-01-combat.vital_stats",
+      "kind": "question",
+      "target": "combat.vital_stats",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-01",
+      "ask": "Check whether the survival-drain description is the real role, since the master doc describes a health-sacrifice mechanic."
+    },
+    {
+      "id": "q-2026-11-02-presentation.low_poly_generator",
+      "kind": "question",
+      "target": "presentation.low_poly_generator",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-02",
+      "ask": "Check whether the prompt and WebGL description replaces the older prop optimization scope or needs its own descriptor."
+    },
+    {
+      "id": "q-2026-11-02-combat.hotbar_abilities",
+      "kind": "question",
+      "target": "combat.hotbar_abilities",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-02",
+      "ask": "Check that the description says cooldowns and resource costs still apply to casts that prepared_spellbook authorizes."
+    },
+    {
+      "id": "q-2026-11-03-combat.turn_order_queue",
+      "kind": "question",
+      "target": "combat.turn_order_queue",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-03",
+      "ask": "Check whether one turn per combatant per round fits combatants whose speed lets them act more than once."
+    },
+    {
+      "id": "q-2026-11-04-inventory.slotted_bag",
+      "kind": "question",
+      "target": "inventory.slotted_bag",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-04",
+      "ask": "Check whether salvage removing exactly one item is right, or batch salvage of stacks should be supported."
+    },
+    {
+      "id": "q-2026-11-05-inventory.ground_items",
+      "kind": "question",
+      "target": "inventory.ground_items",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-05",
+      "ask": "Check whether persistent dropped items apply in every room type or need a per-floor cap."
+    },
+    {
+      "id": "q-2026-11-06-movement.pathfinding_system",
+      "kind": "question",
+      "target": "movement.pathfinding_system",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-06",
+      "ask": "Check whether cancel and interrupt commands from the command bus should also be handled."
+    },
+    {
+      "id": "q-2026-11-07-presentation.audio_system",
+      "kind": "question",
+      "target": "presentation.audio_system",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-07",
+      "ask": "Check which volume bucket beat-clock metronome clicks should route to."
+    },
+    {
+      "id": "q-2026-11-08-presentation.battle_stage",
+      "kind": "question",
+      "target": "presentation.battle_stage",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-08",
+      "ask": "Check whether 3D hosts need a standard spatial query in place of the 2D slotOf answer."
+    },
+    {
+      "id": "q-2026-11-09-combat.boss_encounter_script",
+      "kind": "question",
+      "target": "combat.boss_encounter_script",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-09",
+      "ask": "Check that enrage only publishes state and replacement attacks, leaving timed effects to status_effects."
+    },
+    {
+      "id": "q-2026-11-09-combat.damage_resolver",
+      "kind": "question",
+      "target": "combat.damage_resolver",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-09",
+      "ask": "Check that the spawn metadata passed on at defeat is described accurately for loot, XP and mastery consumers."
+    },
+    {
+      "id": "q-2026-11-11-progression.mastery",
+      "kind": "question",
+      "target": "progression.mastery",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-11",
+      "ask": "Check that mastery is strictly event driven with no direct point-allocation input."
+    },
+    {
+      "id": "q-2026-11-12-progression.ability_loadout",
+      "kind": "question",
+      "target": "progression.ability_loadout",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-12",
+      "ask": "Check that mid-combat swap lockouts are governed entirely by ability_loadout."
+    },
+    {
+      "id": "q-2026-11-13-presentation.asset_baker",
+      "kind": "question",
+      "target": "presentation.asset_baker",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-13",
+      "ask": "Check that runtime descriptors always come from the exported glTF readback rather than source geometry."
+    },
+    {
+      "id": "q-2026-11-14-combat.elite_telegraph_scheduler",
+      "kind": "question",
+      "target": "combat.elite_telegraph_scheduler",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-14",
+      "ask": "Check that telegraph cancellation comes only from upstream encounter transitions, not damage thresholds."
+    },
+    {
+      "id": "q-2026-11-15-progression.specialization",
+      "kind": "question",
+      "target": "progression.specialization",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-15",
+      "ask": "Check whether restoring earlier choices without revalidating edited content is intended."
+    },
+    {
+      "id": "q-2026-11-16-housing.den_and_cache",
+      "kind": "question",
+      "target": "housing.den_and_cache",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-16",
+      "ask": "Check that it owns only dens and buried caches, leaving needs, warmth and ground effects to other components."
+    },
+    {
+      "id": "q-2026-11-16-progression.body_dials",
+      "kind": "question",
+      "target": "progression.body_dials",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-16",
+      "ask": "Check that five dials sharing one fixed budget per level is described accurately."
+    },
+    {
+      "id": "q-2026-11-17-world.scent_field",
+      "kind": "question",
+      "target": "world.scent_field",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-17",
+      "ask": "Check that it only reports what can be smelled at a spot (ground for short range and old trails, air for long range with a wind-bent bearing)."
+    },
+    {
+      "id": "q-2026-11-18-pets.waking_thing",
+      "kind": "question",
+      "target": "pets.waking_thing",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-18",
+      "ask": "Check that readiness and the first-words reveal are kept apart, so a ready thing waits for a still moment before revealing."
+    },
+    {
+      "id": "q-2026-11-19-movement.carry_in_mouth",
+      "kind": "question",
+      "target": "movement.carry_in_mouth",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-19",
+      "ask": "Check that it only reports that the mouth is busy without enforcing it, and how a too-heavy item is handled."
+    },
+    {
+      "id": "q-2026-11-20-combat.elite_affixes",
+      "kind": "question",
+      "target": "combat.elite_affixes",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-20",
+      "ask": "Check that assign returns one complete spawn-metadata record and restore works by elite instance id without rerolling."
+    },
+    {
+      "id": "q-2026-11-21-progression.quest_reward_coordinator",
+      "kind": "question",
+      "target": "progression.quest_reward_coordinator",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-21",
+      "ask": "Check that it is never wired to legacy inline completions the quest log already paid, and that duplicates pay nothing."
+    },
+    {
+      "id": "q-2026-11-22-progression.build_respec",
+      "kind": "question",
+      "target": "progression.build_respec",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-22",
+      "ask": "Check that a respec completes only when every expected owner has acknowledged exactly once."
+    },
+    {
+      "id": "q-2026-11-23-combat.elite_encounter_director",
+      "kind": "question",
+      "target": "combat.elite_encounter_director",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-23",
+      "ask": "Check that admitting and removing board units is left to combat.unit_roster, and that reset removes living units silently."
+    },
+    {
+      "id": "q-2026-11-24-ui.quest_journal",
+      "kind": "question",
+      "target": "ui.quest_journal",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-24",
+      "ask": "Check that it is a pure read model owning only filtering, selection, ordering and unread display."
+    },
+    {
+      "id": "q-2026-11-25-presentation.asset_core",
+      "kind": "question",
+      "target": "presentation.asset_core",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-25",
+      "ask": "Check that ID-based operations are the canonical asset state and array positions are never used as identity."
+    },
+    {
+      "id": "q-2026-11-26-combat.command_round",
+      "kind": "question",
+      "target": "combat.command_round",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-26",
+      "ask": "Check that it owns only sequencing and PP commitment and routes everything else to its owners."
+    },
+    {
+      "id": "q-2026-11-27-inventory.drop_director",
+      "kind": "question",
+      "target": "inventory.drop_director",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-27",
+      "ask": "Check that it decides only whether and how many loot rolls happen, with dry-streak protection off by default."
+    },
+    {
+      "id": "q-2026-11-28-inventory.gear_comparison",
+      "kind": "question",
+      "target": "inventory.gear_comparison",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-28",
+      "ask": "Check that it only publishes per-stat deltas and a build-weighted score and never equips or changes inventory."
+    },
+    {
+      "id": "q-2026-11-29-inventory.salvage_system",
+      "kind": "question",
+      "target": "inventory.salvage_system",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-29",
+      "ask": "Check that it refuses equipped, locked, quest-marked or unknown items by default and is all-or-nothing."
+    },
+    {
+      "id": "q-2026-11-30-combat.tactical_pause",
+      "kind": "question",
+      "target": "combat.tactical_pause",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-30",
+      "ask": "Check that manual pause and auto-pause are two ways into one shared pause state."
+    },
+    {
+      "id": "q-2026-12-01-combat.prepared_spellbook",
+      "kind": "question",
+      "target": "combat.prepared_spellbook",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-01",
+      "ask": "Check that it spends exactly one matching prepared cast, only on a successful cast, and nothing on a rejected one."
+    },
+    {
+      "id": "q-2026-12-02-combat.party_command_queue",
+      "kind": "question",
+      "target": "combat.party_command_queue",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-02",
+      "ask": "Check that every released order goes out on the existing command bus with no private route into a caster or walker."
+    },
+    {
+      "id": "wire-shop-giver-surface",
+      "kind": "wiring",
+      "target": "genres/action_rpg.genre.json",
+      "status": "open",
+      "source": "gemini/game-components/2026-10-17",
+      "ask": "Decide whether economy.shop, social.giver and world.surface_approach belong in the dungeon_crawler and action_rpg genres, and add them if so."
+    },
+    {
+      "id": "wire-event-log-presets",
+      "kind": "wiring",
+      "target": "ui.event_log",
+      "status": "open",
+      "source": "gemini/game-components/2026-10-29",
+      "ask": "Add event_log narration presets for the arena-lock and item set-down events, or record why not."
+    },
+    {
+      "id": "docs-readme-count",
+      "kind": "docs",
+      "target": "README.md",
+      "status": "open",
+      "source": "gemini/game-components/2026-11-14",
+      "ask": "The README says 81 component descriptors while the catalog holds 330. Update the count or drop the number."
+    },
+    {
+      "id": "hold-dungeon-webgl",
+      "kind": "wiring",
+      "target": "world.dungeon_doors",
+      "status": "hold",
+      "source": "gemini/game-components/2026-10-29",
+      "ask": "Whether dungeon_doors and floor_descent get webgl implementations. Held: that work lives in the consuming app, outside this repo."
+    },
+    {
+      "id": "hold-arpg-ability-kits",
+      "kind": "planned-feature",
+      "target": "genres/action_rpg.genre.json",
+      "status": "hold",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "ask": "The master doc sections 1.1 to 1.11 describe eleven named ability kits. Held for Alex to decide whether they become content, compounds or nothing here."
+    },
+    {
+      "id": "undeclared-egg-hatchery",
+      "kind": "wiring",
+      "target": "pets.egg_hatchery",
+      "status": "open",
+      "source": "audit:component-graph",
+      "ask": "pets.egg_hatchery and ui.pet_hatch_presenter name native Roblox modules that exist and have specs, but their roblox implementation still says unmapped. Set the right status and module, and decide which descriptor roblox-adapters/native/PetHatchFlow.lua belongs to."
+    }
+  ]
+}

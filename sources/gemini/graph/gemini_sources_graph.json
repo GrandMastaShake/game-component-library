@@ -1,0 +1,3812 @@
+{
+  "directed": true,
+  "edges": [
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AggroTable.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/BlockParrySystem.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/ComboChain.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/StatusEffects.component.json"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/ComboMultiplier.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/AffixLootGenerator.component.json"
+    },
+    {
+      "found_by": "links line 25",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/persistence/ChartLoader.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/SkillsTree.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/NoteHighway.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/BeatClock.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/JudgementWindow.component.json"
+    },
+    {
+      "found_by": "links line 27",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:docs/EVENT_CONTRACTS.md"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:genres/action_rpg.genre.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:genres/rhythm.genre.json"
+    },
+    {
+      "found_by": "links line 26",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "repo:tools/validate_component_graph.py"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components-design/2026-10-09-master-document",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components-design"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
+      "sureness": "INFERRED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/NoteHighway.component.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/BeatClock.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
+      "sureness": "EXTRACTED",
+      "target": "repo:genres/rhythm.genre.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components-design"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/BlockParrySystem.component.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/GachaBanner.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/PitySystem.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/movement/CharacterBody.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "INFERRED",
+      "target": "gemini/game-components/2026-10-13"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/BlockParrySystem.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/GachaBanner.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/PitySystem.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/movement/CharacterBody.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-14"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/UnitRoster.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Currency.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/ObjectPlacer.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestLog.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/XPLeveling.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/DialogueBox.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/EventLog.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/BiomeSystem.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-16"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/UnitRoster.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestLog.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/DialogueBox.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/EventLog.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-17",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-17"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/UnitRoster.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/EventLog.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-18",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-18"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/persistence/SchemaMigrator.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/InterfaceRouter.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/CaveSystem.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/WaterSystem.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-19"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-20"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-21"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-22"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-23"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-24",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-24"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-25",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-25"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-26"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-27"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-28"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/BossEncounterScript.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/RoomEncounters.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/GroundItems.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestLog.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/EventLog.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/DayNightCycle.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/DungeonDoors.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/FloorDescent.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-29"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/BossEncounterScript.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/RoomEncounters.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/GroundItems.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestLog.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/EventLog.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/DayNightCycle.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/DungeonDoors.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/FloorDescent.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-30"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/AimAssist.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/BossEncounterScript.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/RoomEncounters.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/GroundItems.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestLog.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/EventLog.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/DayNightCycle.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/DungeonDoors.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/FloorDescent.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-10-31",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-01",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-01",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-10-31"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/VitalStats.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-01",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-01"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/PreparedSpellbook.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/TurnMeter.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/TurnOrderQueue.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/AffixLootGenerator.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/DropDirector.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/GroundItems.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/SlottedBag.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/movement/PathfindingSystem.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/AudioSystem.component.json"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/BattleStage.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/LowPolyGenerator.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-03",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-03",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-02"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-03",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/TurnMeter.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-03",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/TurnOrderQueue.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-03",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-04",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-04",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-03"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-04",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/SalvageSystem.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-04",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/SlottedBag.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-04",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-05",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-05",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-04"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-05",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/GroundItems.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-05",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-06",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-06",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-05"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-06",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/movement/PathfindingSystem.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-06",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/CommandBus.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-06",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-07",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-07",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-06"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-07",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/AudioSystem.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-07",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/BeatClock.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-07",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-08",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-08",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-07"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-08",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/BattleStage.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-08",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-08"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/BossEncounterScript.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/EliteTelegraphScheduler.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/UnitRoster.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/persistence/SaveSystem.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/AssetCore.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/AbilityLoadout.component.json"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestLog.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/PartySystem.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/NarrativeJournal.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/BossRoomSeal.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-11",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-11",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-09"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-11",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-11",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/Mastery.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-11",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-12",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-12",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-11"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-12",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-12",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/AbilityLoadout.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-12",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-13",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-13",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-12"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/AssetBaker.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-13",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-14",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-14",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-13"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/EliteTelegraphScheduler.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-14",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-15",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-15",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-14"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-15",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/BuildRespec.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-15",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/Specialization.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-15",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-15"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/ComboChain.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/ThrowTech.component.json"
+    },
+    {
+      "found_by": "links line 22",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/economy/Shop.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/housing/DenAndCache.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/movement/CarryInMouth.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/pets/WakingThing.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/HitFeedback.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/BodyDials.component.json"
+    },
+    {
+      "found_by": "links line 23",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/social/Giver.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/JudgementWindow.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/ScentField.component.json"
+    },
+    {
+      "found_by": "links line 24",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/SurfaceApproach.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-17",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-17",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-16"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/ScentField.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-17",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-18",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-18",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-17"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/pets/WakingThing.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-18",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-19",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-19",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-18"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/movement/CarryInMouth.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-19",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-20",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-20",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-19"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/EliteAffixes.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-20",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-21",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-21",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-20"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestLog.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/QuestRewardCoordinator.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-21",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-22",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-22",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-21"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/BuildRespec.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-22",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-23",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-23",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-22"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/EliteEncounterDirector.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/UnitRoster.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-23",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-24",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-24",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-23"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/QuestJournal.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-24",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-25",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-25",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-24"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/AssetCore.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-25",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-25"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/CommandRound.component.json"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/MoveSet.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/TypeChart.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/pets/BattleParty.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/pets/CaptureMechanic.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-27",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-27",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-26"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/DropDirector.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-27",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-28",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-28",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-27"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/GearComparison.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-28",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-29",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-29",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-28"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/inventory/SalvageSystem.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-29",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-30",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-30",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-16"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-11-30",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-29"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-11-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/TacticalPause.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-11-30",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-16"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-30"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/PreparedSpellbook.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-02",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-02",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-16"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-02",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-12-01"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/PartyCommandQueue.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-12-02",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
+    }
+  ],
+  "graph": {
+    "format_version": "1",
+    "name": "gemini_sources"
+  },
+  "multigraph": true,
+  "nodes": [
+    {
+      "brief": "unknown",
+      "date": "2026-10-09",
+      "drive": "https://docs.google.com/document/d/15Fa91H8x8llFFJ1wtcqoGSif4JgCe64RoNkKHa2gbQk",
+      "id": "gemini/game-components-design/2026-10-09-master-document",
+      "kind": "source",
+      "path": "sources/gemini/game-components-design/2026-10-09-master-document.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components-design",
+      "title": "Game Component Library - Architecture & Design Master Document"
+    },
+    {
+      "brief": "unknown",
+      "date": "2026-10-12",
+      "drive": "https://docs.google.com/document/d/1wFJ56JdRAxmiSzVXQ0_BJSHovr7lpGjssG3NigMSJ3E",
+      "id": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
+      "kind": "source",
+      "path": "sources/gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components-design",
+      "title": "Component Specification - Audio Spectrum Conductor - 2026-10-12"
+    },
+    {
+      "brief": "game-components v2",
+      "date": "2026-10-13",
+      "drive": "https://docs.google.com/document/d/1KaJBUNYK1Dab56TX7vwIWqDukLtnpKBCHhtnC4mHFm4",
+      "id": "gemini/game-components/2026-10-13",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-13.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-13"
+    },
+    {
+      "brief": "game-components v2",
+      "date": "2026-10-14",
+      "drive": "https://docs.google.com/document/d/11PInr_nsKd9Xmrtan0I6SHsRVTVPYa-CHrCJupnJChA",
+      "id": "gemini/game-components/2026-10-14",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-14.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-14"
+    },
+    {
+      "brief": "game-components v5",
+      "date": "2026-10-16",
+      "drive": "https://docs.google.com/document/d/1qjcLzjh5KKLDVKYKGrYLzB5BPp7KPvoEr80HhkPhCdQ",
+      "id": "gemini/game-components/2026-10-16",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-16.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-16"
+    },
+    {
+      "brief": "game-components v5",
+      "date": "2026-10-17",
+      "drive": "https://docs.google.com/document/d/1DHSx2OmQKZbO10CTacd0aYX9rIprrJXwXukGyffkAL8",
+      "id": "gemini/game-components/2026-10-17",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-17.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-17"
+    },
+    {
+      "brief": "game-components v5",
+      "date": "2026-10-18",
+      "drive": "https://docs.google.com/document/d/12Ki8_U7Dzkj9K4qgInEk9LaxTw1BXcW75BIzkrgSugY",
+      "id": "gemini/game-components/2026-10-18",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-18.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-18"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-19",
+      "drive": "https://docs.google.com/document/d/11qP34oLOimEhU6UtvEzioOUwI_lILGffJcjqZY1ANPI",
+      "id": "gemini/game-components/2026-10-19",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-19.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-19"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-20",
+      "drive": "https://docs.google.com/document/d/1GJ9MVHt3P1wizIQODjNNNMZhxCeLntipxzQr5Atl7gM",
+      "id": "gemini/game-components/2026-10-20",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-20.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-20"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-21",
+      "drive": "https://docs.google.com/document/d/1vKopUoU2gdODrtAVOoakZqnYMZarwCaLWK8njnwKQIo",
+      "id": "gemini/game-components/2026-10-21",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-21.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-21"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-22",
+      "drive": "https://docs.google.com/document/d/1JplvM52DJje4LkicCupK1gT7VzvnolR-cDdVwwYAspo",
+      "id": "gemini/game-components/2026-10-22",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-22.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-22"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-23",
+      "drive": "https://docs.google.com/document/d/1kSWH1MwcRRKMU_wT3WfZI1UzTd06DFIWnGt18aCLUs4",
+      "id": "gemini/game-components/2026-10-23",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-23.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-23"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-24",
+      "drive": "https://docs.google.com/document/d/1jJa-hTZLO1ZYUIBhEUHIyk77yXpU7S0i1FWIJh4Cbfc",
+      "id": "gemini/game-components/2026-10-24",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-24.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-24"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-25",
+      "drive": "https://docs.google.com/document/d/1oZV2LdnHflXxMrEIFRFhLAW0WmMgvIIJvL3_2e7fMiw",
+      "id": "gemini/game-components/2026-10-25",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-25.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-25"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-26",
+      "drive": "https://docs.google.com/document/d/1ShibYHk5sb1JGAcMR3NANyxJpxEecqXIMsMwfq9Ib98",
+      "id": "gemini/game-components/2026-10-26",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-26.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-26"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-27",
+      "drive": "https://docs.google.com/document/d/1ioZnNVZ1eXGhxAIexedrt9OnPUtQf_-LMrTpNz4r5_I",
+      "id": "gemini/game-components/2026-10-27",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-27.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-27"
+    },
+    {
+      "brief": "game-components v6",
+      "date": "2026-10-28",
+      "drive": "https://docs.google.com/document/d/1GLWi6O2lIP2xLWL6RS76Kij8C6xWuXA9NMTSKgeWKrc",
+      "id": "gemini/game-components/2026-10-28",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-28.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-28"
+    },
+    {
+      "brief": "game-components v7",
+      "date": "2026-10-29",
+      "drive": "https://docs.google.com/document/d/1prYxEuPr_jGrtEuO9xAWoxgAIbPnICiemE0Tmhv0fgk",
+      "id": "gemini/game-components/2026-10-29",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-29.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-29"
+    },
+    {
+      "brief": "game-components v7",
+      "date": "2026-10-30",
+      "drive": "https://docs.google.com/document/d/1BTlrP9xxkK0c2NBhKA3dDFj7CvcEYA5O8j6CzDcp4a0",
+      "id": "gemini/game-components/2026-10-30",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-30.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-30"
+    },
+    {
+      "brief": "game-components v7",
+      "date": "2026-10-31",
+      "drive": "https://docs.google.com/document/d/17d8-Rpa1kyLMCm4-aUBFAu6tZIlqUco1N52JkEpIr3c",
+      "id": "gemini/game-components/2026-10-31",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-10-31.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-10-31"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-01",
+      "drive": "https://docs.google.com/document/d/1bn-S-3S450NLrcH8g-SqYKwq9LvMeINW4qKsS1UUfZM",
+      "id": "gemini/game-components/2026-11-01",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-01.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-01"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-02",
+      "drive": "https://docs.google.com/document/d/17X2J1HV-B30Lpxhy1d4l4G6T5Oo1pgQBeXifjMWv4Cw",
+      "id": "gemini/game-components/2026-11-02",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-02.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-02"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-03",
+      "drive": "https://docs.google.com/document/d/1Syx6zWU883pwo2qUtqOW-WzCPWhEmL8BHaMUd9ihrZE",
+      "id": "gemini/game-components/2026-11-03",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-03.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-03"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-04",
+      "drive": "https://docs.google.com/document/d/1ZStMqDEJlb8QuKBswK2WO0FxyeQRXxjY8wGcJKMndKs",
+      "id": "gemini/game-components/2026-11-04",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-04.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-04"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-05",
+      "drive": "https://docs.google.com/document/d/1rjqkOdRtcSCeOyrq77as9LjlvYUiJyKKCXUskpfAKfY",
+      "id": "gemini/game-components/2026-11-05",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-05.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-05"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-06",
+      "drive": "https://docs.google.com/document/d/1fnoytU4TV5U-FR3PD7FTiKIfcC-SeOVFhGRPQmpPJEY",
+      "id": "gemini/game-components/2026-11-06",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-06.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-06"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-07",
+      "drive": "https://docs.google.com/document/d/1dxnjLI9t98B0B7thlQojGx9zv6q2mtbQNDgcIDByqos",
+      "id": "gemini/game-components/2026-11-07",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-07.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-07"
+    },
+    {
+      "brief": "game-components v8",
+      "date": "2026-11-08",
+      "drive": "https://docs.google.com/document/d/1MHcMbMd5NCH4bCjO-qoMXG1fxXxJz1JqotgwE5yYq-s",
+      "id": "gemini/game-components/2026-11-08",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-08.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-08"
+    },
+    {
+      "brief": "game-components v9",
+      "date": "2026-11-09",
+      "drive": "https://docs.google.com/document/d/1t4k10q4G3i8MqcIP0WYBppbQIGLdR2x3BFdpGVoBrWM",
+      "id": "gemini/game-components/2026-11-09",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-09.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-09"
+    },
+    {
+      "brief": "game-components v9",
+      "date": "2026-11-11",
+      "drive": "https://docs.google.com/document/d/1vW95qAevXzYMJ9GDK4E_emqtpbDCUDtx8YnhGalIdP0",
+      "id": "gemini/game-components/2026-11-11",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-11.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-11"
+    },
+    {
+      "brief": "game-components v9",
+      "date": "2026-11-12",
+      "drive": "https://docs.google.com/document/d/1iWurD48Elu9QeKDl7ryNKLDwgOV_qVc60WHAUmFU23s",
+      "id": "gemini/game-components/2026-11-12",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-12.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-12"
+    },
+    {
+      "brief": "game-components v9",
+      "date": "2026-11-13",
+      "drive": "https://docs.google.com/document/d/176Wstpv5jhoDmqv-Z9XxlgxHRPrEzP2Tf7wAY5sVcWs",
+      "id": "gemini/game-components/2026-11-13",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-13.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-13"
+    },
+    {
+      "brief": "game-components v9",
+      "date": "2026-11-14",
+      "drive": "https://docs.google.com/document/d/1bYErzszjxqGofhVajmU90uwZdC0nV5IPI_XIPsGZdLs",
+      "id": "gemini/game-components/2026-11-14",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-14.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-14"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-15",
+      "drive": "https://docs.google.com/document/d/12na3fp_qyFW7qJM83gelJKJ6w2IJcjRg6AfKXEYCYWU",
+      "id": "gemini/game-components/2026-11-15",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-15.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-15"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-16",
+      "drive": "https://docs.google.com/document/d/1Deb4_eqGGzgszNAUD_NCqN5HeMLBbyS1GUE_NOH8MPY",
+      "id": "gemini/game-components/2026-11-16",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-16.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-16"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-17",
+      "drive": "https://docs.google.com/document/d/1y3zYxDW_9z0hJE4QovgUmX9IeKpJXOsw1H92r1B6EIM",
+      "id": "gemini/game-components/2026-11-17",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-17.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-17"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-18",
+      "drive": "https://docs.google.com/document/d/1zOWXBqhmvQKGDMzCqtovpJ6G_gYVp9vCTUuRY3Y4lio",
+      "id": "gemini/game-components/2026-11-18",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-18.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-18"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-19",
+      "drive": "https://docs.google.com/document/d/1irjJqfZA9NT5Ss48Zvqazan74PZTaq-X9j-hGlHRMs0",
+      "id": "gemini/game-components/2026-11-19",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-19.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-19"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-20",
+      "drive": "https://docs.google.com/document/d/1MsdtCmQv22BKTPbrqStNHLcHNSb59gN69zK-cfhdUPk",
+      "id": "gemini/game-components/2026-11-20",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-20.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-20"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-21",
+      "drive": "https://docs.google.com/document/d/1IQLJoLHRv2HwK5w1DNCjuOANOsrCo13_Rkk_sDokZ5w",
+      "id": "gemini/game-components/2026-11-21",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-21.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-21"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-22",
+      "drive": "https://docs.google.com/document/d/1v02_8kfJwAutNqkBcP49CxhM9cloUVuzwVYLSu1USTw",
+      "id": "gemini/game-components/2026-11-22",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-22.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-22"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-23",
+      "drive": "https://docs.google.com/document/d/1TI2atauvmg2Ktzq8f3Cu_pUPRg4hUj4eFQ4deQRqL8Y",
+      "id": "gemini/game-components/2026-11-23",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-23.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-23"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-24",
+      "drive": "https://docs.google.com/document/d/1F6w7a3ioNrfNcdHuUmIWsdY1MHtOFmBx5txbrTFbvLI",
+      "id": "gemini/game-components/2026-11-24",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-24.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-24"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-25",
+      "drive": "https://docs.google.com/document/d/1WtlRq7v4NrU_azWOeCpleb4VG_69_IBaJalsqQuXKK0",
+      "id": "gemini/game-components/2026-11-25",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-25.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-25"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-26",
+      "drive": "https://docs.google.com/document/d/1JPdH_y8x0uj0UB15_OxOVW46-WG9O8Mma2LDzpXRsGY",
+      "id": "gemini/game-components/2026-11-26",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-26.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-26"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-27",
+      "drive": "https://docs.google.com/document/d/1I6X5OFhlNhekNzE6b7A_Lb8Xq5j0f2UodcwZSwnCGCU",
+      "id": "gemini/game-components/2026-11-27",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-27.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-27"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-28",
+      "drive": "https://docs.google.com/document/d/1KA8UTBudoKr9dtlm56g-4PBfZ13E0N2d3T-nhgIR2Ds",
+      "id": "gemini/game-components/2026-11-28",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-28.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-28"
+    },
+    {
+      "brief": "game-components v10",
+      "date": "2026-11-29",
+      "drive": "https://docs.google.com/document/d/12ww11xSzjdea_EaZJJ75QqmEIQ0N7rWfoRTu17jmy0s",
+      "id": "gemini/game-components/2026-11-29",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-29.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-29"
+    },
+    {
+      "brief": "game-components v11",
+      "date": "2026-11-30",
+      "drive": "https://docs.google.com/document/d/1K20Hgcjl7bQ7wAOzSng4zbiSVRvIArJj9r7-f36EBDw",
+      "id": "gemini/game-components/2026-11-30",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-11-30.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-11-30"
+    },
+    {
+      "brief": "game-components v11",
+      "date": "2026-12-01",
+      "drive": "https://docs.google.com/document/d/1_APYxL4E7-VcGGDp3NbXrnVLLYLW-dGB4aDLSRjqfwc",
+      "id": "gemini/game-components/2026-12-01",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-12-01.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-12-01"
+    },
+    {
+      "brief": "game-components v11",
+      "date": "2026-12-02",
+      "drive": "https://docs.google.com/document/d/1v4dI0WCUzGmLmkHv8uqzP9AHH_7ZiowqLqp3u4QE9ag",
+      "id": "gemini/game-components/2026-12-02",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-12-02.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-12-02"
+    },
+    {
+      "id": "repo:components/combat/AggroTable.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/AggroTable.component.json"
+    },
+    {
+      "id": "repo:components/combat/AimAssist.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/AimAssist.component.json"
+    },
+    {
+      "id": "repo:components/combat/BlockParrySystem.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/BlockParrySystem.component.json"
+    },
+    {
+      "id": "repo:components/combat/BossEncounterScript.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/BossEncounterScript.component.json"
+    },
+    {
+      "id": "repo:components/combat/ComboChain.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/ComboChain.component.json"
+    },
+    {
+      "id": "repo:components/combat/CommandRound.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/CommandRound.component.json"
+    },
+    {
+      "id": "repo:components/combat/DamageResolver.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/DamageResolver.component.json"
+    },
+    {
+      "id": "repo:components/combat/EliteAffixes.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/EliteAffixes.component.json"
+    },
+    {
+      "id": "repo:components/combat/EliteEncounterDirector.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/EliteEncounterDirector.component.json"
+    },
+    {
+      "id": "repo:components/combat/EliteTelegraphScheduler.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/EliteTelegraphScheduler.component.json"
+    },
+    {
+      "id": "repo:components/combat/HotbarAbilities.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/HotbarAbilities.component.json"
+    },
+    {
+      "id": "repo:components/combat/MoveSet.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/MoveSet.component.json"
+    },
+    {
+      "id": "repo:components/combat/PartyCommandQueue.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/PartyCommandQueue.component.json"
+    },
+    {
+      "id": "repo:components/combat/PreparedSpellbook.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/PreparedSpellbook.component.json"
+    },
+    {
+      "id": "repo:components/combat/RoomEncounters.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/RoomEncounters.component.json"
+    },
+    {
+      "id": "repo:components/combat/StatusEffects.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/StatusEffects.component.json"
+    },
+    {
+      "id": "repo:components/combat/TacticalPause.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/TacticalPause.component.json"
+    },
+    {
+      "id": "repo:components/combat/ThrowTech.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/ThrowTech.component.json"
+    },
+    {
+      "id": "repo:components/combat/TurnMeter.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/TurnMeter.component.json"
+    },
+    {
+      "id": "repo:components/combat/TurnOrderQueue.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/TurnOrderQueue.component.json"
+    },
+    {
+      "id": "repo:components/combat/TypeChart.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/TypeChart.component.json"
+    },
+    {
+      "id": "repo:components/combat/UnitRoster.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/UnitRoster.component.json"
+    },
+    {
+      "id": "repo:components/combat/VitalStats.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/VitalStats.component.json"
+    },
+    {
+      "id": "repo:components/economy/ComboMultiplier.component.json",
+      "kind": "repo-path",
+      "path": "components/economy/ComboMultiplier.component.json"
+    },
+    {
+      "id": "repo:components/economy/Currency.component.json",
+      "kind": "repo-path",
+      "path": "components/economy/Currency.component.json"
+    },
+    {
+      "id": "repo:components/economy/GachaBanner.component.json",
+      "kind": "repo-path",
+      "path": "components/economy/GachaBanner.component.json"
+    },
+    {
+      "id": "repo:components/economy/PitySystem.component.json",
+      "kind": "repo-path",
+      "path": "components/economy/PitySystem.component.json"
+    },
+    {
+      "id": "repo:components/economy/Shop.component.json",
+      "kind": "repo-path",
+      "path": "components/economy/Shop.component.json"
+    },
+    {
+      "id": "repo:components/housing/DenAndCache.component.json",
+      "kind": "repo-path",
+      "path": "components/housing/DenAndCache.component.json"
+    },
+    {
+      "id": "repo:components/inventory/AffixLootGenerator.component.json",
+      "kind": "repo-path",
+      "path": "components/inventory/AffixLootGenerator.component.json"
+    },
+    {
+      "id": "repo:components/inventory/DropDirector.component.json",
+      "kind": "repo-path",
+      "path": "components/inventory/DropDirector.component.json"
+    },
+    {
+      "id": "repo:components/inventory/GearComparison.component.json",
+      "kind": "repo-path",
+      "path": "components/inventory/GearComparison.component.json"
+    },
+    {
+      "id": "repo:components/inventory/GroundItems.component.json",
+      "kind": "repo-path",
+      "path": "components/inventory/GroundItems.component.json"
+    },
+    {
+      "id": "repo:components/inventory/SalvageSystem.component.json",
+      "kind": "repo-path",
+      "path": "components/inventory/SalvageSystem.component.json"
+    },
+    {
+      "id": "repo:components/inventory/SlottedBag.component.json",
+      "kind": "repo-path",
+      "path": "components/inventory/SlottedBag.component.json"
+    },
+    {
+      "id": "repo:components/movement/CarryInMouth.component.json",
+      "kind": "repo-path",
+      "path": "components/movement/CarryInMouth.component.json"
+    },
+    {
+      "id": "repo:components/movement/CharacterBody.component.json",
+      "kind": "repo-path",
+      "path": "components/movement/CharacterBody.component.json"
+    },
+    {
+      "id": "repo:components/movement/PathfindingSystem.component.json",
+      "kind": "repo-path",
+      "path": "components/movement/PathfindingSystem.component.json"
+    },
+    {
+      "id": "repo:components/persistence/ChartLoader.component.json",
+      "kind": "repo-path",
+      "path": "components/persistence/ChartLoader.component.json"
+    },
+    {
+      "id": "repo:components/persistence/SaveSystem.component.json",
+      "kind": "repo-path",
+      "path": "components/persistence/SaveSystem.component.json"
+    },
+    {
+      "id": "repo:components/persistence/SchemaMigrator.component.json",
+      "kind": "repo-path",
+      "path": "components/persistence/SchemaMigrator.component.json"
+    },
+    {
+      "id": "repo:components/pets/BattleParty.component.json",
+      "kind": "repo-path",
+      "path": "components/pets/BattleParty.component.json"
+    },
+    {
+      "id": "repo:components/pets/CaptureMechanic.component.json",
+      "kind": "repo-path",
+      "path": "components/pets/CaptureMechanic.component.json"
+    },
+    {
+      "id": "repo:components/pets/WakingThing.component.json",
+      "kind": "repo-path",
+      "path": "components/pets/WakingThing.component.json"
+    },
+    {
+      "id": "repo:components/presentation/AssetBaker.component.json",
+      "kind": "repo-path",
+      "path": "components/presentation/AssetBaker.component.json"
+    },
+    {
+      "id": "repo:components/presentation/AssetCore.component.json",
+      "kind": "repo-path",
+      "path": "components/presentation/AssetCore.component.json"
+    },
+    {
+      "id": "repo:components/presentation/AudioSystem.component.json",
+      "kind": "repo-path",
+      "path": "components/presentation/AudioSystem.component.json"
+    },
+    {
+      "id": "repo:components/presentation/BattleStage.component.json",
+      "kind": "repo-path",
+      "path": "components/presentation/BattleStage.component.json"
+    },
+    {
+      "id": "repo:components/presentation/HitFeedback.component.json",
+      "kind": "repo-path",
+      "path": "components/presentation/HitFeedback.component.json"
+    },
+    {
+      "id": "repo:components/presentation/LowPolyGenerator.component.json",
+      "kind": "repo-path",
+      "path": "components/presentation/LowPolyGenerator.component.json"
+    },
+    {
+      "id": "repo:components/presentation/ObjectPlacer.component.json",
+      "kind": "repo-path",
+      "path": "components/presentation/ObjectPlacer.component.json"
+    },
+    {
+      "id": "repo:components/progression/AbilityLoadout.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/AbilityLoadout.component.json"
+    },
+    {
+      "id": "repo:components/progression/BodyDials.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/BodyDials.component.json"
+    },
+    {
+      "id": "repo:components/progression/BuildRespec.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/BuildRespec.component.json"
+    },
+    {
+      "id": "repo:components/progression/Mastery.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/Mastery.component.json"
+    },
+    {
+      "id": "repo:components/progression/QuestLog.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/QuestLog.component.json"
+    },
+    {
+      "id": "repo:components/progression/QuestRewardCoordinator.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/QuestRewardCoordinator.component.json"
+    },
+    {
+      "id": "repo:components/progression/SkillsTree.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/SkillsTree.component.json"
+    },
+    {
+      "id": "repo:components/progression/Specialization.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/Specialization.component.json"
+    },
+    {
+      "id": "repo:components/progression/XPLeveling.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/XPLeveling.component.json"
+    },
+    {
+      "id": "repo:components/social/Giver.component.json",
+      "kind": "repo-path",
+      "path": "components/social/Giver.component.json"
+    },
+    {
+      "id": "repo:components/social/PartySystem.component.json",
+      "kind": "repo-path",
+      "path": "components/social/PartySystem.component.json"
+    },
+    {
+      "id": "repo:components/ui/DialogueBox.component.json",
+      "kind": "repo-path",
+      "path": "components/ui/DialogueBox.component.json"
+    },
+    {
+      "id": "repo:components/ui/EventLog.component.json",
+      "kind": "repo-path",
+      "path": "components/ui/EventLog.component.json"
+    },
+    {
+      "id": "repo:components/ui/InterfaceRouter.component.json",
+      "kind": "repo-path",
+      "path": "components/ui/InterfaceRouter.component.json"
+    },
+    {
+      "id": "repo:components/ui/NarrativeJournal.component.json",
+      "kind": "repo-path",
+      "path": "components/ui/NarrativeJournal.component.json"
+    },
+    {
+      "id": "repo:components/ui/NoteHighway.component.json",
+      "kind": "repo-path",
+      "path": "components/ui/NoteHighway.component.json"
+    },
+    {
+      "id": "repo:components/ui/QuestJournal.component.json",
+      "kind": "repo-path",
+      "path": "components/ui/QuestJournal.component.json"
+    },
+    {
+      "id": "repo:components/utility/BeatClock.component.json",
+      "kind": "repo-path",
+      "path": "components/utility/BeatClock.component.json"
+    },
+    {
+      "id": "repo:components/utility/CommandBus.component.json",
+      "kind": "repo-path",
+      "path": "components/utility/CommandBus.component.json"
+    },
+    {
+      "id": "repo:components/utility/JudgementWindow.component.json",
+      "kind": "repo-path",
+      "path": "components/utility/JudgementWindow.component.json"
+    },
+    {
+      "id": "repo:components/world/BiomeSystem.component.json",
+      "kind": "repo-path",
+      "path": "components/world/BiomeSystem.component.json"
+    },
+    {
+      "id": "repo:components/world/BossRoomSeal.component.json",
+      "kind": "repo-path",
+      "path": "components/world/BossRoomSeal.component.json"
+    },
+    {
+      "id": "repo:components/world/CaveSystem.component.json",
+      "kind": "repo-path",
+      "path": "components/world/CaveSystem.component.json"
+    },
+    {
+      "id": "repo:components/world/DayNightCycle.component.json",
+      "kind": "repo-path",
+      "path": "components/world/DayNightCycle.component.json"
+    },
+    {
+      "id": "repo:components/world/DungeonDoors.component.json",
+      "kind": "repo-path",
+      "path": "components/world/DungeonDoors.component.json"
+    },
+    {
+      "id": "repo:components/world/FloorDescent.component.json",
+      "kind": "repo-path",
+      "path": "components/world/FloorDescent.component.json"
+    },
+    {
+      "id": "repo:components/world/ScentField.component.json",
+      "kind": "repo-path",
+      "path": "components/world/ScentField.component.json"
+    },
+    {
+      "id": "repo:components/world/SurfaceApproach.component.json",
+      "kind": "repo-path",
+      "path": "components/world/SurfaceApproach.component.json"
+    },
+    {
+      "id": "repo:components/world/WaterSystem.component.json",
+      "kind": "repo-path",
+      "path": "components/world/WaterSystem.component.json"
+    },
+    {
+      "id": "repo:docs/EVENT_CONTRACTS.md",
+      "kind": "repo-path",
+      "path": "docs/EVENT_CONTRACTS.md"
+    },
+    {
+      "id": "repo:genres/action_rpg.genre.json",
+      "kind": "repo-path",
+      "path": "genres/action_rpg.genre.json"
+    },
+    {
+      "id": "repo:genres/rhythm.genre.json",
+      "kind": "repo-path",
+      "path": "genres/rhythm.genre.json"
+    },
+    {
+      "id": "repo:tools/validate_component_graph.py",
+      "kind": "repo-path",
+      "path": "tools/validate_component_graph.py"
+    },
+    {
+      "id": "stream:game-components",
+      "kind": "stream",
+      "stream": "game-components"
+    },
+    {
+      "id": "stream:game-components-design",
+      "kind": "stream",
+      "stream": "game-components-design"
+    }
+  ]
+}
