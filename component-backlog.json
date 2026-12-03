@@ -6,9 +6,10 @@
       "id": "plan-audio-spectrum-conductor",
       "kind": "planned-component",
       "target": "presentation.audio_spectrum_conductor",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor",
-      "ask": "Add a descriptor for a presentation-only listener that turns the master audio mix into four smoothed band levels for stage visuals, read-only and never touching timing or score. Master doc 3.12 and the spec describe it."
+      "ask": "Add a descriptor for a presentation-only listener that turns the master audio mix into four smoothed band levels for stage visuals, read-only and never touching timing or score. Master doc 3.12 and the spec describe it.",
+      "resolution": "Added components/presentation/AudioSpectrumConductor.component.json: a presentation-only, read-only tap with four normalized band levels, no events, depending only on presentation.audio_system. No implementation yet on any target."
     },
     {
       "id": "plan-hold-notes",
