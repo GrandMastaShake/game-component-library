@@ -340,6 +340,14 @@
       "ask": "Check that turn_meter replaces only the initiative order, leaving turn announcement, round counting and turn ending to combat.turn_order_queue."
     },
     {
+      "id": "q-2026-12-04-combat.phrase_highway",
+      "kind": "question",
+      "target": "combat.phrase_highway",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-04",
+      "ask": "Check that a stray strike spoils the note nearest it in time, and that the highway reports what was played (and per-note judgements) while the phrase verdict stays with combat.phrase_resolver."
+    },
+    {
       "id": "wire-shop-giver-surface",
       "kind": "wiring",
       "target": "genres/action_rpg.genre.json",
