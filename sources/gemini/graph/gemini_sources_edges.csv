@@ -398,3 +398,8 @@ gemini/game-components/2026-12-03,gemini/game-components/2026-11-16,builds-on,EX
 gemini/game-components/2026-12-03,gemini/game-components/2026-12-02,builds-on,EXTRACTED,links line 12
 gemini/game-components/2026-12-03,repo:components/combat/TurnMeter.component.json,covers,EXTRACTED,links line 14
 gemini/game-components/2026-12-03,stream:game-components,in-stream,EXTRACTED,front matter stream
+gemini/game-components/2026-12-04,gemini/game-components-design/2026-10-09-master-document,builds-on,EXTRACTED,links line 11
+gemini/game-components/2026-12-04,gemini/game-components/2026-11-16,builds-on,EXTRACTED,links line 13
+gemini/game-components/2026-12-04,gemini/game-components/2026-12-03,builds-on,EXTRACTED,links line 12
+gemini/game-components/2026-12-04,repo:components/combat/PhraseHighway.component.json,covers,EXTRACTED,links line 14
+gemini/game-components/2026-12-04,stream:game-components,in-stream,EXTRACTED,front matter stream
