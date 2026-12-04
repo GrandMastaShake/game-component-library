@@ -15,9 +15,10 @@
       "id": "plan-hold-notes",
       "kind": "planned-feature",
       "target": "utility.hold_note_tracker",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components-design/2026-10-09-master-document",
-      "ask": "Add a descriptor for sustain and hold notes: a note with a start and an end, judged on press and on release, with a tick or drain while held. Master doc section 3.6. The id is a proposal."
+      "ask": "Add a descriptor for sustain and hold notes: a note with a start and an end, judged on press and on release, with a tick or drain while held. Master doc section 3.6. The id is a proposal.",
+      "resolution": "Added utility.hold_note_tracker: hold lifecycle after the head judgement, body ticks on the beat grid, release grace and tail judgement; scoring left to listeners."
     },
     {
       "id": "plan-scroll-velocity",

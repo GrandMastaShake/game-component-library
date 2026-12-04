@@ -1,0 +1,76 @@
+{
+  "id": "utility.hold_note_tracker",
+  "name": "Hold Note Tracker",
+  "category": "utility",
+  "description": "Owns the life of a sustain or hold note between its head and its tail. The head press is graded by utility.judgement_window like any other note; once a head lands, this component takes over the body: while the input stays down it emits a tick on each quantized beat subdivision from utility.beat_clock, and when the input lifts it judges the release against the note's end time. A short release grace lets a player who slips off re-press before the hold breaks, so a twitch is not a dropped hold; past the grace the hold breaks, the remaining ticks are forfeited, and a break event fires once. It deliberately does not score: the head, body and tail split is published as data so economy.combo_multiplier and other listeners can weigh it, and it does not draw (ui.note_highway draws the tail) or parse charts (persistence.chart_loader supplies each hold's end time through the highway's spawned notes).",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {"target": "canvas2d", "status": "unmapped", "module": null},
+    {"target": "webgl", "status": "unmapped", "module": null},
+    {"target": "roblox", "status": "unmapped", "module": null},
+    {"target": "unity", "status": "unmapped", "module": null},
+    {"target": "godot", "status": "unmapped", "module": null}
+  ],
+  "inputs": [
+    {
+      "name": "tickSubdivision",
+      "type": "number",
+      "required": false,
+      "default": 4,
+      "description": "Body ticks per beat while a hold is held. 4 gives sixteenth-note ticks in 4/4, which the master design document names as the default; ticks land on the clock's quantized grid, never on frames."
+    },
+    {
+      "name": "releaseGraceSeconds",
+      "type": "number",
+      "required": false,
+      "default": 0.1,
+      "description": "How long the input may lift mid-hold before the hold breaks. A re-press inside the grace resumes the hold with no penalty and no break event."
+    },
+    {
+      "name": "tailWindowSeconds",
+      "type": "number",
+      "required": false,
+      "default": 0.09,
+      "description": "Absolute delta for a clean release at the tail. Releasing earlier than this before the end time counts as a break; releasing late, or holding past the end, completes the hold."
+    },
+    {
+      "name": "scoreSplit",
+      "type": "object",
+      "required": false,
+      "default": {"head": 0.4, "body": 0.4, "tail": 0.2},
+      "description": "Share of a hold's value carried by the head press, the body ticks and the tail release. Published for scoring listeners; this component never turns it into points itself."
+    }
+  ],
+  "outputs": [
+    {"name": "activeHolds", "type": "array", "description": "Holds currently in progress, each with its lane, end time and ticks earned so far."},
+    {"name": "lastHoldResult", "type": "string", "description": "completed or broken, for the most recent hold to finish."},
+    {"name": "scoreSplit", "type": "object", "description": "The head, body and tail shares in force, echoed for listeners that score."}
+  ],
+  "events": {
+    "emits": [
+      "utility.holdStarted",
+      "utility.holdTicked",
+      "utility.holdBroken",
+      "utility.holdCompleted"
+    ],
+    "listensTo": [
+      "input.hitNote",
+      "input.releaseNote",
+      "ui.noteSpawned",
+      "utility.judgementPerfect",
+      "utility.judgementGood",
+      "utility.judgementMiss",
+      "utility.beatTicked"
+    ]
+  },
+  "dependencies": [
+    "utility.judgement_window",
+    "utility.beat_clock",
+    "ui.note_highway"
+  ],
+  "tags": ["rhythm", "hold", "sustain", "judgement", "timing"],
+  "provenance": "Planned in the master design document (section 3.6, Sustain and Hold), filed under sources/gemini. Searched the catalogue on 2026-12-04 for sustain, hold note, long note and release: nothing owns a held note. utility.judgement_window grades single presses and the unhit miss only; economy.combo_multiplier and other matches use hold in other senses (holding a streak, holding an item). Library-native."
+}

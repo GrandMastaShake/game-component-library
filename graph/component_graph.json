@@ -50,6 +50,12 @@
       "target": "gemini/game-components-design/2026-10-09-master-document"
     },
     {
+      "detail": "done",
+      "kind": "backlog-planned-feature",
+      "source": "backlog:plan-hold-notes",
+      "target": "utility.hold_note_tracker"
+    },
+    {
       "detail": "",
       "kind": "raised-by",
       "source": "backlog:plan-life-gauge",
@@ -10378,6 +10384,24 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "utility.hold_note_tracker",
+      "target": "ui.note_highway"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "utility.hold_note_tracker",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "utility.hold_note_tracker",
+      "target": "utility.judgement_window"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "utility.judgement_window",
       "target": "ui.note_highway"
     },
@@ -11042,7 +11066,7 @@
     {
       "id": "backlog:plan-hold-notes",
       "kind": "planned-feature",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -13564,6 +13588,13 @@
     },
     {
       "category": "utility",
+      "id": "utility.hold_note_tracker",
+      "path": "components/utility/HoldNoteTracker.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "utility",
       "id": "utility.judgement_window",
       "path": "components/utility/JudgementWindow.component.json",
       "tier": "contract-only",
@@ -14124,12 +14155,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Add a descriptor for sustain and hold notes: a note with a start and an end, judged on press and on release, with a tick or drain while held. Master doc section 3.6. The id is a proposal.",
-      "id": "plan-hold-notes",
-      "kind": "planned-feature",
-      "target": "utility.hold_note_tracker"
-    },
     {
       "ask": "Add a descriptor for scroll velocity: a timeline of speed changes that maps chart time to highway distance without changing judgement timing. Master doc section 3.7. The id is a proposal.",
       "id": "plan-scroll-velocity",

@@ -7,6 +7,7 @@ backlog:plan-audio-spectrum-conductor,gemini/game-components-design/2026-10-12-s
 backlog:plan-audio-spectrum-conductor,presentation.audio_spectrum_conductor,backlog-planned-component,done
 backlog:plan-continuous-tracking,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-hold-notes,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-hold-notes,utility.hold_note_tracker,backlog-planned-feature,done
 backlog:plan-life-gauge,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-rhythm-action-bridge,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-rhythm-camera,gemini/game-components-design/2026-10-09-master-document,raised-by,
@@ -1728,6 +1729,9 @@ utility.card_effect_dsl,utility.command_bus,depends-on,
 utility.depot_dispatch,movement.vehicle_basic,depends-on,
 utility.depot_dispatch,utility.timer_system,depends-on,
 utility.depot_dispatch,world.route_network,depends-on,
+utility.hold_note_tracker,ui.note_highway,depends-on,
+utility.hold_note_tracker,utility.beat_clock,depends-on,
+utility.hold_note_tracker,utility.judgement_window,depends-on,
 utility.judgement_window,ui.note_highway,depends-on,
 utility.judgement_window,utility.beat_clock,depends-on,
 utility.logic_grid_engine,world.noise_lib,depends-on,
