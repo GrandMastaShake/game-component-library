@@ -501,6 +501,18 @@
     },
     {
       "detail": "open",
+      "kind": "backlog-question",
+      "source": "backlog:q-2026-12-04-combat.phrase_highway",
+      "target": "combat.phrase_highway"
+    },
+    {
+      "detail": "",
+      "kind": "raised-by",
+      "source": "backlog:q-2026-12-04-combat.phrase_highway",
+      "target": "gemini/game-components/2026-12-04"
+    },
+    {
+      "detail": "open",
       "kind": "backlog-wiring",
       "source": "backlog:undeclared-egg-hatchery",
       "target": "pets.egg_hatchery"
@@ -4122,6 +4134,12 @@
       "kind": "covers",
       "source": "gemini/game-components/2026-12-03",
       "target": "combat.turn_meter"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-04",
+      "target": "combat.phrase_highway"
     },
     {
       "detail": "",
@@ -11304,6 +11322,12 @@
       "type": "backlog"
     },
     {
+      "id": "backlog:q-2026-12-04-combat.phrase_highway",
+      "kind": "question",
+      "status": "open",
+      "type": "backlog"
+    },
+    {
       "id": "backlog:undeclared-egg-hatchery",
       "kind": "wiring",
       "status": "open",
@@ -12067,6 +12091,10 @@
     },
     {
       "id": "gemini/game-components/2026-12-03",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-04",
       "type": "source"
     },
     {
@@ -14394,6 +14422,12 @@
       "id": "q-2026-12-03-combat.turn_meter",
       "kind": "question",
       "target": "combat.turn_meter"
+    },
+    {
+      "ask": "Check that a stray strike spoils the note nearest it in time, and that the highway reports what was played (and per-note judgements) while the phrase verdict stays with combat.phrase_resolver.",
+      "id": "q-2026-12-04-combat.phrase_highway",
+      "kind": "question",
+      "target": "combat.phrase_highway"
     },
     {
       "ask": "Decide whether economy.shop, social.giver and world.surface_approach belong in the dungeon_crawler and action_rpg genres, and add them if so.",
