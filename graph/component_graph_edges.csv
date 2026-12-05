@@ -12,6 +12,7 @@ backlog:plan-life-gauge,gemini/game-components-design/2026-10-09-master-document
 backlog:plan-rhythm-action-bridge,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-rhythm-camera,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-scroll-velocity,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-scroll-velocity,ui.scroll_velocity_curve,backlog-planned-feature,done
 backlog:q-2026-11-01-combat.vital_stats,combat.vital_stats,backlog-question,open
 backlog:q-2026-11-01-combat.vital_stats,gemini/game-components/2026-11-01,raised-by,
 backlog:q-2026-11-02-combat.hotbar_abilities,combat.hotbar_abilities,backlog-question,open
@@ -1718,6 +1719,8 @@ ui.quest_journal,progression.quest_log,depends-on,
 ui.quest_tracker,progression.quest_log,depends-on,
 ui.quest_tracker,ui.safe_area_layout,depends-on,
 ui.quick_select_wheel,ui.safe_area_layout,depends-on,
+ui.scroll_velocity_curve,persistence.chart_loader,depends-on,
+ui.scroll_velocity_curve,utility.beat_clock,depends-on,
 ui.settings_panel,ui.safe_area_layout,depends-on,
 ui.story_stats,ui.choice_consequence,depends-on,
 ui.text_parser_fallback,ui.passage_engine,depends-on,

@@ -1,0 +1,68 @@
+{
+  "id": "ui.scroll_velocity_curve",
+  "name": "Scroll Velocity Curve",
+  "category": "ui",
+  "description": "The chart's speed changes as a curve: scroll velocity points from the loaded chart become a piecewise multiplier over song time, and this component integrates it once into a cumulative distance table so that any note's distance from the receptor is the difference of two lookups, scaled by the highway's base speed. That precompute is the point: notes can stop, stutter, slow or race without the per-frame cost growing with the number of speed changes, and two notes with the same hit time always meet the receptor together however the curve bends on the way. It changes where notes are drawn and never when they are due: hit times stay in song seconds from utility.beat_clock and utility.judgement_window grades against those, so a slow-down section looks harder to read but is judged exactly as it would be at constant speed. It does not parse charts (persistence.chart_loader validates the points), does not draw or own lanes (ui.note_highway asks this for distances and keeps its approach rate as the base speed), and does not touch audio or tempo, which stay with the clock.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {"target": "canvas2d", "status": "unmapped", "module": null},
+    {"target": "webgl", "status": "unmapped", "module": null},
+    {"target": "roblox", "status": "unmapped", "module": null},
+    {"target": "unity", "status": "unmapped", "module": null},
+    {"target": "godot", "status": "unmapped", "module": null}
+  ],
+  "inputs": [
+    {
+      "name": "interpolation",
+      "type": "string",
+      "required": false,
+      "default": "step",
+      "description": "step or linear. Step holds each multiplier until the next point, the usual chart convention; linear ramps between points for smooth accelerations. Both integrate exactly, so neither drifts."
+    },
+    {
+      "name": "minMultiplier",
+      "type": "number",
+      "required": false,
+      "default": 0,
+      "description": "Lowest multiplier a chart may use. 0 allows full stops; a negative floor allows reverse scroll, which charts must opt into because it can hide notes behind the receptor."
+    },
+    {
+      "name": "maxMultiplier",
+      "type": "number",
+      "required": false,
+      "default": 10,
+      "description": "Highest multiplier a chart may use. Points outside the floor and ceiling are clamped and reported at load, not mid-song."
+    },
+    {
+      "name": "honorChartCurve",
+      "type": "boolean",
+      "required": false,
+      "default": true,
+      "description": "When off, the curve is flat at 1 and notes scroll at constant speed. A player setting: some players turn speed changes off, and judgement does not change either way."
+    }
+  ],
+  "outputs": [
+    {"name": "currentMultiplier", "type": "number", "description": "The scroll multiplier at the current song position, for effects that want to react to speed."},
+    {"name": "currentDistance", "type": "number", "description": "Integrated distance at the current song position; a note's offset from the receptor is its own integrated distance minus this, times the base speed."},
+    {"name": "distanceTable", "type": "array", "description": "The precomputed prefix-sum table of segment start times and cumulative distances that lookups search."}
+  ],
+  "events": {
+    "emits": [
+      "ui.scrollVelocityChanged"
+    ],
+    "listensTo": [
+      "persistence.chartLoaded",
+      "utility.songStarted",
+      "utility.beatTicked"
+    ]
+  },
+  "dependencies": [
+    "utility.beat_clock",
+    "persistence.chart_loader"
+  ],
+  "tags": ["rhythm", "scroll", "highway", "timing", "presentation"],
+  "provenance": "Planned in the master design document (section 3.7, Scroll Velocity Curve Engine), filed under sources/gemini. Searched the catalogue on 2026-12-05 for scroll velocity, scroll speed, speed change and approach: ui.note_highway owns a constant approach rate and lane geometry but no speed curve; utility.beat_clock owns tempo and song position, not draw distance; persistence.chart_loader validates chart data but gives it no runtime meaning; combat.tactical_pause matched on speed in the sense of game rate. Library-native."
+}

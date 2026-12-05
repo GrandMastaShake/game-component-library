@@ -80,6 +80,12 @@
       "target": "gemini/game-components-design/2026-10-09-master-document"
     },
     {
+      "detail": "done",
+      "kind": "backlog-planned-feature",
+      "source": "backlog:plan-scroll-velocity",
+      "target": "ui.scroll_velocity_curve"
+    },
+    {
       "detail": "open",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-01-combat.vital_stats",
@@ -10318,6 +10324,18 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "ui.scroll_velocity_curve",
+      "target": "persistence.chart_loader"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "ui.scroll_velocity_curve",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "ui.settings_panel",
       "target": "ui.safe_area_layout"
     },
@@ -11108,7 +11126,7 @@
     {
       "id": "backlog:plan-scroll-velocity",
       "kind": "planned-feature",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -13539,6 +13557,13 @@
     },
     {
       "category": "ui",
+      "id": "ui.scroll_velocity_curve",
+      "path": "components/ui/ScrollVelocityCurve.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "ui",
       "id": "ui.settings_panel",
       "path": "components/ui/SettingsPanel.component.json",
       "tier": "contract-only",
@@ -14183,12 +14208,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Add a descriptor for scroll velocity: a timeline of speed changes that maps chart time to highway distance without changing judgement timing. Master doc section 3.7. The id is a proposal.",
-      "id": "plan-scroll-velocity",
-      "kind": "planned-feature",
-      "target": "ui.scroll_velocity_curve"
-    },
     {
       "ask": "Check whether combat.phrase_highway and combat.phrase_resolver already cover turning judged hits into combat actions. If they do, record that and close this item; if not, add a descriptor. Master doc section 3.8. The id is a proposal.",
       "id": "plan-rhythm-action-bridge",
