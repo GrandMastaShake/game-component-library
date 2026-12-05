@@ -24,9 +24,10 @@
       "id": "plan-scroll-velocity",
       "kind": "planned-feature",
       "target": "ui.scroll_velocity_curve",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components-design/2026-10-09-master-document",
-      "ask": "Add a descriptor for scroll velocity: a timeline of speed changes that maps chart time to highway distance without changing judgement timing. Master doc section 3.7. The id is a proposal."
+      "ask": "Add a descriptor for scroll velocity: a timeline of speed changes that maps chart time to highway distance without changing judgement timing. Master doc section 3.7. The id is a proposal.",
+      "resolution": "Added ui.scroll_velocity_curve: chart speed points integrated once into a distance table for draw positions; judgement timing, lanes and chart parsing left with their owners."
     },
     {
       "id": "plan-rhythm-action-bridge",
