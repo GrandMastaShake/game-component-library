@@ -2,7 +2,7 @@
 
 Rendered by `python tools/gemini_sources/build_gemini_sources.py`. Do not edit by hand.
 
-**53 Gemini docs in 2 streams, 351 links (244 into this repo's files), 2 missing days, 0 lint findings.**
+**54 Gemini docs in 2 streams, 356 links (246 into this repo's files), 2 missing days, 0 lint findings.**
 
 ## Map
 
@@ -14,8 +14,8 @@ flowchart LR
   r_tools["tools"]
   s_game_components["Gemini: game-components"]
   s_game_components_design["Gemini: game-components-design"]
-  s_game_components -->|224| r_components
-  s_game_components -->|51| s_game_components_design
+  s_game_components -->|226| r_components
+  s_game_components -->|52| s_game_components_design
   s_game_components_design -->|15| r_components
   s_game_components_design -->|1| r_docs
   s_game_components_design -->|3| r_genres
@@ -28,14 +28,14 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 
 | Stream | Runner | Docs | First | Last | Links to repo | Links between docs |
 |---|---|---|---|---|---|---|
-| game-components | gemini-spark | 51 | 2026-10-13 | 2026-12-04 | 224 | 106 |
+| game-components | gemini-spark | 52 | 2026-10-13 | 2026-12-05 | 226 | 109 |
 | game-components-design | gemini-spark | 2 | 2026-10-09 | 2026-10-12 | 20 | 1 |
 
 ## Most linked files in this repo
 
 | File or folder | Gemini docs |
 |---|---|
-| components/combat/DamageResolver.component.json | 19 |
+| components/combat/DamageResolver.component.json | 20 |
 | components/economy/Shop.component.json | 17 |
 | components/social/Giver.component.json | 17 |
 | components/world/SurfaceApproach.component.json | 17 |
@@ -51,7 +51,7 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 | components/combat/RoomEncounters.component.json | 3 |
 | components/combat/TurnMeter.component.json | 3 |
 
-Sureness of links: EXTRACTED 349, INFERRED 2, AMBIGUOUS 0.
+Sureness of links: EXTRACTED 353, INFERRED 3, AMBIGUOUS 0.
 
 ## Missing days
 

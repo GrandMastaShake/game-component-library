@@ -349,6 +349,14 @@
       "ask": "Check that a stray strike spoils the note nearest it in time, and that the highway reports what was played (and per-note judgements) while the phrase verdict stays with combat.phrase_resolver."
     },
     {
+      "id": "q-2026-12-05-combat.phrase_resolver",
+      "kind": "question",
+      "target": "combat.phrase_resolver",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-05",
+      "ask": "Check that the resolver only gives the verdict on a blow and that damage, armour and variance stay with combat.damage_resolver, and whether the damage resolver's own descriptor should say how it gets that verdict, since today it names neither the resolver nor its event."
+    },
+    {
       "id": "wire-shop-giver-surface",
       "kind": "wiring",
       "target": "genres/action_rpg.genre.json",

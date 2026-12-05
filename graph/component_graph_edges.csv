@@ -84,6 +84,8 @@ backlog:q-2026-12-03-combat.turn_meter,combat.turn_meter,backlog-question,open
 backlog:q-2026-12-03-combat.turn_meter,gemini/game-components/2026-12-03,raised-by,
 backlog:q-2026-12-04-combat.phrase_highway,combat.phrase_highway,backlog-question,open
 backlog:q-2026-12-04-combat.phrase_highway,gemini/game-components/2026-12-04,raised-by,
+backlog:q-2026-12-05-combat.phrase_resolver,combat.phrase_resolver,backlog-question,open
+backlog:q-2026-12-05-combat.phrase_resolver,gemini/game-components/2026-12-05,raised-by,
 backlog:undeclared-egg-hatchery,pets.egg_hatchery,backlog-wiring,open
 backlog:wire-event-log-presets,gemini/game-components/2026-10-29,raised-by,
 backlog:wire-event-log-presets,ui.event_log,backlog-wiring,open
@@ -689,6 +691,8 @@ gemini/game-components/2026-12-01,combat.prepared_spellbook,covers,EXTRACTED
 gemini/game-components/2026-12-02,combat.party_command_queue,covers,EXTRACTED
 gemini/game-components/2026-12-03,combat.turn_meter,covers,EXTRACTED
 gemini/game-components/2026-12-04,combat.phrase_highway,covers,EXTRACTED
+gemini/game-components/2026-12-05,combat.damage_resolver,covers,INFERRED
+gemini/game-components/2026-12-05,combat.phrase_resolver,covers,EXTRACTED
 genre:genre.action_rpg,combat.aggro_table,genre-new,
 genre:genre.action_rpg,combat.boss_encounter_script,genre-new,
 genre:genre.action_rpg,combat.contact_attack,genre-new,
