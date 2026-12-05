@@ -519,6 +519,18 @@
     },
     {
       "detail": "open",
+      "kind": "backlog-question",
+      "source": "backlog:q-2026-12-05-combat.phrase_resolver",
+      "target": "combat.phrase_resolver"
+    },
+    {
+      "detail": "",
+      "kind": "raised-by",
+      "source": "backlog:q-2026-12-05-combat.phrase_resolver",
+      "target": "gemini/game-components/2026-12-05"
+    },
+    {
+      "detail": "open",
       "kind": "backlog-wiring",
       "source": "backlog:undeclared-egg-hatchery",
       "target": "pets.egg_hatchery"
@@ -4146,6 +4158,18 @@
       "kind": "covers",
       "source": "gemini/game-components/2026-12-04",
       "target": "combat.phrase_highway"
+    },
+    {
+      "detail": "INFERRED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-05",
+      "target": "combat.damage_resolver"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-05",
+      "target": "combat.phrase_resolver"
     },
     {
       "detail": "",
@@ -11346,6 +11370,12 @@
       "type": "backlog"
     },
     {
+      "id": "backlog:q-2026-12-05-combat.phrase_resolver",
+      "kind": "question",
+      "status": "open",
+      "type": "backlog"
+    },
+    {
       "id": "backlog:undeclared-egg-hatchery",
       "kind": "wiring",
       "status": "open",
@@ -12113,6 +12143,10 @@
     },
     {
       "id": "gemini/game-components/2026-12-04",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-05",
       "type": "source"
     },
     {
@@ -14447,6 +14481,12 @@
       "id": "q-2026-12-04-combat.phrase_highway",
       "kind": "question",
       "target": "combat.phrase_highway"
+    },
+    {
+      "ask": "Check that the resolver only gives the verdict on a blow and that damage, armour and variance stay with combat.damage_resolver, and whether the damage resolver's own descriptor should say how it gets that verdict, since today it names neither the resolver nor its event.",
+      "id": "q-2026-12-05-combat.phrase_resolver",
+      "kind": "question",
+      "target": "combat.phrase_resolver"
     },
     {
       "ask": "Decide whether economy.shop, social.giver and world.surface_approach belong in the dungeon_crawler and action_rpg genres, and add them if so.",
