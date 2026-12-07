@@ -33,9 +33,10 @@
       "id": "plan-rhythm-action-bridge",
       "kind": "planned-feature",
       "target": "combat.rhythm_action_dispatcher",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components-design/2026-10-09-master-document",
-      "ask": "Check whether combat.phrase_highway and combat.phrase_resolver already cover turning judged hits into combat actions. If they do, record that and close this item; if not, add a descriptor. Master doc section 3.8. The id is a proposal."
+      "ask": "Check whether combat.phrase_highway and combat.phrase_resolver already cover turning judged hits into combat actions. If they do, record that and close this item; if not, add a descriptor. Master doc section 3.8. The id is a proposal.",
+      "resolution": "The phrase components do not cover it: they judge a whole phrase into one turn-based blow. Added combat.rhythm_action_dispatcher for real-time lane-to-command dispatch with power scaling and a miss lockout."
     },
     {
       "id": "plan-life-gauge",

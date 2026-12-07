@@ -1,0 +1,87 @@
+{
+  "id": "combat.rhythm_action_dispatcher",
+  "name": "Rhythm Action Dispatcher",
+  "category": "combat",
+  "description": "Real-time rhythm combat: every judged note becomes a combat command on the spot. Each highway lane is mapped to an action (by default lane 0 a basic attack, lane 1 a hotbar ability, lane 2 a potion, lane 3 a block), and a perfect or good judgement in that lane sends the command those components already take, input.attack, input.abilitySlot, input.potionSlot or input.block, so the striking, casting, drinking and guarding stay theirs. It owns the mapping, the power scale and the miss lockout. Power is the grade's weight times one plus a streak bonus on the log of the live combo multiplier, published with every dispatch on combat.rhythmActionDispatched for a damage or healing modifier to read; the receiving components do not read it yet. A miss in a lane locks that action out for a short time, so mashing a lane costs its action instead of spending it. This is not the phrase system: combat.phrase_highway and combat.phrase_resolver judge a whole phrase once to decide one blow on a turn, while this acts note by note in real time, and a build picks one of the two. It does not judge timing (utility.judgement_window grades every note), keep the streak (economy.combo_multiplier does), or deal damage.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {"target": "canvas2d", "status": "unmapped", "module": null},
+    {"target": "webgl", "status": "unmapped", "module": null},
+    {"target": "roblox", "status": "unmapped", "module": null},
+    {"target": "unity", "status": "unmapped", "module": null},
+    {"target": "godot", "status": "unmapped", "module": null}
+  ],
+  "inputs": [
+    {
+      "name": "laneActions",
+      "type": "array",
+      "required": false,
+      "default": ["attack", "ability", "potion", "block"],
+      "description": "The action for each lane, in lane order: attack, ability, potion, block or none. The default is the master design document's four-lane mapping; a lane set to none is judged and scored but dispatches nothing."
+    },
+    {
+      "name": "abilitySlot",
+      "type": "number",
+      "required": false,
+      "default": 1,
+      "description": "Which hotbar slot an ability lane presses. One slot per lane keeps the mapping readable at speed; a build that wants more abilities gives them more lanes."
+    },
+    {
+      "name": "potionSlot",
+      "type": "number",
+      "required": false,
+      "default": 1,
+      "description": "Which belt slot a potion lane uses."
+    },
+    {
+      "name": "gradeWeights",
+      "type": "object",
+      "required": false,
+      "default": {"perfect": 1.0, "good": 0.75, "miss": 0},
+      "description": "Power weight per judgement tier. The master design document names grade weight but gives no values; these defaults are a proposal. A miss never dispatches whatever its weight."
+    },
+    {
+      "name": "streakBonus",
+      "type": "number",
+      "required": false,
+      "default": 0.35,
+      "description": "Power gained per doubling of the combo multiplier: power is the grade weight times one plus this times log2 of the multiplier, so a long streak helps but never runs away."
+    },
+    {
+      "name": "missLockoutSeconds",
+      "type": "number",
+      "required": false,
+      "default": 0.25,
+      "description": "How long a miss locks out its lane's action. Notes judged during the lockout still score and still feed the combo; they just do not dispatch."
+    }
+  ],
+  "outputs": [
+    {"name": "lastPowerScale", "type": "number", "description": "Power of the most recent dispatch, for UI and for modifiers that read it."},
+    {"name": "lockedLanes", "type": "array", "description": "Lanes currently locked out by a miss, with the time each lockout ends."}
+  ],
+  "events": {
+    "emits": [
+      "input.attack",
+      "input.abilitySlot",
+      "input.potionSlot",
+      "input.block",
+      "combat.rhythmActionDispatched",
+      "combat.rhythmLockoutStarted"
+    ],
+    "listensTo": [
+      "utility.judgementPerfect",
+      "utility.judgementGood",
+      "utility.judgementMiss",
+      "economy.multiplierChanged"
+    ]
+  },
+  "dependencies": [
+    "utility.judgement_window",
+    "economy.combo_multiplier"
+  ],
+  "tags": ["rhythm", "combat", "dispatch", "lanes", "timing"],
+  "provenance": "Planned in the master design document (section 3.8, Rhythm Action Dispatcher), filed under sources/gemini. The backlog asked first whether the phrase components already cover this. Searched the catalogue on 2026-12-07 for dispatch, lane, rhythm and action: combat.phrase_highway plays a whole phrase and combat.phrase_resolver judges it once into a single blow on the player's turn, which is a different, turn-based model; utility.judgement_window grades notes without acting on them; economy.combo_multiplier keeps the streak; combat.melee_basic, combat.hotbar_abilities, inventory.potion_belt and combat.block_parry_system act on their own input events and know nothing of lanes. Nothing turns a single judged note into a command in real time. Library-native."
+}
