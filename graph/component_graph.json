@@ -62,6 +62,12 @@
       "target": "gemini/game-components-design/2026-10-09-master-document"
     },
     {
+      "detail": "done",
+      "kind": "backlog-planned-feature",
+      "source": "backlog:plan-rhythm-action-bridge",
+      "target": "combat.rhythm_action_dispatcher"
+    },
+    {
       "detail": "",
       "kind": "raised-by",
       "source": "backlog:plan-rhythm-action-bridge",
@@ -912,6 +918,18 @@
       "kind": "depends-on",
       "source": "combat.ram_damage_model",
       "target": "movement.physics_core"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "combat.rhythm_action_dispatcher",
+      "target": "economy.combo_multiplier"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "combat.rhythm_action_dispatcher",
+      "target": "utility.judgement_window"
     },
     {
       "detail": "",
@@ -11204,7 +11222,7 @@
     {
       "id": "backlog:plan-rhythm-action-bridge",
       "kind": "planned-feature",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -11698,6 +11716,13 @@
       "category": "combat",
       "id": "combat.ram_damage_model",
       "path": "components/combat/RamDamageModel.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "combat",
+      "id": "combat.rhythm_action_dispatcher",
+      "path": "components/combat/RhythmActionDispatcher.component.json",
       "tier": "contract-only",
       "type": "component"
     },
@@ -14334,12 +14359,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether combat.phrase_highway and combat.phrase_resolver already cover turning judged hits into combat actions. If they do, record that and close this item; if not, add a descriptor. Master doc section 3.8. The id is a proposal.",
-      "id": "plan-rhythm-action-bridge",
-      "kind": "planned-feature",
-      "target": "combat.rhythm_action_dispatcher"
-    },
     {
       "ask": "Add a descriptor for a rhythm life gauge and fail state: judgements raise or drain a gauge and an empty gauge ends the song. Master doc section 3.9. The id is a proposal.",
       "id": "plan-life-gauge",
