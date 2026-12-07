@@ -531,6 +531,42 @@
     },
     {
       "detail": "open",
+      "kind": "backlog-question",
+      "source": "backlog:q-2026-12-06-combat.move_set",
+      "target": "combat.move_set"
+    },
+    {
+      "detail": "",
+      "kind": "raised-by",
+      "source": "backlog:q-2026-12-06-combat.move_set",
+      "target": "gemini/game-components/2026-12-06"
+    },
+    {
+      "detail": "",
+      "kind": "raised-by",
+      "source": "backlog:q-2026-12-06-pets.battle_party",
+      "target": "gemini/game-components/2026-12-06"
+    },
+    {
+      "detail": "open",
+      "kind": "backlog-question",
+      "source": "backlog:q-2026-12-06-pets.battle_party",
+      "target": "pets.battle_party"
+    },
+    {
+      "detail": "open",
+      "kind": "backlog-question",
+      "source": "backlog:q-2026-12-07-combat.gear_sets",
+      "target": "combat.gear_sets"
+    },
+    {
+      "detail": "",
+      "kind": "raised-by",
+      "source": "backlog:q-2026-12-07-combat.gear_sets",
+      "target": "gemini/game-components/2026-12-07"
+    },
+    {
+      "detail": "open",
       "kind": "backlog-wiring",
       "source": "backlog:undeclared-egg-hatchery",
       "target": "pets.egg_hatchery"
@@ -4170,6 +4206,36 @@
       "kind": "covers",
       "source": "gemini/game-components/2026-12-05",
       "target": "combat.phrase_resolver"
+    },
+    {
+      "detail": "INFERRED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-06",
+      "target": "combat.command_round"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-06",
+      "target": "combat.move_set"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-06",
+      "target": "pets.battle_party"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-07",
+      "target": "combat.gear_sets"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-07",
+      "target": "combat.turn_meter"
     },
     {
       "detail": "",
@@ -11376,6 +11442,24 @@
       "type": "backlog"
     },
     {
+      "id": "backlog:q-2026-12-06-combat.move_set",
+      "kind": "question",
+      "status": "open",
+      "type": "backlog"
+    },
+    {
+      "id": "backlog:q-2026-12-06-pets.battle_party",
+      "kind": "question",
+      "status": "open",
+      "type": "backlog"
+    },
+    {
+      "id": "backlog:q-2026-12-07-combat.gear_sets",
+      "kind": "question",
+      "status": "open",
+      "type": "backlog"
+    },
+    {
       "id": "backlog:undeclared-egg-hatchery",
       "kind": "wiring",
       "status": "open",
@@ -12147,6 +12231,14 @@
     },
     {
       "id": "gemini/game-components/2026-12-05",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-06",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-07",
       "type": "source"
     },
     {
@@ -14487,6 +14579,24 @@
       "id": "q-2026-12-05-combat.phrase_resolver",
       "kind": "question",
       "target": "combat.phrase_resolver"
+    },
+    {
+      "ask": "Check that a knockout replacement waits for the player by default and is auto-picked only when the host turns automaticReplacement on, and that the description and the input say the same thing.",
+      "id": "q-2026-12-06-pets.battle_party",
+      "kind": "question",
+      "target": "pets.battle_party"
+    },
+    {
+      "ask": "Check that a use is spent only when combat.command_round commits the round, and say in the description what happens in a game with no command round (spend on selection, or not at all).",
+      "id": "q-2026-12-06-combat.move_set",
+      "kind": "question",
+      "target": "combat.move_set"
+    },
+    {
+      "ask": "Check whether one set may give both a stacking threshold and a ladder of tiers, and make the description say which wins or that a set must pick one.",
+      "id": "q-2026-12-07-combat.gear_sets",
+      "kind": "question",
+      "target": "combat.gear_sets"
     },
     {
       "ask": "Decide whether economy.shop, social.giver and world.surface_approach belong in the dungeon_crawler and action_rpg genres, and add them if so.",
