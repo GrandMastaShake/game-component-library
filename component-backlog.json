@@ -359,6 +359,30 @@
       "ask": "Check that the resolver only gives the verdict on a blow and that damage, armour and variance stay with combat.damage_resolver, and whether the damage resolver's own descriptor should say how it gets that verdict, since today it names neither the resolver nor its event."
     },
     {
+      "id": "q-2026-12-06-pets.battle_party",
+      "kind": "question",
+      "target": "pets.battle_party",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-06",
+      "ask": "Check that a knockout replacement waits for the player by default and is auto-picked only when the host turns automaticReplacement on, and that the description and the input say the same thing."
+    },
+    {
+      "id": "q-2026-12-06-combat.move_set",
+      "kind": "question",
+      "target": "combat.move_set",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-06",
+      "ask": "Check that a use is spent only when combat.command_round commits the round, and say in the description what happens in a game with no command round (spend on selection, or not at all)."
+    },
+    {
+      "id": "q-2026-12-07-combat.gear_sets",
+      "kind": "question",
+      "target": "combat.gear_sets",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-07",
+      "ask": "Check whether one set may give both a stacking threshold and a ladder of tiers, and make the description say which wins or that a set must pick one."
+    },
+    {
       "id": "wire-shop-giver-surface",
       "kind": "wiring",
       "target": "genres/action_rpg.genre.json",

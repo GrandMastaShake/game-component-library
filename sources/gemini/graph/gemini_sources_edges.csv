@@ -409,3 +409,16 @@ gemini/game-components/2026-12-05,gemini/game-components/2026-12-04,builds-on,EX
 gemini/game-components/2026-12-05,repo:components/combat/DamageResolver.component.json,covers,INFERRED,links line 15
 gemini/game-components/2026-12-05,repo:components/combat/PhraseResolver.component.json,covers,EXTRACTED,links line 14
 gemini/game-components/2026-12-05,stream:game-components,in-stream,EXTRACTED,front matter stream
+gemini/game-components/2026-12-06,gemini/game-components-design/2026-10-09-master-document,builds-on,EXTRACTED,links line 11
+gemini/game-components/2026-12-06,gemini/game-components/2026-11-16,builds-on,EXTRACTED,links line 13
+gemini/game-components/2026-12-06,gemini/game-components/2026-12-05,builds-on,EXTRACTED,links line 12
+gemini/game-components/2026-12-06,repo:components/combat/CommandRound.component.json,covers,INFERRED,links line 16
+gemini/game-components/2026-12-06,repo:components/combat/MoveSet.component.json,covers,EXTRACTED,links line 15
+gemini/game-components/2026-12-06,repo:components/pets/BattleParty.component.json,covers,EXTRACTED,links line 14
+gemini/game-components/2026-12-06,stream:game-components,in-stream,EXTRACTED,front matter stream
+gemini/game-components/2026-12-07,gemini/game-components-design/2026-10-09-master-document,builds-on,EXTRACTED,links line 11
+gemini/game-components/2026-12-07,gemini/game-components/2026-11-16,builds-on,EXTRACTED,links line 13
+gemini/game-components/2026-12-07,gemini/game-components/2026-12-06,builds-on,EXTRACTED,links line 12
+gemini/game-components/2026-12-07,repo:components/combat/GearSets.component.json,covers,EXTRACTED,links line 14
+gemini/game-components/2026-12-07,repo:components/combat/TurnMeter.component.json,covers,EXTRACTED,links line 15
+gemini/game-components/2026-12-07,stream:game-components,in-stream,EXTRACTED,front matter stream
