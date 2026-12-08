@@ -2961,6 +2961,48 @@
       "source": "gemini/game-components/2026-12-07",
       "sureness": "EXTRACTED",
       "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-08",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-08",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-11-16"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-08",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-12-07"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-08",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/CommandRound.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-08",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/PreparedSpellbook.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-12-08",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
     }
   ],
   "graph": {
@@ -3640,6 +3682,18 @@
       "status": "summarized",
       "stream": "game-components",
       "title": "Game Component Library - Change report - 2026-12-07"
+    },
+    {
+      "brief": "game-components v11",
+      "date": "2026-12-08",
+      "drive": "https://docs.google.com/document/d/1RekBilSFnjq5Q5DE9ItOYsq87a5ZO4N6tRX3vAnRXoc",
+      "id": "gemini/game-components/2026-12-08",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-12-08.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-12-08"
     },
     {
       "id": "repo:components/combat/AggroTable.component.json",
