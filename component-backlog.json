@@ -42,9 +42,10 @@
       "id": "plan-life-gauge",
       "kind": "planned-feature",
       "target": "combat.rhythm_life_gauge",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components-design/2026-10-09-master-document",
-      "ask": "Add a descriptor for a rhythm life gauge and fail state: judgements raise or drain a gauge and an empty gauge ends the song. Master doc section 3.9. The id is a proposal."
+      "ask": "Add a descriptor for a rhythm life gauge and fail state: judgements raise or drain a gauge and an empty gauge ends the song. Master doc section 3.9. The id is a proposal.",
+      "resolution": "Added combat.rhythm_life_gauge: diminishing refill on hits, streak-scaled drain on misses and broken holds, groove and survival modes with a clear line at the song end."
     },
     {
       "id": "plan-continuous-tracking",
