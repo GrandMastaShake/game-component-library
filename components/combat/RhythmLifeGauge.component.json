@@ -1,0 +1,94 @@
+{
+  "id": "combat.rhythm_life_gauge",
+  "name": "Rhythm Life Gauge",
+  "category": "combat",
+  "description": "Performance health for one song: a gauge from 0 to 1 that judgements raise and misses drain, and the pass or fail verdict at the end. A hit refills with diminishing returns, so a nearly full gauge gains little and a low one recovers fast; a miss drains more the longer the miss streak runs, so one slip is cheap and a collapse is not. A broken hold counts as a miss. It runs in one of two modes: groove, where an empty gauge does not end the song and the clear is decided at the end by whether the gauge is at or above the clear line, and survival, where an empty gauge fails the song at once. It deliberately does not grade timing (utility.judgement_window does), keep score or combo (economy.combo_multiplier does), or stop the music; it announces a fail and whatever owns the song decides what happens next. It is not character health either: combat.vital_stats and combat.damage_resolver own bodies and damage, and nothing here routes through them.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {"target": "canvas2d", "status": "unmapped", "module": null},
+    {"target": "webgl", "status": "unmapped", "module": null},
+    {"target": "roblox", "status": "unmapped", "module": null},
+    {"target": "unity", "status": "unmapped", "module": null},
+    {"target": "godot", "status": "unmapped", "module": null}
+  ],
+  "inputs": [
+    {
+      "name": "mode",
+      "type": "string",
+      "required": false,
+      "default": "groove",
+      "description": "groove or survival. Groove lets the gauge hit zero and judges the clear at the song's end; survival fails the song the moment the gauge is empty."
+    },
+    {
+      "name": "startingGauge",
+      "type": "number",
+      "required": false,
+      "default": 1.0,
+      "description": "Gauge at the first note, from 0 to 1."
+    },
+    {
+      "name": "clearThreshold",
+      "type": "number",
+      "required": false,
+      "default": 0.7,
+      "description": "In groove mode, the gauge needed at the song's end to clear. The master design document sets 70 percent."
+    },
+    {
+      "name": "hitRecovery",
+      "type": "number",
+      "required": false,
+      "default": 0.025,
+      "description": "Base refill on a hit, scaled by (1 - gauge) to the power recoveryCurve, so recovery shrinks as the gauge fills."
+    },
+    {
+      "name": "recoveryCurve",
+      "type": "number",
+      "required": false,
+      "default": 0.4,
+      "description": "Exponent on the empty part of the gauge in the refill. Lower values flatten the curve; 0 makes every hit refill the same."
+    },
+    {
+      "name": "missDrain",
+      "type": "number",
+      "required": false,
+      "default": 0.08,
+      "description": "Base drain on a miss, raised by streakDrain for each miss already in the current streak."
+    },
+    {
+      "name": "streakDrain",
+      "type": "number",
+      "required": false,
+      "default": 0.25,
+      "description": "Extra drain per consecutive miss, as a share of missDrain. Any hit resets the streak."
+    }
+  ],
+  "outputs": [
+    {"name": "gauge", "type": "number", "description": "Current gauge, 0 to 1."},
+    {"name": "consecutiveMisses", "type": "number"},
+    {"name": "result", "type": "string", "description": "playing, cleared or failed."}
+  ],
+  "events": {
+    "emits": [
+      "combat.lifeGaugeChanged",
+      "combat.songFailed",
+      "combat.songCleared"
+    ],
+    "listensTo": [
+      "utility.judgementPerfect",
+      "utility.judgementGood",
+      "utility.judgementMiss",
+      "utility.holdBroken",
+      "utility.songStarted",
+      "utility.songEnded"
+    ]
+  },
+  "dependencies": [
+    "utility.judgement_window",
+    "utility.beat_clock"
+  ],
+  "tags": ["rhythm", "gauge", "health", "fail-state", "judgement"],
+  "provenance": "Planned in the master design document (section 3.9, Life Gauge and Fail State Machine), filed under sources/gemini. Searched the catalogue on 2026-12-08 for life gauge, health gauge, groove, fail state and song failed: nothing tracks performance health for a song. combat.vital_stats and combat.damage_resolver own character health and damage, which is a different thing; economy.combo_multiplier keeps the streak but never fails anything; world.citizen_agent_sim matched only on the words fail state. Library-native."
+}

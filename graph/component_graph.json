@@ -56,6 +56,12 @@
       "target": "utility.hold_note_tracker"
     },
     {
+      "detail": "done",
+      "kind": "backlog-planned-feature",
+      "source": "backlog:plan-life-gauge",
+      "target": "combat.rhythm_life_gauge"
+    },
+    {
       "detail": "",
       "kind": "raised-by",
       "source": "backlog:plan-life-gauge",
@@ -929,6 +935,18 @@
       "detail": "",
       "kind": "depends-on",
       "source": "combat.rhythm_action_dispatcher",
+      "target": "utility.judgement_window"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "combat.rhythm_life_gauge",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "combat.rhythm_life_gauge",
       "target": "utility.judgement_window"
     },
     {
@@ -11228,7 +11246,7 @@
     {
       "id": "backlog:plan-life-gauge",
       "kind": "planned-feature",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -11735,6 +11753,13 @@
       "category": "combat",
       "id": "combat.rhythm_action_dispatcher",
       "path": "components/combat/RhythmActionDispatcher.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "combat",
+      "id": "combat.rhythm_life_gauge",
+      "path": "components/combat/RhythmLifeGauge.component.json",
       "tier": "contract-only",
       "type": "component"
     },
@@ -14375,12 +14400,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Add a descriptor for a rhythm life gauge and fail state: judgements raise or drain a gauge and an empty gauge ends the song. Master doc section 3.9. The id is a proposal.",
-      "id": "plan-life-gauge",
-      "kind": "planned-feature",
-      "target": "combat.rhythm_life_gauge"
-    },
     {
       "ask": "Add a descriptor for continuous curve or laser notes judged by how closely an analog input follows a path over time. Master doc section 3.10. The id is a proposal.",
       "id": "plan-continuous-tracking",

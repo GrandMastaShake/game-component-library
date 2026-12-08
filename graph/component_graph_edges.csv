@@ -8,6 +8,7 @@ backlog:plan-audio-spectrum-conductor,presentation.audio_spectrum_conductor,back
 backlog:plan-continuous-tracking,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-hold-notes,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-hold-notes,utility.hold_note_tracker,backlog-planned-feature,done
+backlog:plan-life-gauge,combat.rhythm_life_gauge,backlog-planned-feature,done
 backlog:plan-life-gauge,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-rhythm-action-bridge,combat.rhythm_action_dispatcher,backlog-planned-feature,done
 backlog:plan-rhythm-action-bridge,gemini/game-components-design/2026-10-09-master-document,raised-by,
@@ -154,6 +155,8 @@ combat.ram_damage_model,combat.damage_resolver,depends-on,
 combat.ram_damage_model,movement.physics_core,depends-on,
 combat.rhythm_action_dispatcher,economy.combo_multiplier,depends-on,
 combat.rhythm_action_dispatcher,utility.judgement_window,depends-on,
+combat.rhythm_life_gauge,utility.beat_clock,depends-on,
+combat.rhythm_life_gauge,utility.judgement_window,depends-on,
 combat.room_encounters,combat.unit_roster,depends-on,
 combat.room_encounters,world.room_template,depends-on,
 combat.round_manager,combat.damage_resolver,depends-on,
