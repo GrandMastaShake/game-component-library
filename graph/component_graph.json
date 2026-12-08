@@ -4256,6 +4256,18 @@
       "target": "combat.turn_meter"
     },
     {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-08",
+      "target": "combat.command_round"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-08",
+      "target": "combat.prepared_spellbook"
+    },
+    {
       "detail": "",
       "kind": "genre-new",
       "source": "genre:genre.action_rpg",
@@ -12264,6 +12276,10 @@
     },
     {
       "id": "gemini/game-components/2026-12-07",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-08",
       "type": "source"
     },
     {
