@@ -1,0 +1,75 @@
+{
+  "id": "utility.continuous_track_judge",
+  "name": "Continuous Track Judge",
+  "category": "utility",
+  "description": "Judges curve and laser notes, where the player steers an analog cursor along a path instead of pressing at one instant. Each curve note arrives from ui.note_highway as a chain of cubic Hermite segments (two end points and two tangents per segment) with a start and end time; this component evaluates the curve at the song position from utility.beat_clock, compares it with the latest cursor position, and keeps the track alive while the gap stays inside the tolerance. While tracked it emits a tick on each quantized beat subdivision, never on frames. A short slip grace lets a cursor that drifts off return before the track drops, so a wobble is not a lost laser; past the grace the track drops once, the remaining ticks are forfeited, and the cursor may re-acquire the curve for later ticks only if the chart allows it. There is no single press to grade, so it does not route through utility.judgement_window. It deliberately does not score (economy.combo_multiplier and other listeners weigh the ticks and drops it publishes), does not draw the ribbon (ui.note_highway owns playfield geometry), does not tilt the camera (it publishes the curve slope for a presentation listener), and does not read devices (the input layer maps a stick or pointer into playfield units first).",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {"target": "canvas2d", "status": "unmapped", "module": null},
+    {"target": "webgl", "status": "unmapped", "module": null},
+    {"target": "roblox", "status": "unmapped", "module": null},
+    {"target": "unity", "status": "unmapped", "module": null},
+    {"target": "godot", "status": "unmapped", "module": null}
+  ],
+  "inputs": [
+    {
+      "name": "trackingTolerance",
+      "type": "number",
+      "required": false,
+      "default": 0.35,
+      "description": "Largest gap, in playfield units, between cursor and curve that still counts as tracking. 0.35 is the value the master design document names."
+    },
+    {
+      "name": "slipGraceSeconds",
+      "type": "number",
+      "required": false,
+      "default": 0.12,
+      "description": "How long the cursor may stay outside the tolerance before the track drops. Returning inside the grace resumes with no penalty and no drop event. 0.12 is the master design document's 120 ms."
+    },
+    {
+      "name": "tickSubdivision",
+      "type": "number",
+      "required": false,
+      "default": 4,
+      "description": "Tracking ticks per beat while a curve is followed, landing on the clock's quantized grid. Matches utility.hold_note_tracker's default so holds and lasers score at the same rate."
+    },
+    {
+      "name": "allowReacquire",
+      "type": "boolean",
+      "required": false,
+      "default": true,
+      "description": "Whether a dropped track can be picked up again for the ticks still ahead. When false, a drop forfeits the rest of that curve."
+    }
+  ],
+  "outputs": [
+    {"name": "activeTracks", "type": "array", "description": "Curves currently in progress, each with its lane, end time, ticks earned and whether it is tracked, slipping or dropped."},
+    {"name": "trackingError", "type": "number", "description": "Current gap between cursor and curve on the active track, in playfield units."},
+    {"name": "curveSlope", "type": "number", "description": "Rate of change of the curve's position at the current song time, for a presentation listener such as a camera tilt."},
+    {"name": "lastTrackResult", "type": "string", "description": "completed or dropped, for the most recent curve to finish."}
+  ],
+  "events": {
+    "emits": [
+      "utility.trackStarted",
+      "utility.trackTicked",
+      "utility.trackSlipped",
+      "utility.trackDropped",
+      "utility.trackCompleted"
+    ],
+    "listensTo": [
+      "input.trackCursorMoved",
+      "ui.noteSpawned",
+      "utility.beatTicked",
+      "utility.songStarted",
+      "utility.songEnded"
+    ]
+  },
+  "dependencies": [
+    "utility.beat_clock",
+    "ui.note_highway"
+  ],
+  "tags": ["rhythm", "laser", "curve", "tracking", "analog", "timing"],
+  "provenance": "Planned in the master design document (section 3.10, Continuous Curve and Analog Laser Tracking), filed under sources/gemini. Searched the catalogue on 2026-12-09 for spline, laser, curve note, analog, cursor and tracking: nothing judges a continuous path. utility.hold_note_tracker owns held notes on a fixed lane, presentation.tile_cursor and world.track_circuit use cursor and track in other senses, and utility.judgement_window grades single presses only. Library-native."
+}

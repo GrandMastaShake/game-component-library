@@ -6,6 +6,7 @@ backlog:hold-dungeon-webgl,world.dungeon_doors,backlog-wiring,hold
 backlog:plan-audio-spectrum-conductor,gemini/game-components-design/2026-10-12-spec-audio-spectrum-conductor,raised-by,
 backlog:plan-audio-spectrum-conductor,presentation.audio_spectrum_conductor,backlog-planned-component,done
 backlog:plan-continuous-tracking,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-continuous-tracking,utility.continuous_track_judge,backlog-planned-feature,done
 backlog:plan-hold-notes,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-hold-notes,utility.hold_note_tracker,backlog-planned-feature,done
 backlog:plan-life-gauge,combat.rhythm_life_gauge,backlog-planned-feature,done
@@ -1757,6 +1758,8 @@ utility.behavior_fsm,utility.command_bus,depends-on,
 utility.card_effect_dsl,combat.damage_resolver,depends-on,
 utility.card_effect_dsl,combat.status_effects,depends-on,
 utility.card_effect_dsl,utility.command_bus,depends-on,
+utility.continuous_track_judge,ui.note_highway,depends-on,
+utility.continuous_track_judge,utility.beat_clock,depends-on,
 utility.depot_dispatch,movement.vehicle_basic,depends-on,
 utility.depot_dispatch,utility.timer_system,depends-on,
 utility.depot_dispatch,world.route_network,depends-on,

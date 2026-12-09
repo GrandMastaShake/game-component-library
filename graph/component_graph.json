@@ -44,6 +44,12 @@
       "target": "gemini/game-components-design/2026-10-09-master-document"
     },
     {
+      "detail": "done",
+      "kind": "backlog-planned-feature",
+      "source": "backlog:plan-continuous-tracking",
+      "target": "utility.continuous_track_judge"
+    },
+    {
       "detail": "",
       "kind": "raised-by",
       "source": "backlog:plan-hold-notes",
@@ -10552,6 +10558,18 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "utility.continuous_track_judge",
+      "target": "ui.note_highway"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "utility.continuous_track_judge",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "utility.depot_dispatch",
       "target": "movement.vehicle_basic"
     },
@@ -11246,7 +11264,7 @@
     {
       "id": "backlog:plan-continuous-tracking",
       "kind": "planned-feature",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -13835,6 +13853,13 @@
     },
     {
       "category": "utility",
+      "id": "utility.continuous_track_judge",
+      "path": "components/utility/ContinuousTrackJudge.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "utility",
       "id": "utility.depot_dispatch",
       "path": "components/utility/DepotDispatch.component.json",
       "tier": "contract-only",
@@ -14416,12 +14441,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Add a descriptor for continuous curve or laser notes judged by how closely an analog input follows a path over time. Master doc section 3.10. The id is a proposal.",
-      "id": "plan-continuous-tracking",
-      "kind": "planned-feature",
-      "target": "utility.continuous_track_judge"
-    },
     {
       "ask": "Add a descriptor for a presentation-only camera and stage director keyed to beat and section changes. Master doc section 3.11. The id is a proposal.",
       "id": "plan-rhythm-camera",
