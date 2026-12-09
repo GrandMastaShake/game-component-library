@@ -2,7 +2,7 @@
 
 Rendered by `python tools/gemini_sources/build_gemini_sources.py`. Do not edit by hand.
 
-**57 Gemini docs in 2 streams, 372 links (253 into this repo's files), 2 missing days, 0 lint findings.**
+**58 Gemini docs in 2 streams, 377 links (255 into this repo's files), 2 missing days, 0 lint findings.**
 
 ## Map
 
@@ -14,8 +14,8 @@ flowchart LR
   r_tools["tools"]
   s_game_components["Gemini: game-components"]
   s_game_components_design["Gemini: game-components-design"]
-  s_game_components -->|233| r_components
-  s_game_components -->|55| s_game_components_design
+  s_game_components -->|235| r_components
+  s_game_components -->|56| s_game_components_design
   s_game_components_design -->|15| r_components
   s_game_components_design -->|1| r_docs
   s_game_components_design -->|3| r_genres
@@ -28,7 +28,7 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 
 | Stream | Runner | Docs | First | Last | Links to repo | Links between docs |
 |---|---|---|---|---|---|---|
-| game-components | gemini-spark | 55 | 2026-10-13 | 2026-12-08 | 233 | 118 |
+| game-components | gemini-spark | 56 | 2026-10-13 | 2026-12-09 | 235 | 121 |
 | game-components-design | gemini-spark | 2 | 2026-10-09 | 2026-10-12 | 20 | 1 |
 
 ## Most linked files in this repo
@@ -51,7 +51,7 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 | components/combat/BlockParrySystem.component.json | 3 |
 | components/combat/CommandRound.component.json | 3 |
 
-Sureness of links: EXTRACTED 368, INFERRED 4, AMBIGUOUS 0.
+Sureness of links: EXTRACTED 373, INFERRED 4, AMBIGUOUS 0.
 
 ## Missing days
 

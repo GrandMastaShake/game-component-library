@@ -713,6 +713,8 @@ gemini/game-components/2026-12-07,combat.gear_sets,covers,EXTRACTED
 gemini/game-components/2026-12-07,combat.turn_meter,covers,EXTRACTED
 gemini/game-components/2026-12-08,combat.command_round,covers,EXTRACTED
 gemini/game-components/2026-12-08,combat.prepared_spellbook,covers,EXTRACTED
+gemini/game-components/2026-12-09,combat.party_command_queue,covers,EXTRACTED
+gemini/game-components/2026-12-09,inventory.drop_director,covers,EXTRACTED
 genre:genre.action_rpg,combat.aggro_table,genre-new,
 genre:genre.action_rpg,combat.boss_encounter_script,genre-new,
 genre:genre.action_rpg,combat.contact_attack,genre-new,
