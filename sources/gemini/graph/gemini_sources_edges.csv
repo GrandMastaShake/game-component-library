@@ -428,3 +428,9 @@ gemini/game-components/2026-12-08,gemini/game-components/2026-12-07,builds-on,EX
 gemini/game-components/2026-12-08,repo:components/combat/CommandRound.component.json,covers,EXTRACTED,links line 14
 gemini/game-components/2026-12-08,repo:components/combat/PreparedSpellbook.component.json,covers,EXTRACTED,links line 15
 gemini/game-components/2026-12-08,stream:game-components,in-stream,EXTRACTED,front matter stream
+gemini/game-components/2026-12-09,gemini/game-components-design/2026-10-09-master-document,builds-on,EXTRACTED,links line 11
+gemini/game-components/2026-12-09,gemini/game-components/2026-11-16,builds-on,EXTRACTED,links line 13
+gemini/game-components/2026-12-09,gemini/game-components/2026-12-08,builds-on,EXTRACTED,links line 12
+gemini/game-components/2026-12-09,repo:components/combat/PartyCommandQueue.component.json,covers,EXTRACTED,links line 14
+gemini/game-components/2026-12-09,repo:components/inventory/DropDirector.component.json,covers,EXTRACTED,links line 15
+gemini/game-components/2026-12-09,stream:game-components,in-stream,EXTRACTED,front matter stream
