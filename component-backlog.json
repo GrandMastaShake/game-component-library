@@ -51,9 +51,10 @@
       "id": "plan-continuous-tracking",
       "kind": "planned-feature",
       "target": "utility.continuous_track_judge",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components-design/2026-10-09-master-document",
-      "ask": "Add a descriptor for continuous curve or laser notes judged by how closely an analog input follows a path over time. Master doc section 3.10. The id is a proposal."
+      "ask": "Add a descriptor for continuous curve or laser notes judged by how closely an analog input follows a path over time. Master doc section 3.10. The id is a proposal.",
+      "resolution": "Added utility.continuous_track_judge: cubic Hermite curve evaluated at song time, cursor tolerance 0.35 with a 120 ms slip grace, beat-quantized ticks, curve slope published for presentation."
     },
     {
       "id": "plan-rhythm-camera",
