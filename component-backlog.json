@@ -69,9 +69,10 @@
       "id": "q-2026-11-01-combat.vital_stats",
       "kind": "question",
       "target": "combat.vital_stats",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-01",
-      "ask": "Check whether the survival-drain description is the real role, since the master doc describes a health-sacrifice mechanic."
+      "ask": "Check whether the survival-drain description is the real role, since the master doc describes a health-sacrifice mechanic.",
+      "resolution": "Survival drains are the real role: two survival genres, fire_warmth and skill_move_set rely on it. The health-sacrifice mechanic is master doc section 1.8 (Sanguine Reaping), one of the held ability kits; health itself lives in combat.unit_roster (healthOf, damage, heal), and the description already says no parallel health system forks here. No descriptor change."
     },
     {
       "id": "q-2026-11-02-presentation.low_poly_generator",
