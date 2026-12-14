@@ -14,6 +14,7 @@ backlog:plan-life-gauge,gemini/game-components-design/2026-10-09-master-document
 backlog:plan-rhythm-action-bridge,combat.rhythm_action_dispatcher,backlog-planned-feature,done
 backlog:plan-rhythm-action-bridge,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-rhythm-camera,gemini/game-components-design/2026-10-09-master-document,raised-by,
+backlog:plan-rhythm-camera,presentation.rhythm_camera_director,backlog-planned-feature,done
 backlog:plan-scroll-velocity,gemini/game-components-design/2026-10-09-master-document,raised-by,
 backlog:plan-scroll-velocity,ui.scroll_velocity_curve,backlog-planned-feature,done
 backlog:q-2026-11-01-combat.vital_stats,combat.vital_stats,backlog-question,open
@@ -1628,6 +1629,8 @@ presentation.object_placer,presentation.low_poly_generator,depends-on,
 presentation.object_placer,world.biome_system,depends-on,
 presentation.object_placer,world.terrain_generator,depends-on,
 presentation.photo_mode,presentation.camera_follow,depends-on,
+presentation.rhythm_camera_director,economy.combo_multiplier,depends-on,
+presentation.rhythm_camera_director,utility.beat_clock,depends-on,
 presentation.scent_trail_renderer,pets.scent_tracker,depends-on,
 presentation.slot_reel_resolver,presentation.audio_system,depends-on,
 presentation.slot_reel_resolver,utility.probability_core,depends-on,

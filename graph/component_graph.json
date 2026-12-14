@@ -92,6 +92,12 @@
       "target": "gemini/game-components-design/2026-10-09-master-document"
     },
     {
+      "detail": "done",
+      "kind": "backlog-planned-feature",
+      "source": "backlog:plan-rhythm-camera",
+      "target": "presentation.rhythm_camera_director"
+    },
+    {
       "detail": "",
       "kind": "raised-by",
       "source": "backlog:plan-scroll-velocity",
@@ -9778,6 +9784,18 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "presentation.rhythm_camera_director",
+      "target": "economy.combo_multiplier"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "presentation.rhythm_camera_director",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "presentation.scent_trail_renderer",
       "target": "pets.scent_tracker"
     },
@@ -11288,7 +11306,7 @@
     {
       "id": "backlog:plan-rhythm-camera",
       "kind": "planned-feature",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -13160,6 +13178,13 @@
     },
     {
       "category": "presentation",
+      "id": "presentation.rhythm_camera_director",
+      "path": "components/presentation/RhythmCameraDirector.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "presentation",
       "id": "presentation.scent_trail_renderer",
       "path": "components/presentation/ScentTrailRenderer.component.json",
       "tier": "contract-only",
@@ -14441,12 +14466,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Add a descriptor for a presentation-only camera and stage director keyed to beat and section changes. Master doc section 3.11. The id is a proposal.",
-      "id": "plan-rhythm-camera",
-      "kind": "planned-feature",
-      "target": "presentation.rhythm_camera_director"
-    },
     {
       "ask": "Check whether the survival-drain description is the real role, since the master doc describes a health-sacrifice mechanic.",
       "id": "q-2026-11-01-combat.vital_stats",
