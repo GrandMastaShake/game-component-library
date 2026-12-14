@@ -4304,6 +4304,18 @@
       "target": "inventory.drop_director"
     },
     {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-10",
+      "target": "inventory.gear_comparison"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-10",
+      "target": "inventory.salvage_system"
+    },
+    {
       "detail": "",
       "kind": "genre-new",
       "source": "genre:genre.action_rpg",
@@ -12339,6 +12351,10 @@
     },
     {
       "id": "gemini/game-components/2026-12-09",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-10",
       "type": "source"
     },
     {
