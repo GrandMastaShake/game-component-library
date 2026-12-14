@@ -110,7 +110,7 @@
       "target": "ui.scroll_velocity_curve"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-01-combat.vital_stats",
       "target": "combat.vital_stats"
@@ -11330,7 +11330,7 @@
     {
       "id": "backlog:q-2026-11-01-combat.vital_stats",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether the survival-drain description is the real role, since the master doc describes a health-sacrifice mechanic.",
-      "id": "q-2026-11-01-combat.vital_stats",
-      "kind": "question",
-      "target": "combat.vital_stats"
-    },
     {
       "ask": "Check whether the prompt and WebGL description replaces the older prop optimization scope or needs its own descriptor.",
       "id": "q-2026-11-02-presentation.low_poly_generator",
