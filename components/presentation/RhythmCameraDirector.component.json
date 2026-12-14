@@ -1,0 +1,92 @@
+{
+  "id": "presentation.rhythm_camera_director",
+  "name": "Rhythm Camera Director",
+  "category": "presentation",
+  "description": "Moves the camera to the music in a rhythm game without ever touching what the player is judged on. On each downbeat from utility.beat_clock it adds a short field-of-view kick that decays with beat phase, so the view breathes with the bass; it raises a small motion noise as economy.combo_multiplier's streak climbs; it tilts the view along the slope of an active laser curve when utility.continuous_track_judge is in the build, read optionally rather than declared; and it can change framing at section markers when the loaded chart carries them. Whatever it does, the receptor line stays inside a fixed band of the lower screen, so a pulse or a tilt can never push the place where notes are hit out of view. It publishes a field-of-view offset, a roll and a noise amplitude rather than owning the view: where presentation.camera_follow is in the build, that camera composes them into the one view matrix, the same way it composes presentation.screen_shake. A reduced-motion setting scales every effect to zero. It is presentation only: it never changes song position, judgement, hit timing or score, and nothing in gameplay may read it.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {"target": "canvas2d", "status": "unmapped", "module": null},
+    {"target": "webgl", "status": "unmapped", "module": null},
+    {"target": "roblox", "status": "unmapped", "module": null},
+    {"target": "unity", "status": "unmapped", "module": null},
+    {"target": "godot", "status": "unmapped", "module": null}
+  ],
+  "inputs": [
+    {
+      "name": "downbeatFovKick",
+      "type": "number",
+      "required": false,
+      "default": -2.5,
+      "description": "Field-of-view change, in degrees, at the instant of a downbeat. Negative narrows the view for a punch-in. -2.5 is the value the master design document names."
+    },
+    {
+      "name": "pulseDecay",
+      "type": "number",
+      "required": false,
+      "default": 12.0,
+      "description": "How fast the kick fades across the beat: the offset is downbeatFovKick times exp(-pulseDecay times beat phase). 12.0 is the master design document's value and leaves almost nothing by mid-beat."
+    },
+    {
+      "name": "pulseOn",
+      "type": "string",
+      "required": false,
+      "default": "downbeat",
+      "description": "downbeat pulses on the first beat of each measure; everyBeat pulses on every beat; off disables the pulse while keeping the other effects."
+    },
+    {
+      "name": "streakNoiseGain",
+      "type": "number",
+      "required": false,
+      "default": 0.2,
+      "description": "Motion noise grows as 1 + streakNoiseGain times log2 of the active streak multiplier, so a doubled multiplier adds a fixed step rather than doubling the shake. 0.2 is the master design document's value."
+    },
+    {
+      "name": "laserRollGain",
+      "type": "number",
+      "required": false,
+      "default": 0.2,
+      "description": "Roll applied along an active laser curve: the arctangent of the curve slope times this gain. 0.2 is the value the master design document names for the laser ribbon. Ignored when no continuous track judge is present."
+    },
+    {
+      "name": "receptorScreenBand",
+      "type": "array",
+      "required": false,
+      "default": [0.15, 0.35],
+      "description": "Lower and upper bounds, as a fraction of screen height measured from the bottom, that the receptor line must stay within. Effects are clamped so the line never leaves this band."
+    },
+    {
+      "name": "reducedMotion",
+      "type": "boolean",
+      "required": false,
+      "default": false,
+      "description": "Scales the pulse, noise and roll to zero for players who find camera motion uncomfortable. Not in the master design document; a proposal."
+    }
+  ],
+  "outputs": [
+    {"name": "fovOffset", "type": "number", "description": "Current field-of-view change in degrees, for the camera to add to its base."},
+    {"name": "roll", "type": "number", "description": "Current camera roll in radians from the laser tilt."},
+    {"name": "noiseAmplitude", "type": "number", "description": "Current motion noise scale; 1.0 at no streak."},
+    {"name": "framingSection", "type": "string", "description": "Name of the chart section whose framing is in force, or none when the chart carries no sections."}
+  ],
+  "events": {
+    "emits": [
+      "presentation.cameraSectionChanged"
+    ],
+    "listensTo": [
+      "utility.beatTicked",
+      "utility.songStarted",
+      "utility.songEnded",
+      "economy.multiplierChanged",
+      "persistence.chartLoaded"
+    ]
+  },
+  "dependencies": [
+    "utility.beat_clock",
+    "economy.combo_multiplier"
+  ],
+  "tags": ["rhythm", "camera", "presentation", "beat", "juice"],
+  "provenance": "Planned in the master design document (section 3.11, Rhythm Camera Director and Stage Choreography), filed under sources/gemini. Searched the catalogue on 2026-12-13 for camera, shake, dutch, stage and lighting: presentation.camera_follow owns the view transform and presentation.screen_shake publishes impact trauma, but neither follows the beat, the streak or a laser slope, and presentation.audio_spectrum_conductor publishes loudness levels without moving the camera. Library-native."
+}

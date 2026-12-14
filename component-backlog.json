@@ -60,9 +60,10 @@
       "id": "plan-rhythm-camera",
       "kind": "planned-feature",
       "target": "presentation.rhythm_camera_director",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components-design/2026-10-09-master-document",
-      "ask": "Add a descriptor for a presentation-only camera and stage director keyed to beat and section changes. Master doc section 3.11. The id is a proposal."
+      "ask": "Add a descriptor for a presentation-only camera and stage director keyed to beat and section changes. Master doc section 3.11. The id is a proposal.",
+      "resolution": "Added presentation.rhythm_camera_director: downbeat FOV kick with exponential decay, log2 streak noise, laser-slope roll, receptor line clamped to the lower screen band, published for camera_follow to compose."
     },
     {
       "id": "q-2026-11-01-combat.vital_stats",
