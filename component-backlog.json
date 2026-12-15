@@ -78,9 +78,10 @@
       "id": "q-2026-11-02-presentation.low_poly_generator",
       "kind": "question",
       "target": "presentation.low_poly_generator",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-02",
-      "ask": "Check whether the prompt and WebGL description replaces the older prop optimization scope or needs its own descriptor."
+      "ask": "Check whether the prompt and WebGL description replaces the older prop optimization scope or needs its own descriptor.",
+      "resolution": "One descriptor: the prompt and WebGL rewrite is a superset of the old prop and rock scope (rock and tree are still generated, shapeType maps onto primitive, targetFaceCount is enforced). Description now says so in one sentence."
     },
     {
       "id": "q-2026-11-02-combat.hotbar_abilities",
