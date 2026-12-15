@@ -22,7 +22,7 @@ backlog:q-2026-11-01-combat.vital_stats,gemini/game-components/2026-11-01,raised
 backlog:q-2026-11-02-combat.hotbar_abilities,combat.hotbar_abilities,backlog-question,open
 backlog:q-2026-11-02-combat.hotbar_abilities,gemini/game-components/2026-11-02,raised-by,
 backlog:q-2026-11-02-presentation.low_poly_generator,gemini/game-components/2026-11-02,raised-by,
-backlog:q-2026-11-02-presentation.low_poly_generator,presentation.low_poly_generator,backlog-question,open
+backlog:q-2026-11-02-presentation.low_poly_generator,presentation.low_poly_generator,backlog-question,done
 backlog:q-2026-11-03-combat.turn_order_queue,combat.turn_order_queue,backlog-question,open
 backlog:q-2026-11-03-combat.turn_order_queue,gemini/game-components/2026-11-03,raised-by,
 backlog:q-2026-11-04-inventory.slotted_bag,gemini/game-components/2026-11-04,raised-by,

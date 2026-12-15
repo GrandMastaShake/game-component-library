@@ -140,7 +140,7 @@
       "target": "gemini/game-components/2026-11-02"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-02-presentation.low_poly_generator",
       "target": "presentation.low_poly_generator"
@@ -11342,7 +11342,7 @@
     {
       "id": "backlog:q-2026-11-02-presentation.low_poly_generator",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether the prompt and WebGL description replaces the older prop optimization scope or needs its own descriptor.",
-      "id": "q-2026-11-02-presentation.low_poly_generator",
-      "kind": "question",
-      "target": "presentation.low_poly_generator"
-    },
     {
       "ask": "Check that the description says cooldowns and resource costs still apply to casts that prepared_spellbook authorizes.",
       "id": "q-2026-11-02-combat.hotbar_abilities",

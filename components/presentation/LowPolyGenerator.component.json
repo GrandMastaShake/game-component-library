@@ -2,7 +2,7 @@
   "id": "presentation.low_poly_generator",
   "name": "Low-Poly Generator",
   "category": "presentation",
-  "description": "Generates deterministic low-poly meshes from parameters or natural-language prompts, inspects quad-dominant topology, replays legacy numeric mesh edits, and enforces targetFaceCount as a measured triangle ceiling through topology-guarded reduction. The native WebGL brick is UI-independent and requires no hosted AI provider. Stable-ID editing and runtime baking are owned by presentation.asset_core and presentation.asset_baker.",
+  "description": "Generates deterministic low-poly meshes from parameters or natural-language prompts, inspects quad-dominant topology, replays legacy numeric mesh edits, and enforces targetFaceCount as a measured triangle ceiling through topology-guarded reduction. It keeps the original job, simple props, rocks and trees held to a face budget so scenes stay cheap to render, rather than splitting it into a second descriptor: shapeType remains as the earlier alias for primitive. The native WebGL brick is UI-independent and requires no hosted AI provider. Stable-ID editing and runtime baking are owned by presentation.asset_core and presentation.asset_baker.",
   "version": "0.3.0",
   "platform": [
     "roblox",
