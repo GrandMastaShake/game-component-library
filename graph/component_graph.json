@@ -122,7 +122,7 @@
       "target": "gemini/game-components/2026-11-01"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-02-combat.hotbar_abilities",
       "target": "combat.hotbar_abilities"
@@ -11336,7 +11336,7 @@
     {
       "id": "backlog:q-2026-11-02-combat.hotbar_abilities",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check that the description says cooldowns and resource costs still apply to casts that prepared_spellbook authorizes.",
-      "id": "q-2026-11-02-combat.hotbar_abilities",
-      "kind": "question",
-      "target": "combat.hotbar_abilities"
-    },
     {
       "ask": "Check whether one turn per combatant per round fits combatants whose speed lets them act more than once.",
       "id": "q-2026-11-03-combat.turn_order_queue",
