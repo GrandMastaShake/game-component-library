@@ -96,9 +96,10 @@
       "id": "q-2026-11-03-combat.turn_order_queue",
       "kind": "question",
       "target": "combat.turn_order_queue",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-03",
-      "ask": "Check whether one turn per combatant per round fits combatants whose speed lets them act more than once."
+      "ask": "Check whether one turn per combatant per round fits combatants whose speed lets them act more than once.",
+      "resolution": "No: one turn each would undo the meter, and combat.turn_meter already says a round is as many turns as there are combatants. The Turn Order Queue description said one turn per combatant, so that sentence now says the same as the meter: a faster unit can act twice in a round while combat.roundStarted keeps a steady heartbeat."
     },
     {
       "id": "q-2026-11-04-inventory.slotted_bag",

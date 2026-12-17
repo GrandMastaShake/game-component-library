@@ -146,7 +146,7 @@
       "target": "presentation.low_poly_generator"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-03-combat.turn_order_queue",
       "target": "combat.turn_order_queue"
@@ -11348,7 +11348,7 @@
     {
       "id": "backlog:q-2026-11-03-combat.turn_order_queue",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether one turn per combatant per round fits combatants whose speed lets them act more than once.",
-      "id": "q-2026-11-03-combat.turn_order_queue",
-      "kind": "question",
-      "target": "combat.turn_order_queue"
-    },
     {
       "ask": "Check whether salvage removing exactly one item is right, or batch salvage of stacks should be supported.",
       "id": "q-2026-11-04-inventory.slotted_bag",
