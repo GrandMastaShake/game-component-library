@@ -164,7 +164,7 @@
       "target": "gemini/game-components/2026-11-04"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-04-inventory.slotted_bag",
       "target": "inventory.slotted_bag"
@@ -11354,7 +11354,7 @@
     {
       "id": "backlog:q-2026-11-04-inventory.slotted_bag",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether salvage removing exactly one item is right, or batch salvage of stacks should be supported.",
-      "id": "q-2026-11-04-inventory.slotted_bag",
-      "kind": "question",
-      "target": "inventory.slotted_bag"
-    },
     {
       "ask": "Check whether persistent dropped items apply in every room type or need a per-floor cap.",
       "id": "q-2026-11-05-inventory.ground_items",

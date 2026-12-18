@@ -105,9 +105,10 @@
       "id": "q-2026-11-04-inventory.slotted_bag",
       "kind": "question",
       "target": "inventory.slotted_bag",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-04",
-      "ask": "Check whether salvage removing exactly one item is right, or batch salvage of stacks should be supported."
+      "ask": "Check whether salvage removing exactly one item is right, or batch salvage of stacks should be supported.",
+      "resolution": "Removing exactly one is right: inventory.salvage_system evaluates each rule against one item instance (rarity and affixes differ per instance) and the LootToBuildLoop compound states the same invariant. Batch salvage of a stack is the same event once per instance; one sentence in the Slotted Bag description now says so. No input or event change."
     },
     {
       "id": "q-2026-11-05-inventory.ground_items",
