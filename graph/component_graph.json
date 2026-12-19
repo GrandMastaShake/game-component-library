@@ -176,7 +176,7 @@
       "target": "gemini/game-components/2026-11-05"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-05-inventory.ground_items",
       "target": "inventory.ground_items"
@@ -11360,7 +11360,7 @@
     {
       "id": "backlog:q-2026-11-05-inventory.ground_items",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether persistent dropped items apply in every room type or need a per-floor cap.",
-      "id": "q-2026-11-05-inventory.ground_items",
-      "kind": "question",
-      "target": "inventory.ground_items"
-    },
     {
       "ask": "Check whether cancel and interrupt commands from the command bus should also be handled.",
       "id": "q-2026-11-06-movement.pathfinding_system",
