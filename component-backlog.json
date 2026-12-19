@@ -114,9 +114,10 @@
       "id": "q-2026-11-05-inventory.ground_items",
       "kind": "question",
       "target": "inventory.ground_items",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-05",
-      "ask": "Check whether persistent dropped items apply in every room type or need a per-floor cap."
+      "ask": "Check whether persistent dropped items apply in every room type or need a per-floor cap.",
+      "resolution": "Every room type, no per-floor cap. Things are set down at the player's tile or the nearest free one, never in a pile, so free tiles already bound a floor, and a cap would have to delete something the player put down, which the persistence rule exists to stop. One sentence in the Ground Items description now says so. No input or event change."
     },
     {
       "id": "q-2026-11-06-movement.pathfinding_system",
