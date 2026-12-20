@@ -28,7 +28,7 @@ backlog:q-2026-11-03-combat.turn_order_queue,gemini/game-components/2026-11-03,r
 backlog:q-2026-11-04-inventory.slotted_bag,gemini/game-components/2026-11-04,raised-by,
 backlog:q-2026-11-04-inventory.slotted_bag,inventory.slotted_bag,backlog-question,done
 backlog:q-2026-11-05-inventory.ground_items,gemini/game-components/2026-11-05,raised-by,
-backlog:q-2026-11-05-inventory.ground_items,inventory.ground_items,backlog-question,open
+backlog:q-2026-11-05-inventory.ground_items,inventory.ground_items,backlog-question,done
 backlog:q-2026-11-06-movement.pathfinding_system,gemini/game-components/2026-11-06,raised-by,
 backlog:q-2026-11-06-movement.pathfinding_system,movement.pathfinding_system,backlog-question,open
 backlog:q-2026-11-07-presentation.audio_system,gemini/game-components/2026-11-07,raised-by,
