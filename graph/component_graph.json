@@ -200,7 +200,7 @@
       "target": "gemini/game-components/2026-11-07"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-07-presentation.audio_system",
       "target": "presentation.audio_system"
@@ -11372,7 +11372,7 @@
     {
       "id": "backlog:q-2026-11-07-presentation.audio_system",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check which volume bucket beat-clock metronome clicks should route to.",
-      "id": "q-2026-11-07-presentation.audio_system",
-      "kind": "question",
-      "target": "presentation.audio_system"
-    },
     {
       "ask": "Check whether 3D hosts need a standard spatial query in place of the 2D slotOf answer.",
       "id": "q-2026-11-08-presentation.battle_stage",

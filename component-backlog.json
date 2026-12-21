@@ -132,9 +132,10 @@
       "id": "q-2026-11-07-presentation.audio_system",
       "kind": "question",
       "target": "presentation.audio_system",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-07",
-      "ask": "Check which volume bucket beat-clock metronome clicks should route to."
+      "ask": "Check which volume bucket beat-clock metronome clicks should route to.",
+      "resolution": "The music bucket. The metronome clicks mark the song's beat from utility.beat_clock, not a world event, so they should follow the music volume rather than the effects. One sentence in the Audio System description now says so. No input or event change."
     },
     {
       "id": "q-2026-11-08-presentation.battle_stage",
