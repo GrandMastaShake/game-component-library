@@ -212,7 +212,7 @@
       "target": "gemini/game-components/2026-11-08"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-08-presentation.battle_stage",
       "target": "presentation.battle_stage"
@@ -11378,7 +11378,7 @@
     {
       "id": "backlog:q-2026-11-08-presentation.battle_stage",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether 3D hosts need a standard spatial query in place of the 2D slotOf answer.",
-      "id": "q-2026-11-08-presentation.battle_stage",
-      "kind": "question",
-      "target": "presentation.battle_stage"
-    },
     {
       "ask": "Check that enrage only publishes state and replacement attacks, leaving timed effects to status_effects.",
       "id": "q-2026-11-09-combat.boss_encounter_script",
