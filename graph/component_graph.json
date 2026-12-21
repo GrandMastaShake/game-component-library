@@ -188,7 +188,7 @@
       "target": "gemini/game-components/2026-11-06"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-06-movement.pathfinding_system",
       "target": "movement.pathfinding_system"
@@ -11366,7 +11366,7 @@
     {
       "id": "backlog:q-2026-11-06-movement.pathfinding_system",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check whether cancel and interrupt commands from the command bus should also be handled.",
-      "id": "q-2026-11-06-movement.pathfinding_system",
-      "kind": "question",
-      "target": "movement.pathfinding_system"
-    },
     {
       "ask": "Check whether 3D hosts need a standard spatial query in place of the 2D slotOf answer.",
       "id": "q-2026-11-08-presentation.battle_stage",

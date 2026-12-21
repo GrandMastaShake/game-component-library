@@ -2,7 +2,7 @@
   "id": "movement.pathfinding_system",
   "name": "Pathfinding System",
   "category": "movement",
-  "description": "Computes walkable paths across generated terrain for NPCs, pets, or vehicles, avoiding obstacles and cave/water hazards. It also accepts utility.commandDispatched for move-kind orders, ignoring unrelated command types so party and AI movement can share the Command Bus without a private path request channel.",
+  "description": "Computes walkable paths across generated terrain for NPCs, pets, or vehicles, avoiding obstacles and cave/water hazards. It also accepts utility.commandDispatched for move-kind orders, ignoring unrelated command types so party and AI movement can share the Command Bus without a private path request channel. There is no separate cancel or interrupt command: a later move-kind order for the same entity replaces its current path, which is how a walk is redirected, and an order aimed at the tile the entity stands on stops it. Cancelling an order before it is released is combat.party_command_queue's job, and a second command kind would be a second way to say stop.",
   "version": "0.1.1",
   "platform": [
     "roblox",
