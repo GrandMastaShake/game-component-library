@@ -123,9 +123,10 @@
       "id": "q-2026-11-06-movement.pathfinding_system",
       "kind": "question",
       "target": "movement.pathfinding_system",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-06",
-      "ask": "Check whether cancel and interrupt commands from the command bus should also be handled."
+      "ask": "Check whether cancel and interrupt commands from the command bus should also be handled.",
+      "resolution": "No new command kind. Nothing on the Command Bus defines cancel or interrupt, and combat.party_command_queue already owns cancelling orders before release. The Pathfinding System description now says a later move-kind order for the same entity replaces its current path, and one aimed at its own tile stops it. No input or event change."
     },
     {
       "id": "q-2026-11-07-presentation.audio_system",
