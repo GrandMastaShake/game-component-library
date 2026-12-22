@@ -150,9 +150,10 @@
       "id": "q-2026-11-09-combat.boss_encounter_script",
       "kind": "question",
       "target": "combat.boss_encounter_script",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-09",
-      "ask": "Check that enrage only publishes state and replacement attacks, leaving timed effects to status_effects."
+      "ask": "Check that enrage only publishes state and replacement attacks, leaving timed effects to status_effects.",
+      "resolution": "The description already says it: Status Effects remains the timed-effect owner, and enrage publishes encounter state and replacement attacks rather than applying a status or final damage. The combat.bossEnraged payload carries attacks and hazardPhase, not an effect. No descriptor change."
     },
     {
       "id": "q-2026-11-09-combat.damage_resolver",

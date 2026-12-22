@@ -218,7 +218,7 @@
       "target": "presentation.battle_stage"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-09-combat.boss_encounter_script",
       "target": "combat.boss_encounter_script"
@@ -11384,7 +11384,7 @@
     {
       "id": "backlog:q-2026-11-09-combat.boss_encounter_script",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check that enrage only publishes state and replacement attacks, leaving timed effects to status_effects.",
-      "id": "q-2026-11-09-combat.boss_encounter_script",
-      "kind": "question",
-      "target": "combat.boss_encounter_script"
-    },
     {
       "ask": "Check that the spawn metadata passed on at defeat is described accurately for loot, XP and mastery consumers.",
       "id": "q-2026-11-09-combat.damage_resolver",
