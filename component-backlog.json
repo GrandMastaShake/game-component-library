@@ -159,9 +159,10 @@
       "id": "q-2026-11-09-combat.damage_resolver",
       "kind": "question",
       "target": "combat.damage_resolver",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-09",
-      "ask": "Check that the spawn metadata passed on at defeat is described accurately for loot, XP and mastery consumers."
+      "ask": "Check that the spawn metadata passed on at defeat is described accurately for loot, XP and mastery consumers.",
+      "resolution": "Nearly accurate: the list matched what Drop Director, XP Leveling and Mastery read, but Unit Roster's metadataOf also returns optional phaseId and summonedBy for scripted boss adds, and Boss Encounter Script hears entityDefeated to track its adds. The Damage Resolver description now names those two fields too. No input or event change."
     },
     {
       "id": "q-2026-11-11-progression.mastery",
