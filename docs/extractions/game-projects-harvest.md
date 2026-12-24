@@ -5,7 +5,8 @@ Reusable output: new descriptors under `components/`, engine notes below
 Sources: four of the owner's private game builds, read-only (two Unity 6 URP
 projects, one Godot 4 project with a Unity port, and one Unity port of a web
 RPG), their Blender and Meshy asset pipelines, and the design and code
-conversations behind an earlier Roblox fashion game, which has no repository.
+conversations behind a Roblox fashion game and its current rebuild, neither
+of which has a repository.
 
 ## Purpose
 
@@ -123,6 +124,23 @@ machine matches social.trade_coordinator (its two-phase commit with a
 write-ahead log is the extension), the lazy-loading screen controller matches
 ui.interface_router, and the style quiz extends progression.onboarding_gate.
 
+### Roblox (from the fashion game's current rebuild)
+
+The game is being rebuilt from scratch in December 2026 through Rojo, with its
+own caged body and garments made in Blender. Unlike the rows above, these were
+built and play-tested in Studio, so their numbers are measured, not planned.
+
+| id | job | status |
+|---|---|---|
+| character.uniform_avatar_override | every player spawns as the game's own body, not their avatar, so every garment and accessory fits | new |
+| presentation.modular_outfit_pieces | an outfit as about 26 welded body-region pieces (top, waist, sleeves, hips, legs, socks, neck, face makeup and brows), each shown or hidden, with pattern overlays and the look stored as attributes | new |
+| presentation.accessory_fitter | wear a rigid accessory from a master copy using a per-item fit recipe (offset, scale, turn) against a head or body attachment | new |
+| presentation.accessory_refit_by_measure | refit every accessory to a second body by measuring matched head points per axis (skull band for hair and hats, eye band for glasses) | extends presentation.accessory_fitter |
+| presentation.hat_hair_tuck | hide the hair vertices above a hat's line on the client so hair never pokes through | new |
+| utility.fitting_room_placer | a web page where a person moves, scales and turns an item on a still head and pastes the result back as a fit recipe | new |
+| world.ambient_crowd_life | mannequins that hold a frozen animation frame and change pose every 9 to 16 s, seated loops, standing idles with a random gesture every 7 to 20 s, and a crowd that cheers and turns toward a walker on the catwalk | new |
+| presentation.zoned_ambient_audio | a 2D room tone, music from a few positioned emitters with distance falloff, a crowd murmur, and applause on cue, with the listener on the character | extends presentation.audio_system |
+
 ### Pipeline tools (agnostic)
 
 | id | job | status |
@@ -131,6 +149,8 @@ ui.interface_router, and the style quiz extends progression.onboarding_gate.
 | persistence.content_export_bridge | export data and art into an engine with a staleness check | new |
 | utility.ground_snapshot_guard | snapshot a baked fight ground and fail on drift | new |
 | presentation.procedural_sfx | synthesise sound effects from numbers, seeded | extends presentation.audio_system |
+| utility.same_topology_body_carry | move a body, its cages and its garments onto a second base mesh with the same topology: tie each point to a triangle, barycentric weights and a normal offset, warp the head smoothly, keep hands and feet rigid, mirror, then weld | new |
+| utility.pose_seam_check | pose a pieced body through 13 to 14 test poses and report the widest gap between welded pieces and how many garment points dip under the skin | new |
 
 ### Existing catalogue entries with a Unity build
 
@@ -210,6 +230,25 @@ world.scent_field and housing.den_and_cache.
   A 700-stud building took over 30 seconds to cross; about 400 felt right.
 - A small edit to a working generator beats a rewrite: rewrites kept losing
   details that already worked.
+- To make every garment fit, spawn every player as the game's own body: a
+  StarterCharacter with LoadCharacterAppearance off.
+- A caged body for layered clothing had a budget of 10,742 triangles; simple
+  feet with painted toes freed triangles for the face.
+- Separate welded MeshParts per body region gave more outfit choices than a
+  few large layered garments, and patterns stayed cheap as SurfaceAppearance
+  overlays. A skirt as one layered garment would not fall against the legs.
+- Accessories placed for one head sit wrong on another; refit them by measured
+  scale and offset rather than by eye. Generated hair tended to come out too
+  big and sit too high.
+- EditableMesh and EditableImage need the experience's mesh and image API
+  setting switched on, which is the owner's choice.
+- Every upload makes a permanent asset on the owner's account, so upload only
+  with their yes each time.
+- The Audio API (AudioPlayer, Wire, AudioEmitter with distance attenuation,
+  AudioDeviceOutput) with the listener on the character gave positioned music
+  that fades by distance.
+- During a play test, a script run on the edit side is kept and a script run
+  on the server side is temporary, which makes a safe preview.
 
 ### Blender
 
@@ -234,6 +273,14 @@ world.scent_field and housing.den_and_cache.
   triangles with a 1,024 diffuse and a 512 detail map.
 - When Blender is not available (for example in CI), write placeholder records
   so an asset manifest keeps its shape.
+- Two base meshes with the same vertex and face lists (a female and a male
+  stylized body) let one carry script move cages, markers and every garment
+  between them; check that the face lists really match first.
+- A head moved point by point crumples eyelids; a smooth warp of the whole
+  head, with the cage and markers following it, kept the face clean.
+- After any carry, mirror the result exactly and re-check the seams in every
+  test pose, not just at rest: garments matched at rest but dipped under the
+  skin in bent poses on the second body.
 
 ### Meshy and generated assets
 
@@ -251,3 +298,7 @@ world.scent_field and housing.den_and_cache.
   import, and set a triangle budget per kit piece (500, 2,000, 5,000 faces).
 - Kit pieces are art only, with the origin at the footprint centre; the game
   owns collision.
+- Generated skin textures give a caged body many looks, makeup included, from
+  one mesh, so skin is a texture choice rather than a new model.
+- Generated accessories (hair, hats, glasses, bags, shoes, jewellery) work as
+  rigid accessories first; each still needs a placement pass per body.
