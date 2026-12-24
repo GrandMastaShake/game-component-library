@@ -4,7 +4,8 @@ Status: **plan, being built one component at a time**
 Reusable output: new descriptors under `components/`, engine notes below
 Sources: four of the owner's private game builds, read-only (two Unity 6 URP
 projects, one Godot 4 project with a Unity port, and one Unity port of a web
-RPG), plus their Blender and Meshy asset pipelines.
+RPG), their Blender and Meshy asset pipelines, and the design and code
+conversations behind an earlier Roblox fashion game, which has no repository.
 
 ## Purpose
 
@@ -90,6 +91,38 @@ Status column: new = no catalogue entry; extends = adds to the named entry.
 | social.attention_gated_npc | a shy NPC that comes out only while unwatched | new |
 | ui.story_beat_runner | beats with prerequisites and conditions read each frame | extends ui.passage_engine |
 
+### Roblox (from the fashion game's design and code conversations)
+
+Most of this code was written in conversation and only partly run in Studio,
+so each row is a contract to rebuild in modern Luau (task library, typed
+modules, a real client and server split), not code to port.
+
+| id | job | status |
+|---|---|---|
+| world.procedural_mall_builder | build a multi-floor building shell with shop bays and an atrium from one config table | new |
+| housing.plot_claiming | claimable shop slots mixed with NPC and showcase slots, claimed by prompt | extends housing.home_system |
+| social.themed_competition | timed contests with entry fees, weighted criteria, votes and tiered rewards | new |
+| social.npc_judge_panel | judges with personalities as weights over scoring criteria | extends pets.pet_show_judge |
+| economy.player_marketplace | player listings with a creator share, rarity and share codes | new |
+| progression.tiered_feature_unlock | gate an advanced editor behind level, wins and a one-time cost, with tier limits | new |
+| utility.remote_guard | rate limits, cooldowns and allow-list checks on remote calls | new |
+| utility.system_bootstrapper | start server systems in dependency order, then run per-player setup | new |
+| ui.world_ui_mode_toggle | switch between walking with a small HUD and a full-panel menu mode | new |
+| presentation.zone_budget_lod_manager | tag zones, cull by distance and hold triangle and draw-call budgets | extends presentation.lod_system |
+| presentation.lighting_mood_director | tween lighting to a named mood | extends world.environment_builder |
+| presentation.trim_sheet_material_library | catalogue of trim-sheet surface packages with tint variants | new |
+| presentation.beat_synced_show_camera | cut cameras and fire lighting cues on the song's beats during a show | new |
+| utility.dev_admin_commands | Studio-only slash commands for testing, limited to an admin list | new |
+| utility.economy_dashboard | admin economy metrics with alert thresholds | new |
+| world.tween_elevator | a platform moved by tweens, with floor buttons | new |
+| utility.seeded_template_variants | Blender add-on that makes garment variants from a seed | new |
+
+Already covered, worth extending: the conversations' safe save layer matches
+persistence.datastore_safe and persistence.profile_adapter, the trade state
+machine matches social.trade_coordinator (its two-phase commit with a
+write-ahead log is the extension), the lazy-loading screen controller matches
+ui.interface_router, and the style quiz extends progression.onboarding_gate.
+
 ### Pipeline tools (agnostic)
 
 | id | job | status |
@@ -153,6 +186,31 @@ world.scent_field and housing.den_and_cache.
 - Vertex colours need `vertex_color_use_as_albedo`.
 - Godot to Unity has one axis trap: flip Z, in exactly one helper.
 
+### Roblox
+
+- With no SpawnLocation the character never spawns, so StarterGui scripts never
+  run and no UI appears, even though the server logs look healthy.
+- Start per-player systems only after the player is ready; passing the player
+  in too early hands later systems a nil.
+- A ModuleScript must return its table, and a Folder and ModuleScript with the
+  same name under one parent breaks `require`.
+- Use `task.wait` and `task.spawn`, not the deprecated `wait` and `spawn`.
+- Wrap PlayerModule control calls in `pcall`; the API differs between setups.
+- MemoryStore needs a published place, so a session lock built on it should
+  default to off in Studio.
+- Mobile: hold roughly 500k triangles and 500 draw calls in view, prefer
+  ShadowMap over Future lighting, and use streaming for low-memory devices.
+- Reuse meshes with the same MeshId and material so they batch, and prefer
+  meshes over unions.
+- Make trim sheets into packages so every copy updates at once, and tint
+  instead of adding textures. MaterialVariants tile well at StudsPerTile 4.
+- For boolean cuts, make the cutter 2 studs thicker than the wall and call
+  SubtractAsync inside `pcall`.
+- Touch play needs corridors of 25 to 30 studs and doorways of 15 to 35 studs.
+  A 700-stud building took over 30 seconds to cross; about 400 felt right.
+- A small edit to a working generator beats a rewrite: rewrites kept losing
+  details that already worked.
+
 ### Blender
 
 - Export with a windowless Blender script, never import a .blend into Unity.
@@ -166,6 +224,16 @@ world.scent_field and housing.den_and_cache.
 - A build step must settle: running it twice changes nothing, and an asset is
   never re-baked in place.
 - Automatic weights smear joints; check them by hand at elbows and knees.
+- Newer Blender extensions use `blender_manifest.toml` in place of `bl_info`.
+- For Roblox: export FBX with -Z forward, Y up and triangulated meshes, and use
+  R15 bone names; the official Roblox Blender plugin saves steps. Check the
+  unit scale against studs before trusting any one setting.
+- Clothing budgets that worked: 400 to 800 triangles basic, 700 to 1,500
+  middle, 1,000 to 2,500 advanced; textures 512 or 1,024 (256 for
+  accessories) with 4 px bleed and 2% UV island spacing. Hair: about 2,500
+  triangles with a 1,024 diffuse and a 512 detail map.
+- When Blender is not available (for example in CI), write placeholder records
+  so an asset manifest keeps its shape.
 
 ### Meshy and generated assets
 
