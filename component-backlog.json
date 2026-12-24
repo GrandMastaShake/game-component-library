@@ -168,9 +168,10 @@
       "id": "q-2026-11-11-progression.mastery",
       "kind": "question",
       "target": "progression.mastery",
-      "status": "open",
+      "status": "done",
       "source": "gemini/game-components/2026-11-11",
-      "ask": "Check that mastery is strictly event driven with no direct point-allocation input."
+      "ask": "Check that mastery is strictly event driven with no direct point-allocation input.",
+      "resolution": "Yes, and the descriptor already shows it: mastery grows from completed play rather than level-up points or currency, it does not purchase skills, it listens to no input.* event, and its inputs are track definitions and restored XP and credit keys only. Defeat tags reach it as masteryTags on combat.entityDefeated from Damage Resolver, which a source's match can read. No descriptor change."
     },
     {
       "id": "q-2026-11-12-progression.ability_loadout",
