@@ -1,0 +1,120 @@
+{
+  "id": "utility.tap_calibration",
+  "name": "Tap Calibration",
+  "category": "utility",
+  "description": "Measures how late the player hears and presses, so every timing judgement can be shifted by one number instead of each game guessing. It plays nothing itself: utility.beat_clock supplies the clicks, the player taps along, and each tap is compared with the nearest click. The first few taps are thrown away while the player finds the pulse, taps further than the window from any click are ignored as misses rather than counted as huge offsets, and once enough taps are in, the offset is their median and the spread is the median distance from it. The median, not the mean, because one late or doubled tap should not move the answer. A spread wider than the steady limit means the player was not yet locked on, so the run is rejected and can be repeated rather than saving a noisy number. It owns only the measurement: utility.judgement_window and anything else that grades presses read the published offset and subtract it, a settings screen draws the prompt, and persistence stores the result through the matching output and hands it back through initialOffsetMs, so a saved calibration survives a restart without being re-measured.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "neededTaps",
+      "type": "number",
+      "required": false,
+      "default": 16,
+      "description": "Taps counted toward the result after the warm-up. Sixteen is four bars of quarter notes: enough for a stable median, short enough that nobody gives up."
+    },
+    {
+      "name": "warmUpTaps",
+      "type": "number",
+      "required": false,
+      "default": 4,
+      "description": "Taps discarded at the start while the player finds the pulse. The first bar is always the worst."
+    },
+    {
+      "name": "windowMs",
+      "type": "number",
+      "required": false,
+      "default": 250,
+      "description": "Largest distance from the nearest click, in milliseconds, that still counts as an attempt. A tap further out is a miss or a stray press and is ignored, not averaged in."
+    },
+    {
+      "name": "steadyMs",
+      "type": "number",
+      "required": false,
+      "default": 40,
+      "description": "Largest spread, in milliseconds, that a run may have and still be saved. Wider means the player was not locked on, so the run is rejected and offered again."
+    },
+    {
+      "name": "initialOffsetMs",
+      "type": "number",
+      "required": false,
+      "default": 0,
+      "description": "A previously saved offset, handed back by persistence at start so the published offset is right before any new run. Restoring emits nothing."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "offsetMs",
+      "type": "number",
+      "description": "The player's latency in milliseconds: positive means they press after the click. Graders subtract it."
+    },
+    {
+      "name": "spreadMs",
+      "type": "number",
+      "description": "Median distance of the counted taps from the offset; how steady the run was."
+    },
+    {
+      "name": "tapsCounted",
+      "type": "number",
+      "description": "Taps counted so far in the current run, excluding warm-up and ignored taps."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "idle, warmingUp, measuring, accepted or rejected."
+    }
+  ],
+  "events": {
+    "emits": [
+      "utility.calibrationStarted",
+      "utility.calibrationCompleted",
+      "utility.calibrationRejected"
+    ],
+    "listensTo": [
+      "input.startCalibration",
+      "input.calibrationTap",
+      "utility.beatTicked"
+    ]
+  },
+  "dependencies": [
+    "utility.beat_clock"
+  ],
+  "tags": [
+    "rhythm",
+    "timing",
+    "latency",
+    "calibration",
+    "settings",
+    "accessibility"
+  ],
+  "provenance": "Lifted from one of the owner's private Unity projects, where it is a pure C# rules class with EditMode tests; the defaults are that build's numbers. Searched the catalogue on 2026-12-24 for calibration, latency, offset and tap: utility.beat_clock keeps song time and utility.judgement_window grades presses, but nothing measures the player's own offset. Library-native contract. The private build is not declared as an external implementation, because web-implementations.json is the only reviewed list of external claims and it covers the web app alone. Listed in docs/extractions/game-projects-harvest.md."
+}

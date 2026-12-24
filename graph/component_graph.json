@@ -10720,6 +10720,12 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "utility.tap_calibration",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "utility.visual_node_script",
       "target": "utility.command_bus"
     },
@@ -14001,6 +14007,13 @@
       "category": "utility",
       "id": "utility.sandboxed_vm",
       "path": "components/utility/SandboxedVM.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "utility",
+      "id": "utility.tap_calibration",
+      "path": "components/utility/TapCalibration.component.json",
       "tier": "contract-only",
       "type": "component"
     },
