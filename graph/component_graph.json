@@ -248,7 +248,7 @@
       "target": "gemini/game-components/2026-11-11"
     },
     {
-      "detail": "open",
+      "detail": "done",
       "kind": "backlog-question",
       "source": "backlog:q-2026-11-11-progression.mastery",
       "target": "progression.mastery"
@@ -11396,7 +11396,7 @@
     {
       "id": "backlog:q-2026-11-11-progression.mastery",
       "kind": "question",
-      "status": "open",
+      "status": "done",
       "type": "backlog"
     },
     {
@@ -14482,12 +14482,6 @@
     }
   ],
   "queue": [
-    {
-      "ask": "Check that mastery is strictly event driven with no direct point-allocation input.",
-      "id": "q-2026-11-11-progression.mastery",
-      "kind": "question",
-      "target": "progression.mastery"
-    },
     {
       "ask": "Check that mid-combat swap lockouts are governed entirely by ability_loadout.",
       "id": "q-2026-11-12-progression.ability_loadout",
