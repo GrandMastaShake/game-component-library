@@ -1,0 +1,131 @@
+{
+  "id": "world.verlet_rope",
+  "name": "Verlet Rope",
+  "category": "world",
+  "description": "A rope, lead, cable or vine as a chain of points that keeps its length. Each step moves every free point by its own last motion (scaled by the air damping) plus gravity, then repeats a fixed number of passes that pull each neighbouring pair back to its rest spacing, so the rope stretches only as far as the solver lets it and never builds up energy. Either end, or any point, can be pinned to a host-supplied anchor that is re-read each step, which is how a rope hangs from a hook or runs between two moving bodies. Points that reach the ground lose a share of their sideways motion to grip, so a rope lying on the floor stays put instead of sliding. Collision is a sweep the host supplies: each point's move is tested against the world and stopped at the hit, so this component never needs to know what the level is made of. It publishes the point positions for drawing, how stretched the rope is against its rest length, the fastest point's speed for a sound or a snap effect, and which points are lying on the ground. It does not decide what a taut rope does to the bodies at its ends (movement.tether_follow owns follow, plant and break), and it does not draw (a presentation host reads the points).",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "segments",
+      "type": "number",
+      "required": false,
+      "default": 16,
+      "description": "Points in the chain. Sixteen reads as a smooth curve at lead length; more costs a solver pass each."
+    },
+    {
+      "name": "length",
+      "type": "number",
+      "required": false,
+      "default": 1.4,
+      "description": "Rest length of the whole rope, in metres."
+    },
+    {
+      "name": "airDamping",
+      "type": "number",
+      "required": false,
+      "default": 0.965,
+      "description": "Share of last step's motion each free point keeps. Below 1 so a swinging rope settles."
+    },
+    {
+      "name": "groundGrip",
+      "type": "number",
+      "required": false,
+      "default": 0.55,
+      "description": "Share of sideways motion a point on the ground loses each step. Without grip a rope on the floor drifts."
+    },
+    {
+      "name": "solverPasses",
+      "type": "number",
+      "required": false,
+      "default": 30,
+      "description": "Constraint passes per step. More passes keep the rope closer to its length when it is pulled hard."
+    },
+    {
+      "name": "gravity",
+      "type": "number",
+      "required": false,
+      "default": 9.8,
+      "description": "Downward acceleration in metres per second squared."
+    },
+    {
+      "name": "pins",
+      "type": "array",
+      "required": false,
+      "default": [],
+      "description": "Pinned points as {index, anchor}, where the anchor is a host position read each step. Empty leaves both ends free."
+    },
+    {
+      "name": "sweep",
+      "type": "function",
+      "required": false,
+      "default": null,
+      "description": "Host collision test (from, to) => hit point or null, called for each point's move. Null means no collision beyond the ground plane."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "points",
+      "type": "array",
+      "description": "Current point positions, end to end."
+    },
+    {
+      "name": "stretch",
+      "type": "number",
+      "description": "Current length over rest length; above 1 the rope is being pulled tighter than the solver can hold."
+    },
+    {
+      "name": "fastestPointSpeed",
+      "type": "number",
+      "description": "Speed of the fastest point, in metres per second, for a whip sound or a snap effect."
+    },
+    {
+      "name": "lyingPoints",
+      "type": "array",
+      "description": "Indices of points resting on the ground."
+    }
+  ],
+  "events": {
+    "emits": [],
+    "listensTo": []
+  },
+  "dependencies": [],
+  "tags": [
+    "physics",
+    "rope",
+    "verlet",
+    "leash",
+    "cable",
+    "simulation"
+  ],
+  "provenance": "Lifted from one of the owner's private projects, built in both Godot and Unity with matching tests; the defaults are that build's numbers. Searched the catalogue on 2026-12-24 for rope, chain, cable, leash, verlet and tether: nothing simulates a length-keeping chain. Library-native contract. The private build is not declared as an external implementation, because web-implementations.json is the only reviewed list of external claims and it covers the web app alone. Listed in docs/extractions/game-projects-harvest.md."
+}
