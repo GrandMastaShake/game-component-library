@@ -14432,6 +14432,13 @@
     },
     {
       "category": "world",
+      "id": "world.verlet_rope",
+      "path": "components/world/VerletRope.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "world",
       "id": "world.vision_system",
       "path": "components/world/VisionSystem.component.json",
       "tier": "external-only",
