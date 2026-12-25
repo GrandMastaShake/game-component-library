@@ -1,0 +1,169 @@
+{
+  "id": "progression.style_rank_flow",
+  "name": "Style Rank Flow",
+  "category": "progression",
+  "description": "A style meter for real-time fighting: a single Flow value from 0 to 100 that clean, varied play fills and that shows as a rank from D to S. It owns the value, the rank thresholds, the leak, the penalty for repeating yourself and the drop for taking a hit. Flow leaks a little every second, so a rank is held by keeping up, not banked. Each gain is tagged with the action that earned it, and a third identical action in a row earns only a fraction, so spamming one button stalls the meter while mixing lights, heavies and parries climbs it. A hit taken drops the player two ranks, to the bottom of the rank landed in, so one mistake costs a lot without wiping out a long run. It also keeps a shown rank beside the earned one: a rank gained waits for the next bar line, so the HUD paint and any music layer tied to it change together, while a rank lost changes at once. It does not grade timing or decide what landed: utility.judgement_window and the combat rules supply graded actions, and the amounts per grade are inputs. It does not mix music either; a stem mixer or a HUD reads the shown rank.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "thresholds",
+      "type": "array",
+      "required": false,
+      "default": [
+        0,
+        20,
+        40,
+        60,
+        80
+      ],
+      "description": "Flow at which each rank starts, D to S. Five even steps of 20 on a meter of 100."
+    },
+    {
+      "name": "maxFlow",
+      "type": "number",
+      "required": false,
+      "default": 100,
+      "description": "Top of the meter. Gains past it are lost, not stored."
+    },
+    {
+      "name": "leakPerSecond",
+      "type": "number",
+      "required": false,
+      "default": 1.5,
+      "description": "Flow lost every second whatever happens. At 1.5 a rank of 20 lasts about 13 seconds of doing nothing."
+    },
+    {
+      "name": "repeatFactor",
+      "type": "number",
+      "required": false,
+      "default": 0.3,
+      "description": "Share of the gain that a third identical action in a row earns. The two before it earn in full, so a quick double is never punished."
+    },
+    {
+      "name": "rankDropOnHit",
+      "type": "number",
+      "required": false,
+      "default": 2,
+      "description": "Ranks lost when the player takes a hit. Flow lands at the bottom of the new rank."
+    },
+    {
+      "name": "gainByGrade",
+      "type": "object",
+      "required": false,
+      "default": {
+        "clean": 12,
+        "good": 7,
+        "loose": 3
+      },
+      "description": "Flow for a landed strike by its timing grade."
+    },
+    {
+      "name": "counterBonus",
+      "type": "number",
+      "required": false,
+      "default": 5,
+      "description": "Extra Flow for a strike that lands while the opponent is starting a move."
+    },
+    {
+      "name": "silentCounterBonus",
+      "type": "number",
+      "required": false,
+      "default": 10,
+      "description": "Further Flow for a clean counter thrown in a planned gap in the music, the hardest timing to find."
+    },
+    {
+      "name": "parryGain",
+      "type": "number",
+      "required": false,
+      "default": 15,
+      "description": "Flow for a successful parry, which also breaks the opponent's rhythm."
+    },
+    {
+      "name": "rankWaitsForBar",
+      "type": "boolean",
+      "required": false,
+      "default": true,
+      "description": "When true a rank gained is shown only at the next bar line; when false it shows at once. A rank lost always shows at once."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "flow",
+      "type": "number",
+      "description": "Current Flow, 0 to maxFlow."
+    },
+    {
+      "name": "earnedRank",
+      "type": "string",
+      "description": "The rank the Flow is worth now: D, C, B, A or S."
+    },
+    {
+      "name": "shownRank",
+      "type": "string",
+      "description": "The rank to paint and play. Lags earnedRank upward until the next bar line, never downward."
+    },
+    {
+      "name": "lastGain",
+      "type": "number",
+      "description": "Flow the last action actually added after the repeat penalty, for a pop-up number."
+    }
+  ],
+  "events": {
+    "emits": [
+      "progression.styleRankUp",
+      "progression.styleRankDown"
+    ],
+    "listensTo": [
+      "combat.hitConfirmed",
+      "combat.parrySucceeded",
+      "utility.judgementPerfect",
+      "utility.judgementGood",
+      "utility.judgementMiss",
+      "utility.beatTicked"
+    ]
+  },
+  "dependencies": [
+    "utility.judgement_window",
+    "utility.beat_clock"
+  ],
+  "tags": [
+    "rhythm",
+    "combat",
+    "style",
+    "rank",
+    "meter",
+    "flow",
+    "music"
+  ],
+  "provenance": "Lifted from one of the owner's private Unity projects, where it is a pure C# rules class with EditMode tests and drives both a one-on-one duel and a ring brawl; the defaults are that build's numbers. Searched the catalogue on 2026-12-25 for style, rank, flow and meter: economy.combo_multiplier counts an unbroken streak and resets on a miss, progression.drift_scoring banks style from a held slide, and combat.rhythm_life_gauge is pass or fail health, but nothing holds a leaking meter that rewards variety and ranks it. Library-native contract. The private build is not declared as an external implementation, because web-implementations.json is the only reviewed list of external claims and it covers the web app alone. Listed in docs/extractions/game-projects-harvest.md."
+}

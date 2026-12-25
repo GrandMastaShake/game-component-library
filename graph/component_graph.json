@@ -10162,6 +10162,18 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "progression.style_rank_flow",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "progression.style_rank_flow",
+      "target": "utility.judgement_window"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "progression.upgrade_tree",
       "target": "economy.currency"
     },
@@ -13497,6 +13509,13 @@
       "id": "progression.specialization",
       "path": "components/progression/Specialization.component.json",
       "tier": "external-only",
+      "type": "component"
+    },
+    {
+      "category": "progression",
+      "id": "progression.style_rank_flow",
+      "path": "components/progression/StyleRankFlow.component.json",
+      "tier": "contract-only",
       "type": "component"
     },
     {
