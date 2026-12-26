@@ -1,0 +1,135 @@
+{
+  "id": "combat.opponent_phrase_rhythm",
+  "name": "Opponent Phrase Rhythm",
+  "category": "combat",
+  "description": "The opponent's own clock in a rhythm fighting game. An opponent attacks in phrases, one bar each, from a short cycle of bars, and an empty bar in the cycle is a breath where it throws nothing. Each strike in a phrase is a beat offset inside its bar and a move kind, and the wind-up starts early by that move's startup so the blow lands on its offset. The offsets sit on the music's grid but mostly off its strong beats (the and of 1, the a of 1), so guarding on the beat alone mistimes the guard: the player has to learn the phrase, parry it, and strike in the breath. A parry or a counter-hit breaks the phrase, and the rest of that bar's strikes never come; a breath cannot be broken. In the breath the opponent answers a strike as its wind-up starts, blocking with guardChance. When the song drops into a written stop it winds up a heavy into the silence with stopTellChance, so the stop is a tell the player can punish. Strikes are skipped, not delayed, when the opponent is busy or out of reach, so the phrase never drifts off the grid. It owns the cycle, the scheduling and the break rule; utility.beat_clock owns song time, combat.block_parry_system decides whether a parry worked, and the move data (startup, reach, damage) belongs to the moves it throws.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "bars",
+      "type": "array",
+      "required": true,
+      "description": "The cycle, one entry per bar. Each entry is a list of strikes, each a beat offset from the start of the bar and a move kind (light or heavy); an empty list is a breath. A typical rival is three bars: two phrases of three or four strikes and a breath."
+    },
+    {
+      "name": "cycleOffsetBars",
+      "type": "number",
+      "required": false,
+      "default": 0,
+      "description": "Which bar of the cycle the fight's first bar plays. Set so the first bar is a breath when the opponent should size the player up while walking in."
+    },
+    {
+      "name": "guardChance",
+      "type": "number",
+      "required": false,
+      "default": 0.5,
+      "description": "Chance, 0 to 1, that the opponent blocks a strike thrown in its breath. A crowd fighter uses about 0.35, a dummy 0."
+    },
+    {
+      "name": "stopTellChance",
+      "type": "number",
+      "required": false,
+      "default": 0.75,
+      "description": "Chance, 0 to 1, that the opponent winds up a heavy when the song drops into a written stop."
+    },
+    {
+      "name": "stopTimes",
+      "type": "array",
+      "required": false,
+      "default": [],
+      "description": "Song times in seconds where the music stops, from the chart. Empty means no stop tells."
+    },
+    {
+      "name": "reachSlack",
+      "type": "number",
+      "required": false,
+      "default": 0.35,
+      "description": "Extra distance beyond a move's reach at which a phrase strike is still thrown. Further out, the strike is skipped."
+    },
+    {
+      "name": "walkSpeed",
+      "type": "number",
+      "required": false,
+      "default": 2.2,
+      "description": "How fast the opponent closes to its range between strikes, in units per second. Zero for a target that stands still."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "nextStrikeTime",
+      "type": "number",
+      "description": "Song time of the next strike still to come in the cycle, for a telegraph or a practice overlay."
+    },
+    {
+      "name": "nextStrikeKind",
+      "type": "string",
+      "description": "light or heavy for that strike."
+    },
+    {
+      "name": "inBreath",
+      "type": "boolean",
+      "description": "True while the current bar of the cycle is a breath."
+    },
+    {
+      "name": "brokenBar",
+      "type": "number",
+      "description": "Index of the last bar whose phrase was broken, or -1."
+    }
+  ],
+  "events": {
+    "emits": [
+      "combat.opponentStrikeStarted",
+      "combat.opponentRhythmBroken",
+      "combat.opponentGuardRaised"
+    ],
+    "listensTo": [
+      "utility.beatTicked",
+      "combat.parrySucceeded",
+      "combat.hitConfirmed"
+    ]
+  },
+  "dependencies": [
+    "utility.beat_clock",
+    "combat.block_parry_system"
+  ],
+  "tags": [
+    "rhythm",
+    "combat",
+    "ai",
+    "opponent",
+    "pattern",
+    "timing",
+    "music"
+  ],
+  "provenance": "Lifted from one of the owner's private Unity projects, where it is a pure C# rules class with EditMode tests behind a one-on-one duel and a ring brawl; the defaults are that build's numbers. Searched the catalogue on 2026-12-26 for phrase, pattern, opponent rhythm and breath: combat.phrase_highway and combat.phrase_resolver lay out and judge the player's own phrase, and combat.boss_encounter_script sequences phases, but nothing schedules an opponent's attacks as bar-long phrases on the song's grid with a breath and a break rule. Library-native contract. The private build is not declared as an external implementation, because web-implementations.json is the only reviewed list of external claims and it covers the web app alone. Listed in docs/extractions/game-projects-harvest.md."
+}

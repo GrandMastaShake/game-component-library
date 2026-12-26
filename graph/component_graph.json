@@ -862,6 +862,18 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "combat.opponent_phrase_rhythm",
+      "target": "combat.block_parry_system"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "combat.opponent_phrase_rhythm",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "combat.party_command_queue",
       "target": "combat.tactical_pause"
     },
@@ -11782,6 +11794,13 @@
       "category": "combat",
       "id": "combat.move_set",
       "path": "components/combat/MoveSet.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "combat",
+      "id": "combat.opponent_phrase_rhythm",
+      "path": "components/combat/OpponentPhraseRhythm.component.json",
       "tier": "contract-only",
       "type": "component"
     },
