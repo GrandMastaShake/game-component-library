@@ -31,6 +31,8 @@ every future build can read them.
 ## Candidates, best first
 
 Status column: new = no catalogue entry; extends = adds to the named entry.
+A row marked done was built; an extends row becomes done once the named entry
+carries it, since it gets no descriptor of its own.
 
 ### Rhythm and timing (Unity, pure C# rules)
 
@@ -39,7 +41,7 @@ Status column: new = no catalogue entry; extends = adds to the named entry.
 | utility.tap_calibration | measure audio and input latency from taps on a click | new |
 | progression.style_rank_flow | style meter that leaks, rewards variety, ranks D to S | new |
 | combat.opponent_phrase_rhythm | enemy attacks in one-bar phrases with a breath bar | new |
-| combat.free_timing_graded_strike | moves fire on press; the beat only grades them | extends utility.judgement_window |
+| combat.free_timing_graded_strike | moves fire on press; the beat only grades them | done: grid mode in utility.judgement_window |
 | utility.swing_feel_tug | grade off-beats against a straight or swung grid that can flip at a bar line | new |
 | presentation.adaptive_stem_mixer | open one music stem per intensity rank, fill rests | new |
 | utility.beat_map_extractor | BPM, first beat and tempo map from audio onsets or MIDI | extends utility.beat_clock |
