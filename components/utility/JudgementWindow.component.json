@@ -2,7 +2,7 @@
   "id": "utility.judgement_window",
   "name": "Judgement Window",
   "category": "utility",
-  "description": "The arbiter of timing: each note input is compared against the song position and graded perfect, good, or miss by tiered windows. It owns the window widths, the delta calculation, and the unhit-note miss — the note that scrolls past the receptor untouched is as much a judgement as a late press, and both must come from one place or combo counting forks. Deltas are corrected by utility.beat_clock's calibrated latency before grading, because a perfect press on a laggy headset is a perfect press; the correction lives in the clock, this component consumes it, and neither duplicates the other. It deliberately does not score: a tier is a fact, and what a perfect is worth — points, combo, health — belongs to economy.combo_multiplier and whoever else listens. Grading against time rather than frames is deliberate: frame-graded rhythm games change difficulty with the frame rate.",
+  "description": "The arbiter of timing: each note input is compared against the song position and graded perfect, good, or miss by tiered windows. It owns the window widths, the delta calculation, and the unhit-note miss — the note that scrolls past the receptor untouched is as much a judgement as a late press, and both must come from one place or combo counting forks. Deltas are corrected by utility.beat_clock's calibrated latency before grading, because a perfect press on a laggy headset is a perfect press; the correction lives in the clock, this component consumes it, and neither duplicates the other. It deliberately does not score: a tier is a fact, and what a perfect is worth — points, combo, health — belongs to economy.combo_multiplier and whoever else listens. Grading against time rather than frames is deliberate: frame-graded rhythm games change difficulty with the frame rate. In grid mode there is no chart: a free press, such as a fighting move that always comes out the moment it is pressed, is graded against the nearest point of the beat grid (eighths by default, so the and counts as much as the beat, with the off-beat placed by offbeatPosition for a swung feel). Grid mode never misses: inside the perfect window is perfect, inside the good window is good, and anything further is loose, which still lands; what each tier is worth stays with the listeners.",
   "version": "0.1.0",
   "platform": [
     "agnostic"
@@ -42,6 +42,27 @@
       "required": false,
       "default": true,
       "description": "Whether early presses grade symmetrically with late ones. Symmetric is standard; late-only grading suits games that punish anticipation."
+    },
+    {
+      "name": "gradeAgainst",
+      "type": "string",
+      "required": false,
+      "default": "chart",
+      "description": "chart grades note presses against charted notes, as above. grid grades free presses against the nearest grid point and never emits a miss; a real-time fighter that grades its moves on the music uses grid, typically with the good window widened to 0.1."
+    },
+    {
+      "name": "gridDivision",
+      "type": "number",
+      "required": false,
+      "default": 2,
+      "description": "Grid points per beat in grid mode. 2 is eighths, so presses on the and grade as well as presses on the beat."
+    },
+    {
+      "name": "offbeatPosition",
+      "type": "number",
+      "required": false,
+      "default": 0.5,
+      "description": "Where the off-beat point sits within the beat in grid mode, as a fraction. 0.5 is straight; about 0.67 is a swung feel."
     }
   ],
   "outputs": [
@@ -57,10 +78,12 @@
     "emits": [
       "utility.judgementPerfect",
       "utility.judgementGood",
-      "utility.judgementMiss"
+      "utility.judgementMiss",
+      "utility.judgementLoose"
     ],
     "listensTo": [
       "input.hitNote",
+      "input.freePress",
       "ui.notePassedReceptor",
       "utility.beatTicked"
     ]
