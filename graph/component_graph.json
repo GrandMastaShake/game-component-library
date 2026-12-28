@@ -10744,6 +10744,18 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "utility.swing_feel_tug",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "utility.swing_feel_tug",
+      "target": "utility.judgement_window"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "utility.tap_calibration",
       "target": "utility.beat_clock"
     },
@@ -14045,6 +14057,13 @@
       "category": "utility",
       "id": "utility.sandboxed_vm",
       "path": "components/utility/SandboxedVM.component.json",
+      "tier": "contract-only",
+      "type": "component"
+    },
+    {
+      "category": "utility",
+      "id": "utility.swing_feel_tug",
+      "path": "components/utility/SwingFeelTug.component.json",
       "tier": "contract-only",
       "type": "component"
     },

@@ -1,0 +1,150 @@
+{
+  "id": "utility.swing_feel_tug",
+  "name": "Swing Feel Tug",
+  "category": "utility",
+  "description": "A tug of war over the music itself: the same loop exists in a straight version, with the off-beat exactly halfway through the beat, and a swung version, with the off-beat later, and the two sides of a fight pull the music between them. One value from 0 (straight) to 1 (swung) carries the pull. The player's earned style pushes it toward swung, the opponent's clean hits and parries push it back, and it drifts slowly toward the venue's home feel when nobody pushes. The value moves smoothly, but the music changes hands only at a bar line and only once the value is well past the middle, with separate thresholds each way, so the two versions never play at once and a value hovering near the middle cannot flip the music every bar. Whichever version is playing sets the off-beat position that presses are graded against, so a fighter used to straight time loses clean grades once the music swings. It owns the value, the thresholds, the drift and the off-beat position; utility.judgement_window grades against the published position, utility.beat_clock supplies the bar lines, and a music mixer switches the stems on feelChanged.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "startValue",
+      "type": "number",
+      "required": false,
+      "default": 0.2,
+      "description": "Where the value starts, 0 straight to 1 swung."
+    },
+    {
+      "name": "homeValue",
+      "type": "number",
+      "required": false,
+      "default": 0.2,
+      "description": "Where the value drifts back to: the venue's own feel."
+    },
+    {
+      "name": "straightOffbeat",
+      "type": "number",
+      "required": false,
+      "default": 0.5,
+      "description": "Off-beat position in the straight version, as a fraction of the beat."
+    },
+    {
+      "name": "swungOffbeat",
+      "type": "number",
+      "required": false,
+      "default": 0.6,
+      "description": "Off-beat position in the swung version."
+    },
+    {
+      "name": "swingAt",
+      "type": "number",
+      "required": false,
+      "default": 0.65,
+      "description": "The music swings at the next bar line once the value reaches this."
+    },
+    {
+      "name": "straightAt",
+      "type": "number",
+      "required": false,
+      "default": 0.35,
+      "description": "The music goes straight again at the next bar line once the value falls to this. The gap between the two thresholds is the hysteresis."
+    },
+    {
+      "name": "pushPerFlow",
+      "type": "number",
+      "required": false,
+      "default": 0.01,
+      "description": "Push toward swung for each point of style the player earns."
+    },
+    {
+      "name": "opponentCleanHitPush",
+      "type": "number",
+      "required": false,
+      "default": 0.12,
+      "description": "Push toward straight when the opponent lands a strike on the grid playing."
+    },
+    {
+      "name": "opponentParryPush",
+      "type": "number",
+      "required": false,
+      "default": 0.15,
+      "description": "Push toward straight when the opponent parries."
+    },
+    {
+      "name": "driftPerSecond",
+      "type": "number",
+      "required": false,
+      "default": 0.02,
+      "description": "How fast the value returns to homeValue, per second."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "value",
+      "type": "number",
+      "description": "The pull, 0 straight to 1 swung."
+    },
+    {
+      "name": "swung",
+      "type": "boolean",
+      "description": "Which version is playing."
+    },
+    {
+      "name": "offbeatPosition",
+      "type": "number",
+      "description": "Off-beat position of the version playing; utility.judgement_window grades free presses against it."
+    }
+  ],
+  "events": {
+    "emits": [
+      "utility.feelChanged"
+    ],
+    "listensTo": [
+      "utility.beatTicked",
+      "progression.styleRankUp",
+      "combat.parrySucceeded",
+      "combat.hitConfirmed"
+    ]
+  },
+  "dependencies": [
+    "utility.beat_clock",
+    "utility.judgement_window"
+  ],
+  "tags": [
+    "rhythm",
+    "music",
+    "swing",
+    "feel",
+    "timing",
+    "combat"
+  ],
+  "provenance": "Lifted from one of the owner's private Unity projects, where it is a pure C# rules class used in one kind of duel; the defaults are that build's numbers. Searched the catalogue on 2026-12-28 for swing, feel, groove and off-beat: utility.judgement_window now grades against an off-beat position and utility.beat_clock keeps song time, but nothing moves the music between a straight and a swung version during play. Library-native contract. The private build is not declared as an external implementation, because web-implementations.json is the only reviewed list of external claims and it covers the web app alone. Listed in docs/extractions/game-projects-harvest.md."
+}
