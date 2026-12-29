@@ -3087,6 +3087,90 @@
       "source": "gemini/game-components/2026-12-10",
       "sureness": "EXTRACTED",
       "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-12-10"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/DamageResolver.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/combat/OpponentPhraseRhythm.component.json"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/movement/PathfindingSystem.component.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/AudioSystem.component.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/progression/StyleRankFlow.component.json"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/InterfaceRouter.component.json"
+    },
+    {
+      "found_by": "links line 20",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/JudgementWindow.component.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/utility/TapCalibration.component.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/world/VerletRope.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2026-12-29",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
     }
   ],
   "graph": {
@@ -3804,6 +3888,18 @@
       "title": "Game Component Library - Change report - 2026-12-10"
     },
     {
+      "brief": "game-components v13",
+      "date": "2026-12-29",
+      "drive": "https://docs.google.com/document/d/1PC4hkcZkpf9IeI0WTRuyIrXDxTJBm6lUKwOXV9ZtwHs",
+      "id": "gemini/game-components/2026-12-29",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2026-12-29.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2026-12-29"
+    },
+    {
       "id": "repo:components/combat/AggroTable.component.json",
       "kind": "repo-path",
       "path": "components/combat/AggroTable.component.json"
@@ -3867,6 +3963,11 @@
       "id": "repo:components/combat/MoveSet.component.json",
       "kind": "repo-path",
       "path": "components/combat/MoveSet.component.json"
+    },
+    {
+      "id": "repo:components/combat/OpponentPhraseRhythm.component.json",
+      "kind": "repo-path",
+      "path": "components/combat/OpponentPhraseRhythm.component.json"
     },
     {
       "id": "repo:components/combat/PartyCommandQueue.component.json",
@@ -4114,6 +4215,11 @@
       "path": "components/progression/Specialization.component.json"
     },
     {
+      "id": "repo:components/progression/StyleRankFlow.component.json",
+      "kind": "repo-path",
+      "path": "components/progression/StyleRankFlow.component.json"
+    },
+    {
       "id": "repo:components/progression/XPLeveling.component.json",
       "kind": "repo-path",
       "path": "components/progression/XPLeveling.component.json"
@@ -4174,6 +4280,11 @@
       "path": "components/utility/JudgementWindow.component.json"
     },
     {
+      "id": "repo:components/utility/TapCalibration.component.json",
+      "kind": "repo-path",
+      "path": "components/utility/TapCalibration.component.json"
+    },
+    {
       "id": "repo:components/world/BiomeSystem.component.json",
       "kind": "repo-path",
       "path": "components/world/BiomeSystem.component.json"
@@ -4212,6 +4323,11 @@
       "id": "repo:components/world/SurfaceApproach.component.json",
       "kind": "repo-path",
       "path": "components/world/SurfaceApproach.component.json"
+    },
+    {
+      "id": "repo:components/world/VerletRope.component.json",
+      "kind": "repo-path",
+      "path": "components/world/VerletRope.component.json"
     },
     {
       "id": "repo:components/world/WaterSystem.component.json",
