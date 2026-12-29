@@ -97,6 +97,8 @@ backlog:q-2026-12-06-pets.battle_party,gemini/game-components/2026-12-06,raised-
 backlog:q-2026-12-06-pets.battle_party,pets.battle_party,backlog-question,open
 backlog:q-2026-12-07-combat.gear_sets,combat.gear_sets,backlog-question,open
 backlog:q-2026-12-07-combat.gear_sets,gemini/game-components/2026-12-07,raised-by,
+backlog:q-2026-12-29-ui.interface_router,gemini/game-components/2026-12-29,raised-by,
+backlog:q-2026-12-29-ui.interface_router,ui.interface_router,backlog-question,open
 backlog:undeclared-egg-hatchery,pets.egg_hatchery,backlog-wiring,open
 backlog:wire-event-log-presets,gemini/game-components/2026-10-29,raised-by,
 backlog:wire-event-log-presets,ui.event_log,backlog-wiring,open
@@ -721,6 +723,15 @@ gemini/game-components/2026-12-09,combat.party_command_queue,covers,EXTRACTED
 gemini/game-components/2026-12-09,inventory.drop_director,covers,EXTRACTED
 gemini/game-components/2026-12-10,inventory.gear_comparison,covers,EXTRACTED
 gemini/game-components/2026-12-10,inventory.salvage_system,covers,EXTRACTED
+gemini/game-components/2026-12-29,combat.damage_resolver,covers,EXTRACTED
+gemini/game-components/2026-12-29,combat.opponent_phrase_rhythm,covers,EXTRACTED
+gemini/game-components/2026-12-29,movement.pathfinding_system,covers,EXTRACTED
+gemini/game-components/2026-12-29,presentation.audio_system,covers,EXTRACTED
+gemini/game-components/2026-12-29,progression.style_rank_flow,covers,EXTRACTED
+gemini/game-components/2026-12-29,ui.interface_router,covers,EXTRACTED
+gemini/game-components/2026-12-29,utility.judgement_window,covers,EXTRACTED
+gemini/game-components/2026-12-29,utility.tap_calibration,covers,EXTRACTED
+gemini/game-components/2026-12-29,world.verlet_rope,covers,EXTRACTED
 genre:genre.action_rpg,combat.aggro_table,genre-new,
 genre:genre.action_rpg,combat.boss_encounter_script,genre-new,
 genre:genre.action_rpg,combat.contact_attack,genre-new,
