@@ -9784,6 +9784,18 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "presentation.adaptive_stem_mixer",
+      "target": "presentation.audio_system"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
+      "source": "presentation.adaptive_stem_mixer",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "presentation.asset_baker",
       "target": "presentation.asset_core"
     },
@@ -13182,6 +13194,13 @@
       "id": "pets.waking_thing",
       "path": "components/pets/WakingThing.component.json",
       "tier": "external-only",
+      "type": "component"
+    },
+    {
+      "category": "presentation",
+      "id": "presentation.adaptive_stem_mixer",
+      "path": "components/presentation/AdaptiveStemMixer.component.json",
+      "tier": "contract-only",
       "type": "component"
     },
     {

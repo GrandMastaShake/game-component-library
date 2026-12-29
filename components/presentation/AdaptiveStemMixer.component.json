@@ -1,0 +1,133 @@
+{
+  "id": "presentation.adaptive_stem_mixer",
+  "name": "Adaptive Stem Mixer",
+  "category": "presentation",
+  "description": "Builds a song up with the player's intensity rank by opening one layer of its stems per rank: drums at the bottom rank, then snare, bass, keys, and the lead vocal last at the top. All stems play in sync from the start and are only faded in and out, so a layer always comes in on the song's own beat. Each stem carries a per-beat map of where it can actually be heard, made offline from its levels, and the mixer looks a little ahead on that map: when every part the current rank has opened is resting on the coming beat, it opens up to the first higher layer that is playing, so the music never drops to nothing while the player is low. The vocal layer never fills a hole, and a beat where only the vocals play is one of the song's written stops and is left silent on purpose, because the stop is a moment the fight can use. It announces when a stop starts. A song with only its full mix falls back to a low-pass filter whose cutoff rises with the rank, muffled at the bottom and the whole song at the top. It owns which layers are open and the stop timing; the rank comes from progression.style_rank_flow or any other rank source, presentation.audio_system owns the music bucket and volume, and utility.beat_clock owns song time.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "stems",
+      "type": "array",
+      "required": false,
+      "default": [],
+      "description": "Each stem as a part name, the rank layer that brings it in (0 to 4), and a heard map with one flag per beat of the file. Empty means the song has only its full mix."
+    },
+    {
+      "name": "vocalLayer",
+      "type": "number",
+      "required": false,
+      "default": 4,
+      "description": "The layer that holds the lead vocal. It is never opened early to fill a hole."
+    },
+    {
+      "name": "stopBeats",
+      "type": "array",
+      "required": false,
+      "default": [],
+      "description": "Beats of the file where every part but the vocals rests: the song's written stops, kept silent."
+    },
+    {
+      "name": "fillAheadSeconds",
+      "type": "number",
+      "required": false,
+      "default": 0.12,
+      "description": "How far ahead a hole is looked for: about the time a part takes to fade in, so the filler is up as the hole starts."
+    },
+    {
+      "name": "cutoffByRank",
+      "type": "array",
+      "required": false,
+      "default": [
+        900,
+        1800,
+        4000,
+        9000,
+        22000
+      ],
+      "description": "Low-pass cutoff in hertz at each rank for a song without stems, bottom to top."
+    },
+    {
+      "name": "fadeSeconds",
+      "type": "number",
+      "required": false,
+      "default": 0.12,
+      "description": "Fade time when a layer opens or closes."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "openLayer",
+      "type": "number",
+      "description": "The highest layer playing now: the rank's, or higher while it fills a hole."
+    },
+    {
+      "name": "stemGains",
+      "type": "array",
+      "description": "Target gain per stem, 0 or 1, before fading."
+    },
+    {
+      "name": "inStop",
+      "type": "boolean",
+      "description": "True while the song is in one of its written stops."
+    },
+    {
+      "name": "cutoffHz",
+      "type": "number",
+      "description": "Current low-pass cutoff when the song has no stems."
+    }
+  ],
+  "events": {
+    "emits": [
+      "presentation.stemLayerChanged",
+      "presentation.musicStopStarted"
+    ],
+    "listensTo": [
+      "progression.styleRankUp",
+      "progression.styleRankDown",
+      "utility.beatTicked"
+    ]
+  },
+  "dependencies": [
+    "presentation.audio_system",
+    "utility.beat_clock"
+  ],
+  "tags": [
+    "music",
+    "audio",
+    "adaptive",
+    "stems",
+    "rhythm",
+    "intensity"
+  ],
+  "provenance": "Lifted from one of the owner's private Unity projects, where a track player opens a song's stems by style rank with an offline per-beat level map; the defaults are that build's numbers. Searched the catalogue on 2026-12-29 for stem, layer, adaptive music and intensity: presentation.audio_system has volume buckets and crossfades between tracks, and presentation.audio_spectrum_conductor turns loudness into visuals, but nothing opens a song's layers by rank or fills rests. Library-native contract. The private build is not declared as an external implementation, because web-implementations.json is the only reviewed list of external claims and it covers the web app alone. Listed in docs/extractions/game-projects-harvest.md."
+}
