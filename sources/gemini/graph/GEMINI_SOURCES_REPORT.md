@@ -2,7 +2,7 @@
 
 Rendered by `python tools/gemini_sources/build_gemini_sources.py`. Do not edit by hand.
 
-**59 Gemini docs in 2 streams, 382 links (257 into this repo's files), 2 missing days, 0 lint findings.**
+**60 Gemini docs in 2 streams, 393 links (266 into this repo's files), 20 missing days, 0 lint findings.**
 
 ## Map
 
@@ -14,8 +14,8 @@ flowchart LR
   r_tools["tools"]
   s_game_components["Gemini: game-components"]
   s_game_components_design["Gemini: game-components-design"]
-  s_game_components -->|237| r_components
-  s_game_components -->|57| s_game_components_design
+  s_game_components -->|246| r_components
+  s_game_components -->|58| s_game_components_design
   s_game_components_design -->|15| r_components
   s_game_components_design -->|1| r_docs
   s_game_components_design -->|3| r_genres
@@ -28,14 +28,14 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 
 | Stream | Runner | Docs | First | Last | Links to repo | Links between docs |
 |---|---|---|---|---|---|---|
-| game-components | gemini-spark | 57 | 2026-10-13 | 2026-12-10 | 237 | 124 |
+| game-components | gemini-spark | 58 | 2026-10-13 | 2026-12-29 | 246 | 126 |
 | game-components-design | gemini-spark | 2 | 2026-10-09 | 2026-10-12 | 20 | 1 |
 
 ## Most linked files in this repo
 
 | File or folder | Gemini docs |
 |---|---|
-| components/combat/DamageResolver.component.json | 20 |
+| components/combat/DamageResolver.component.json | 21 |
 | components/economy/Shop.component.json | 17 |
 | components/social/Giver.component.json | 17 |
 | components/world/SurfaceApproach.component.json | 17 |
@@ -51,7 +51,7 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 | components/combat/BlockParrySystem.component.json | 3 |
 | components/combat/CommandRound.component.json | 3 |
 
-Sureness of links: EXTRACTED 378, INFERRED 4, AMBIGUOUS 0.
+Sureness of links: EXTRACTED 389, INFERRED 4, AMBIGUOUS 0.
 
 ## Missing days
 
@@ -59,6 +59,24 @@ Days a scheduled stream should have landed a doc, between its first and last fil
 
 - game-components 2026-10-15
 - game-components 2026-11-10
+- game-components 2026-12-11
+- game-components 2026-12-12
+- game-components 2026-12-13
+- game-components 2026-12-14
+- game-components 2026-12-15
+- game-components 2026-12-16
+- game-components 2026-12-17
+- game-components 2026-12-18
+- game-components 2026-12-19
+- game-components 2026-12-20
+- game-components 2026-12-21
+- game-components 2026-12-22
+- game-components 2026-12-23
+- game-components 2026-12-24
+- game-components 2026-12-25
+- game-components 2026-12-26
+- game-components 2026-12-27
+- game-components 2026-12-28
 
 ## Empty docs
 

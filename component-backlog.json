@@ -444,6 +444,14 @@
       "status": "open",
       "source": "audit:component-graph",
       "ask": "pets.egg_hatchery and ui.pet_hatch_presenter name native Roblox modules that exist and have specs, but their roblox implementation still says unmapped. Set the right status and module, and decide which descriptor roblox-adapters/native/PetHatchFlow.lua belongs to."
+    },
+    {
+      "id": "q-2026-12-29-ui.interface_router",
+      "kind": "question",
+      "target": "ui.interface_router",
+      "status": "open",
+      "source": "gemini/game-components/2026-12-29",
+      "ask": "Decide whether switching input modes as panels open and close belongs to the router, and make the description say so or name who owns it."
     }
   ]
 }

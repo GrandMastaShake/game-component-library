@@ -590,6 +590,18 @@
       "target": "gemini/game-components/2026-12-07"
     },
     {
+      "detail": "",
+      "kind": "raised-by",
+      "source": "backlog:q-2026-12-29-ui.interface_router",
+      "target": "gemini/game-components/2026-12-29"
+    },
+    {
+      "detail": "open",
+      "kind": "backlog-question",
+      "source": "backlog:q-2026-12-29-ui.interface_router",
+      "target": "ui.interface_router"
+    },
+    {
       "detail": "open",
       "kind": "backlog-wiring",
       "source": "backlog:undeclared-egg-hatchery",
@@ -4332,6 +4344,60 @@
       "kind": "covers",
       "source": "gemini/game-components/2026-12-10",
       "target": "inventory.salvage_system"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "combat.damage_resolver"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "combat.opponent_phrase_rhythm"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "movement.pathfinding_system"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "presentation.audio_system"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "progression.style_rank_flow"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "ui.interface_router"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "utility.judgement_window"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "utility.tap_calibration"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2026-12-29",
+      "target": "world.verlet_rope"
     },
     {
       "detail": "",
@@ -11622,6 +11688,12 @@
       "type": "backlog"
     },
     {
+      "id": "backlog:q-2026-12-29-ui.interface_router",
+      "kind": "question",
+      "status": "open",
+      "type": "backlog"
+    },
+    {
       "id": "backlog:undeclared-egg-hatchery",
       "kind": "wiring",
       "status": "open",
@@ -12434,6 +12506,10 @@
     },
     {
       "id": "gemini/game-components/2026-12-10",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2026-12-29",
       "type": "source"
     },
     {
@@ -14745,6 +14821,12 @@
       "id": "q-2026-12-07-combat.gear_sets",
       "kind": "question",
       "target": "combat.gear_sets"
+    },
+    {
+      "ask": "Decide whether switching input modes as panels open and close belongs to the router, and make the description say so or name who owns it.",
+      "id": "q-2026-12-29-ui.interface_router",
+      "kind": "question",
+      "target": "ui.interface_router"
     },
     {
       "ask": "Decide whether economy.shop, social.giver and world.surface_approach belong in the dungeon_crawler and action_rpg genres, and add them if so.",
