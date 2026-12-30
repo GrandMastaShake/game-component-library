@@ -2,7 +2,7 @@
   "id": "utility.beat_clock",
   "name": "Beat Clock",
   "category": "utility",
-  "description": "The song's position as ground truth: a sample-accurate mapping from audio playback position to beats and bars, with latency calibration. It exists separately from utility.timer_system because frame timers drift against the audio hardware clock — over a three-minute song that drift is multiple judgement windows, and a rhythm game whose clock slides reads as broken no matter how generous the windows are. This component owns the bpm map, the beat/bar phase, and the two latency offsets (audio output and input path) that calibration measures; it deliberately does not play audio — presentation.audio_system starts and stops the track, and this clock reads the position. It also does not react to its own beats: ui.note_highway and utility.judgement_window subscribe, and the clock stays ignorant of both, so the same clock can drive a lane game, a dance game, or a boss that attacks on the downbeat.",
+  "description": "The song's position as ground truth: a sample-accurate mapping from audio playback position to beats and bars, with latency calibration. It exists separately from utility.timer_system because frame timers drift against the audio hardware clock — over a three-minute song that drift is multiple judgement windows, and a rhythm game whose clock slides reads as broken no matter how generous the windows are. This component owns the bpm map, the beat/bar phase, and the two latency offsets (audio output and input path) that calibration measures; it deliberately does not play audio — presentation.audio_system starts and stops the track, and this clock reads the position. It also does not react to its own beats: ui.note_highway and utility.judgement_window subscribe, and the clock stays ignorant of both, so the same clock can drive a lane game, a dance game, or a boss that attacks on the downbeat. The map is made offline, not by the clock: from the audio, an onset curve with the low end counted twice (so the kick beats the off-beat hats) gives the tempo between 70 and 180 bpm, the first beat to the millisecond and the downbeat, and each 8 bars are re-fitted on their own, with more than 15 ms of disagreement marking a tempo too unsteady to grade against; from a MIDI file of the same song, its notes are slid along the onset curve to line the files up and its own quarter notes become the beats. A song whose tempo wanders, as generated music often does, is better given as beatTimes, one time per beat, than as a single bpm that drifts off it. The extractor also pads the file so a bar starts exactly at zero and the song is whole bars long, which keeps a loop seamless.",
   "version": "0.1.0",
   "platform": [
     "agnostic"
@@ -21,6 +21,13 @@
       "required": true,
       "default": null,
       "description": "Entries of {beat, bpm} marking tempo changes. A map rather than a scalar because real charts accelerate; constant-bpm songs are a one-entry map."
+    },
+    {
+      "name": "beatTimes",
+      "type": "array",
+      "required": false,
+      "default": [],
+      "description": "Optional song time in seconds of every beat, from where play starts. When given it replaces bpmMap beat by beat, for songs whose tempo wanders; bpmMap still names the average for anything that needs one number."
     },
     {
       "name": "offsetSeconds",

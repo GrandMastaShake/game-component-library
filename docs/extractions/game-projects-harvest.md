@@ -44,7 +44,7 @@ carries it, since it gets no descriptor of its own.
 | combat.free_timing_graded_strike | moves fire on press; the beat only grades them | done: grid mode in utility.judgement_window |
 | utility.swing_feel_tug | grade off-beats against a straight or swung grid that can flip at a bar line | new |
 | presentation.adaptive_stem_mixer | open one music stem per intensity rank, fill rests | new |
-| utility.beat_map_extractor | BPM, first beat and tempo map from audio onsets or MIDI | extends utility.beat_clock |
+| utility.beat_map_extractor | BPM, first beat and tempo map from audio onsets or MIDI | done: beatTimes and the offline map in utility.beat_clock |
 | presentation.beat_synced_replay | replay the decisive hit slowed so it lands on a downbeat | new |
 | presentation.beat_timed_battle_stage | queue resolved blows onto song beats | extends presentation.battle_stage |
 
