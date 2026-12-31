@@ -1,0 +1,125 @@
+{
+  "id": "presentation.beat_synced_replay",
+  "name": "Beat-Synced Replay",
+  "category": "presentation",
+  "description": "Replays the decisive hit of a fight in slow motion, timed so the hit lands exactly on a downbeat of the music that is still playing. While a fight runs it keeps a rolling record of the last few bars of what the bodies are posed from (each fighter's position, facing, phase and move) and the events they reacted to, never the rules themselves, so the replay is a re-posing and cannot change the result. At the end it finds the winner's last landed hit or counter before the result; a time-up, a draw, or a hit older than the record skips the replay. It starts on the downbeat after the result, runs the fight's time at a fixed fraction of real time up to the hit, which is laid on the next downbeat, then eases back to full speed over one beat so the knockdown reaches the floor in real time, and ends a bar later. Three camera angles cut on beats: the approach on a long lens until the beat before the hit, tight on the contact from then until two beats after, then high over the loser for the fall, each turning to the other side if a set piece would stand straight behind the subject. It owns the record, the plan and the time mapping; the fight rules own what happened, utility.beat_clock owns the downbeats, and the camera rig follows the angle it publishes.",
+  "version": "0.1.0",
+  "platform": [
+    "agnostic"
+  ],
+  "implementations": [
+    {
+      "target": "canvas2d",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "webgl",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "roblox",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "unity",
+      "status": "unmapped",
+      "module": null
+    },
+    {
+      "target": "godot",
+      "status": "unmapped",
+      "module": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "slowFactor",
+      "type": "number",
+      "required": false,
+      "default": 0.35,
+      "description": "Fraction of real time the fight runs at up to the hit."
+    },
+    {
+      "name": "keepBars",
+      "type": "number",
+      "required": false,
+      "default": 4,
+      "description": "Bars of fight kept in the rolling record. A decisive hit older than this, less the slowed lead-in, gets no replay."
+    },
+    {
+      "name": "easeBeats",
+      "type": "number",
+      "required": false,
+      "default": 1,
+      "description": "Beats over which the replay eases from slow motion back to full speed after the hit."
+    },
+    {
+      "name": "tailBars",
+      "type": "number",
+      "required": false,
+      "default": 1,
+      "description": "Bars the replay runs after the hit lands."
+    },
+    {
+      "name": "maxEvents",
+      "type": "number",
+      "required": false,
+      "default": 256,
+      "description": "Events kept in the record; the oldest drop first."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "planned",
+      "type": "boolean",
+      "description": "True once a replay is planned for this result."
+    },
+    {
+      "name": "replayStart",
+      "type": "number",
+      "description": "Song time the replay starts: the downbeat after the result."
+    },
+    {
+      "name": "hitLandsAt",
+      "type": "number",
+      "description": "Song time the hit lands in the replay: the next downbeat."
+    },
+    {
+      "name": "sourceTime",
+      "type": "number",
+      "description": "The fight's own time being shown at the current replay time, for re-posing the bodies."
+    },
+    {
+      "name": "angle",
+      "type": "string",
+      "description": "approach, contact or fall."
+    }
+  ],
+  "events": {
+    "emits": [
+      "presentation.replayStarted",
+      "presentation.replayEnded"
+    ],
+    "listensTo": [
+      "combat.hitConfirmed",
+      "combat.encounterEnded",
+      "utility.beatTicked"
+    ]
+  },
+  "dependencies": [
+    "utility.beat_clock"
+  ],
+  "tags": [
+    "replay",
+    "camera",
+    "slow-motion",
+    "rhythm",
+    "combat",
+    "presentation",
+    "music"
+  ],
+  "provenance": "Lifted from one of the owner's private Unity projects, where it plays after a duel ends; the defaults are that build's numbers. Searched the catalogue on 2026-12-31 for replay, slow motion and kill cam: persistence.ghost_replay records a run to race against later, and presentation.rhythm_camera_director moves the camera with the music during play, but nothing replays a finishing blow onto the beat. Library-native contract. The private build is not declared as an external implementation, because web-implementations.json is the only reviewed list of external claims and it covers the web app alone. Listed in docs/extractions/game-projects-harvest.md."
+}

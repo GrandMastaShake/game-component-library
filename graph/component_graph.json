@@ -9826,6 +9826,12 @@
     {
       "detail": "",
       "kind": "depends-on",
+      "source": "presentation.beat_synced_replay",
+      "target": "utility.beat_clock"
+    },
+    {
+      "detail": "",
+      "kind": "depends-on",
       "source": "presentation.depth_sorter",
       "target": "presentation.iso_projection"
     },
@@ -13243,6 +13249,13 @@
       "id": "presentation.battle_stage",
       "path": "components/presentation/BattleStage.component.json",
       "tier": "external-only",
+      "type": "component"
+    },
+    {
+      "category": "presentation",
+      "id": "presentation.beat_synced_replay",
+      "path": "components/presentation/BeatSyncedReplay.component.json",
+      "tier": "contract-only",
       "type": "component"
     },
     {
