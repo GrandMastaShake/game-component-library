@@ -732,6 +732,8 @@ gemini/game-components/2026-12-29,ui.interface_router,covers,EXTRACTED
 gemini/game-components/2026-12-29,utility.judgement_window,covers,EXTRACTED
 gemini/game-components/2026-12-29,utility.tap_calibration,covers,EXTRACTED
 gemini/game-components/2026-12-29,world.verlet_rope,covers,EXTRACTED
+gemini/game-components/2027-01-01,presentation.audio_system,covers,EXTRACTED
+gemini/game-components/2027-01-01,ui.interface_router,covers,EXTRACTED
 genre:genre.action_rpg,combat.aggro_table,genre-new,
 genre:genre.action_rpg,combat.boss_encounter_script,genre-new,
 genre:genre.action_rpg,combat.contact_attack,genre-new,

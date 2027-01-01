@@ -4400,6 +4400,18 @@
       "target": "world.verlet_rope"
     },
     {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2027-01-01",
+      "target": "presentation.audio_system"
+    },
+    {
+      "detail": "EXTRACTED",
+      "kind": "covers",
+      "source": "gemini/game-components/2027-01-01",
+      "target": "ui.interface_router"
+    },
+    {
       "detail": "",
       "kind": "genre-new",
       "source": "genre:genre.action_rpg",
@@ -12516,6 +12528,10 @@
     },
     {
       "id": "gemini/game-components/2026-12-29",
+      "type": "source"
+    },
+    {
+      "id": "gemini/game-components/2027-01-01",
       "type": "source"
     },
     {
