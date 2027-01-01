@@ -46,7 +46,7 @@ carries it, since it gets no descriptor of its own.
 | presentation.adaptive_stem_mixer | open one music stem per intensity rank, fill rests | new |
 | utility.beat_map_extractor | BPM, first beat and tempo map from audio onsets or MIDI | done: beatTimes and the offline map in utility.beat_clock |
 | presentation.beat_synced_replay | replay the decisive hit slowed so it lands on a downbeat | new |
-| presentation.beat_timed_battle_stage | queue resolved blows onto song beats | extends presentation.battle_stage |
+| presentation.beat_timed_battle_stage | queue resolved blows onto song beats | done: timing beats in presentation.battle_stage |
 
 ### Tactics and encounters (Unity)
 
