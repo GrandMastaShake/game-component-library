@@ -3171,6 +3171,41 @@
       "source": "gemini/game-components/2026-12-29",
       "sureness": "EXTRACTED",
       "target": "stream:game-components"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2027-01-01",
+      "sureness": "INFERRED",
+      "target": "gemini/game-components-design/2026-10-09-master-document"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "builds-on",
+      "source": "gemini/game-components/2027-01-01",
+      "sureness": "EXTRACTED",
+      "target": "gemini/game-components/2026-12-29"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/game-components/2027-01-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/presentation/AudioSystem.component.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/game-components/2027-01-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:components/ui/InterfaceRouter.component.json"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/game-components/2027-01-01",
+      "sureness": "EXTRACTED",
+      "target": "stream:game-components"
     }
   ],
   "graph": {
@@ -3898,6 +3933,18 @@
       "status": "summarized",
       "stream": "game-components",
       "title": "Game Component Library - Change report - 2026-12-29"
+    },
+    {
+      "brief": "game-components v14",
+      "date": "2027-01-01",
+      "drive": "https://docs.google.com/document/d/1mMQitinuMx7jsa1ZAX8TH5QPCqOd2sqBWF2roGQP2-o",
+      "id": "gemini/game-components/2027-01-01",
+      "kind": "source",
+      "path": "sources/gemini/game-components/2027-01-01.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "game-components",
+      "title": "Game Component Library - Change report - 2027-01-01"
     },
     {
       "id": "repo:components/combat/AggroTable.component.json",
